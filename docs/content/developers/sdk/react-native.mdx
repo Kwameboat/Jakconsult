@@ -1,0 +1,122 @@
+---
+title: LearnHouse SDK for React Native
+description: "Build a mobile learning app with React Native or Expo and @learnhouse/sdk: sign learners in, store tokens securely, refresh sessions and track progress."
+seoTitle: "React Native LMS SDK: Build a Mobile Learning App with Expo"
+---
+
+import { Callout, Steps } from '@/components/mdx'
+
+# React Native
+
+The SDK runs on React Native and Expo with no polyfills. It avoids the APIs Hermes lacks or only partly implements
+(`URL`, `URLSearchParams`, `DOMException`), and its `react-native` entry points Metro at the right build.
+
+There are no cookies to lean on in an app, so you keep the learner's tokens yourself.
+
+<Steps>
+
+### Install
+
+```bash
+npx expo install @learnhouse/sdk expo-secure-store
+```
+
+### Create the client with `getToken`
+
+```ts filename="lib/learnhouse.ts"
+import * as SecureStore from 'expo-secure-store'
+import { createClient } from '@learnhouse/sdk'
+
+export const lh = createClient({
+  baseUrl: 'https://learn.your-school.com',
+  getToken: () => SecureStore.getItemAsync('lh_access'),
+})
+```
+
+`getToken` runs before every request, so a refreshed token is picked up immediately.
+
+### Sign in
+
+```ts
+const res = await lh.auth.login({ email, password })
+
+if (res.mfa_required) {
+  // Show a code field, then: await lh.auth.loginMfa({ mfaToken: res.mfa_token, code })
+} else {
+  await SecureStore.setItemAsync('lh_access', res.tokens.access_token)
+  await SecureStore.setItemAsync('lh_refresh', res.tokens.refresh_token)
+}
+```
+
+### Refresh before the access token expires
+
+Access tokens last 8 hours. Refresh tokens are single-use: always store the new one.
+
+```ts
+export async function refreshSession() {
+  const refreshToken = await SecureStore.getItemAsync('lh_refresh')
+  if (!refreshToken) return false
+  try {
+    const tokens = await lh.auth.refresh({ refreshToken })
+    await SecureStore.setItemAsync('lh_access', tokens.access_token)
+    await SecureStore.setItemAsync('lh_refresh', tokens.refresh_token)
+    return true
+  } catch {
+    await SecureStore.deleteItemAsync('lh_access')
+    await SecureStore.deleteItemAsync('lh_refresh')
+    return false // send the learner to sign in again
+  }
+}
+```
+
+</Steps>
+
+## Using it
+
+```ts
+const trail = await lh.trail.get()                       // the learner's courses and progress
+const course = await lh.courses.getMeta('course_…', { slim: true })
+await lh.trail.completeActivity('activity_…')             // mark a lesson done
+```
+
+Everything in [Build a learner app](/developers/sdk/learner-app) works the same in an app.
+
+## Uploading files
+
+Uploads (`users.updateAvatar`, `assignments.uploadTaskFile`) take React Native's file object as it comes from an image
+or document picker. FormData on React Native sends `{ uri, name, type }` as a file:
+
+```ts
+const picked = { uri: 'file:///…/photo.jpg', name: 'photo.jpg', type: 'image/jpeg' } // from expo-image-picker
+await lh.users.updateAvatar(userId, picked)
+await lh.assignments.uploadTaskFile(assignmentUuid, taskUuid, { uri: 'file:///…/essay.pdf', name: 'essay.pdf', type: 'application/pdf' })
+```
+
+## Push notifications
+
+Register the device's push token after sign-in, and unregister it on sign-out, so LearnHouse notifications (grades,
+replies, announcements) reach the phone:
+
+```ts
+import * as Notifications from 'expo-notifications'
+
+const { data: token } = await Notifications.getExpoPushTokenAsync()
+await lh.notifications.registerDevice({ token, platform: 'ios', orgId: org.id!, deviceName: 'iPhone', appVersion: '1.0.0' })
+
+// On sign-out, before auth.logout():
+await lh.notifications.unregisterDevice(token)
+```
+
+Turn categories on or off with `notifications.updatePreferences({ push_enabled, push_categories })`. The inbox itself is
+`notifications.list()`; see [Notifications](/developers/sdk/community#notifications).
+
+<Callout type="info">
+  Never ship an `lh_` API token inside an app: anyone can extract it from the bundle. Apps act as the signed-in
+  learner, with their own tokens.
+</Callout>
+
+## Showing lessons
+
+`@learnhouse/react` renders with the DOM, so it doesn't run in React Native views. In an app, show a lesson in a
+`WebView` pointed at its [embed URL](/developers/embed), or build native screens from the activity's content with the
+SDK.

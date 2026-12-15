@@ -1,0 +1,147 @@
+---
+title: LearnHouse JavaScript SDK
+description: "@learnhouse/sdk: an open-source (MIT) TypeScript SDK for the LearnHouse LMS API. No dependencies; runs in browsers, Node, Bun, Deno and React Native."
+seoTitle: "LMS TypeScript SDK: Typed API Client – @learnhouse/sdk"
+package: "@learnhouse/sdk"
+---
+
+import { Callout, Steps, Tabs } from '@/components/mdx'
+import { DevHero, RuntimeGrid, AuthModes } from '../../../components/developers/Developers'
+
+<DevHero section="sdk" eyebrow="@learnhouse/sdk" title="The LearnHouse API, typed" install="npm install @learnhouse/sdk">
+  Every endpoint, parameter and response is typed from the API itself, so your editor autocompletes LearnHouse. No
+  dependencies: it only needs `fetch`.
+</DevHero>
+
+<CloudCta variant="developer">A free Cloud organization gives you a real API to call. Public courses can be read without a token.</CloudCta>
+
+## Runs everywhere JavaScript does
+
+<RuntimeGrid />
+
+## Quickstart
+
+<Steps>
+
+### Install
+
+```bash
+npm install @learnhouse/sdk
+```
+
+### Create a client
+
+<Tabs items={['Server (API token)', 'Browser (signed-in user)']}>
+  <Tabs.Tab>
+    ```ts
+    import { createClient } from '@learnhouse/sdk'
+
+    // Dashboard → Developers → API Access → Create Token. It starts with lh_.
+    const lh = createClient({
+      baseUrl: process.env.LEARNHOUSE_URL!,   // your instance, without /api/v1
+      token: process.env.LEARNHOUSE_TOKEN!,
+    })
+    ```
+  </Tabs.Tab>
+  <Tabs.Tab>
+    ```ts
+    import { createClient } from '@learnhouse/sdk'
+
+    // On the instance's own domain, the learner's session cookie is enough.
+    const lh = createClient({
+      baseUrl: 'https://learn.your-school.com',
+      credentials: 'include',
+    })
+    ```
+  </Tabs.Tab>
+</Tabs>
+
+### Call the API
+
+```ts
+const courses = await lh.courses.list('your-school', { limit: 12 })
+const course = await lh.courses.getMeta(courses[0].course_uuid!)   // chapters and activities
+
+for (const chapter of course.chapters ?? []) {
+  console.log(chapter.name, chapter.activities?.map((a) => a.name))
+}
+```
+
+</Steps>
+
+Responses are typed from the API's schema: `course.chapters` autocompletes, and a typo in a field name is a compile
+error, not a runtime surprise.
+
+## Server or browser?
+
+<AuthModes />
+
+More in [Authentication](/developers/sdk/authentication).
+
+## What's in it
+
+| Area | Resources | Guide |
+| --- | --- | --- |
+| Content | `orgs`, `courses`, `chapters`, `activities`, `search`, `podcasts`, `instance`, `media` | [Resources](/developers/sdk/resources) |
+| Accounts | `auth` (login, two-factor, signup, magic links, email verification, password reset), `users` | [Accounts and sign-in](/developers/sdk/accounts) |
+| Learning | `trail` (enroll, complete, progress), `assignments`, `certificates`, `paths`, `notes`, `calendar` | [Progress, assignments and certificates](/developers/sdk/learning) |
+| Community | `communities`, `discussions`, `notifications`, `usergroups` | [Communities, notifications and groups](/developers/sdk/community) |
+| Server | `admin` (users, enrollments, progress, certificates, groups, sign-in links), `embed` | [Admin API](/developers/sdk/admin), [Embed sessions](/developers/sdk/embed-sessions) |
+| AI | `agent` (Enterprise) | [Agent API](/developers/agent-api) |
+
+Which credential each method takes is in one table: [Auth modes](/developers/sdk/auth-modes). Step-by-step:
+[Build a learner app](/developers/sdk/learner-app) and [Server-side usage](/developers/sdk/server).
+
+## Everything else
+
+For any endpoint the resources don't wrap, call it by its path, still fully typed:
+
+```ts
+const meta = await lh.GET('/api/v1/courses/{course_uuid}/meta', {
+  params: { path: { course_uuid: 'course_…' }, query: { slim: true } },
+})
+```
+
+See [Typed requests & errors](/developers/sdk/requests), and the [API reference](/reference) for every endpoint.
+
+## Pairs with the React component
+
+`@learnhouse/react` uses this SDK. Fetch on your server with an API token, render in the browser:
+
+```tsx fragment
+const activity = await lh.activities.get('activity_…')
+return <LearnHouseActivity activity={activity} courseId="course_…" baseUrl={process.env.LEARNHOUSE_URL} />
+```
+
+<Callout type="info">
+  The SDK's version is the LearnHouse release its types came from. Use the one that matches your instance; see
+  [Versions & releases](/developers/versioning).
+</Callout>
+
+## Frequently asked questions
+
+### What is @learnhouse/sdk?
+
+`@learnhouse/sdk` is the official TypeScript and JavaScript client for the LearnHouse REST API. Every endpoint,
+parameter and response is typed from the API's own schema, so your editor autocompletes it and typos fail at compile
+time. It is open source under the MIT license.
+
+### Where does the SDK run?
+
+Anywhere with `fetch`: browsers, Node.js, Bun, Deno, edge runtimes and React Native (including Expo). It has no
+dependencies.
+
+### Should I use an API token or a learner session?
+
+Use an `lh_` API token on your server only; it acts for the whole organization. In a browser or a mobile app, act as
+the signed-in learner with their own session. See [Authentication](/developers/sdk/authentication).
+
+### Is there a Python SDK?
+
+There is no official Python package. The [REST API](/developers/api) works from any language, and the
+[API Reference](/reference) shows Python examples for every endpoint.
+
+### Which SDK version should I install?
+
+The one that matches your LearnHouse instance: SDK versions follow LearnHouse releases. See
+[Versions & releases](/developers/versioning).
