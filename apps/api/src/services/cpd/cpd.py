@@ -127,6 +127,13 @@ async def get_my_cpd(org_id: int, current_user: PublicUser, db_session: AsyncSes
     rows = await _certificate_rows(
         db_session, CertificateUser.user_id == current_user.id, Course.org_id == org_id
     )
+    from src.db.cpd import CpdEvaluation
+
+    evaluated = set(
+        (await db_session.execute(
+            select(CpdEvaluation.course_id).where(CpdEvaluation.user_id == current_user.id)
+        )).scalars().all()
+    )
     entries = []
     for cert_user, course in rows:
         cpd = course_cpd(course)
@@ -139,6 +146,7 @@ async def get_my_cpd(org_id: int, current_user: PublicUser, db_session: AsyncSes
             "points": (cpd or {}).get("points", 0) or 0,
             "is_cpd": cpd is not None,
             "cpd": cpd,
+            "evaluated": course.id in evaluated,
         })
     entries.sort(key=lambda e: e["issued_on"], reverse=True)
 

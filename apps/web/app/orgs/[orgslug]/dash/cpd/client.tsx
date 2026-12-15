@@ -108,7 +108,7 @@ export default function CpdDashClient({ orgId, orgslug }: { orgId: number; orgsl
 
       <Panel divided>
         <div className="px-5 py-3 text-xs font-semibold text-neutral-400 hidden md:grid grid-cols-[minmax(0,2fr)_5rem_8rem_minmax(0,1.3fr)_6rem_7rem_2.5rem] gap-4">
-          <span>{t('cpd.dash.programme', 'Programme')}</span>
+          <span>{t('cpd.dash.programme_hint', 'Programme (open for register)')}</span>
           <span className="text-end">{t('cpd.dash.points', 'Points')}</span>
           <span>{t('cpd.dash.format', 'Format')}</span>
           <span>{t('cpd.dash.dates', 'Dates')}</span>
@@ -131,7 +131,13 @@ export default function CpdDashClient({ orgId, orgslug }: { orgId: number; orgsl
             className="px-5 py-3.5 grid grid-cols-[minmax(0,1fr)_auto] md:grid-cols-[minmax(0,2fr)_5rem_8rem_minmax(0,1.3fr)_6rem_7rem_2.5rem] gap-x-4 gap-y-1 items-center text-sm"
           >
             <div className="min-w-0">
-              <p className="font-semibold text-neutral-900 truncate">{course.name}</p>
+              <Link
+                href={`/dash/cpd/${course.course_uuid.replace('course_', '')}`}
+                className="block font-semibold text-neutral-900 truncate hover:underline"
+                title={t('cpd.dash.open_register', 'Open register, certificates and evaluations')}
+              >
+                {course.name}
+              </Link>
               {cpd!.programme_code && <p className="text-xs text-neutral-400">{cpd!.programme_code}</p>}
             </div>
             <span className="md:text-end font-bold tabular-nums text-neutral-900">{formatPoints(cpd!.points)}</span>

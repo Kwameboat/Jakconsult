@@ -1,9 +1,9 @@
 'use client'
-import React from 'react'
+import React, { useState } from 'react'
 import Link from 'next/link'
-import { useQuery } from '@tanstack/react-query'
+import { useQuery, useQueryClient } from '@tanstack/react-query'
 import { useTranslation } from 'react-i18next'
-import { ArrowSquareOut, Certificate, IdentificationCard, Printer, Target, Trophy } from '@phosphor-icons/react'
+import { ArrowSquareOut, Certificate, ChatText, IdentificationCard, Printer, Target, Trophy } from '@phosphor-icons/react'
 import { useLHSession } from '@components/Contexts/LHSessionContext'
 import { useOrg } from '@components/Contexts/OrgContext'
 import GeneralWrapperStyled from '@components/Objects/StyledElements/Wrappers/GeneralWrapper'
@@ -11,6 +11,8 @@ import { getUriWithOrg } from '@services/config/config'
 import { getMyCpd, type MyCpd as MyCpdData } from '@services/cpd/cpd'
 import { cpdProviderRegistration, DELIVERY_LABELS, formatPoints } from '@/lib/cpd'
 import { coursePath } from '@/lib/seo/paths'
+import { Modal } from '@/design'
+import EvaluationForm from './EvaluationForm'
 
 function Stat({ icon, label, value, children }: { icon: React.ReactNode; label: string; value: string; children?: React.ReactNode }) {
   return (
@@ -49,6 +51,9 @@ export default function MyCpd({ orgslug }: { orgslug: string }) {
   const progress = target ? Math.min(100, Math.round((yearPoints / target) * 100)) : null
   const providerReg = cpdProviderRegistration()
   const cpdEntries = (data?.entries ?? []).filter((e) => e.is_cpd)
+  const toEvaluate = cpdEntries.filter((e) => e.evaluated === false)
+  const qc = useQueryClient()
+  const [evaluating, setEvaluating] = useState<{ uuid: string; name: string } | null>(null)
 
   return (
     <GeneralWrapperStyled>
@@ -135,6 +140,51 @@ export default function MyCpd({ orgslug }: { orgslug: string }) {
               {t('cpd.me.browse', 'Browse CPD programmes')}
             </Link>
           </div>
+        )}
+
+        {toEvaluate.length > 0 && (
+          <section className="print:hidden rounded-2xl border border-amber-200 bg-amber-50 p-5" aria-labelledby="cpd-feedback">
+            <h2 id="cpd-feedback" className="flex items-center gap-2 font-bold text-neutral-900">
+              <ChatText size={18} className="text-amber-600" />
+              {t('cpd.eval.banner_title', 'How did it go?')}
+            </h2>
+            <p className="mt-1 text-sm text-neutral-600">
+              {t('cpd.eval.banner', 'Take two minutes to rate the programmes you completed. It helps us plan the next ones.')}
+            </p>
+            <ul className="mt-3 flex flex-wrap gap-2">
+              {toEvaluate.map((e) => (
+                <li key={e.user_certification_uuid}>
+                  <button
+                    type="button"
+                    onClick={() => setEvaluating({ uuid: e.course_uuid, name: e.course_name })}
+                    className="rounded-full bg-white border border-amber-300 px-4 py-1.5 text-sm font-semibold text-neutral-900 hover:bg-amber-100"
+                  >
+                    {t('cpd.eval.rate', { name: e.course_name, defaultValue: 'Rate “{{name}}”' })}
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        {evaluating && (
+          <Modal
+            isDialogOpen
+            onOpenChange={(open: boolean) => !open && setEvaluating(null)}
+            dialogTitle={t('cpd.eval.title', 'Programme evaluation')}
+            dialogDescription={evaluating.name}
+            minWidth="md"
+            dialogContent={
+              <EvaluationForm
+                courseUuid={evaluating.uuid}
+                token={token}
+                onDone={() => {
+                  setEvaluating(null)
+                  qc.invalidateQueries({ queryKey: ['cpd', 'me'] })
+                }}
+              />
+            }
+          />
         )}
 
         {data?.years.map((y) => {
