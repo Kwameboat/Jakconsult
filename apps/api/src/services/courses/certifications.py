@@ -16,6 +16,7 @@ from src.db.courses.certifications import (
     CertificateUserRead,
 )
 from src.db.courses.courses import Course
+from src.services.cpd.cpd import course_cpd, user_profile
 from src.db.courses.activities import Activity
 from src.db.courses.chapter_activities import ChapterActivity
 from src.db.trail_steps import TrailStep
@@ -584,6 +585,11 @@ async def get_user_certificates_for_course(
         "first_name": getattr(current_user, "first_name", None),
         "last_name": getattr(current_user, "last_name", None),
     }
+    # The learner's own NMC PIN, printed on CPD certificates.
+    from src.db.users import User
+    me = (await db_session.execute(select(User).where(User.id == current_user.id))).scalars().first()
+    recipient["nmc_pin"] = user_profile(me)["nmc_pin"] or None
+    cpd = course_cpd(course)
 
     result = []
     for cert_user in cert_users:
@@ -592,6 +598,7 @@ async def get_user_certificates_for_course(
             "certificate_user": CertificateUserRead(**cert_user.model_dump()),
             "certification": CertificationRead(**certification.model_dump()) if certification else None,
             "user": recipient,
+            "cpd": cpd,
         })
 
     return result
@@ -932,6 +939,9 @@ async def get_certificate_by_user_certification_uuid(
             "username": getattr(holder, "username", None),
             "first_name": getattr(holder, "first_name", None),
             "last_name": getattr(holder, "last_name", None),
+            # Printed on CPD certificates so the points can be credited to the
+            # right registrant; the holder entered it for that purpose.
+            "nmc_pin": user_profile(holder)["nmc_pin"] or None,
         },
     }
 
@@ -946,6 +956,7 @@ async def _course_card(db_session: AsyncSession, course: Course, lang: Optional[
         "description": course.description,
         "thumbnail_image": course.thumbnail_image,
         "org_id": course.org_id,
+        "cpd": course_cpd(course),
     }
     if lang:
         from src.services.courses.translations.learner import localize_course_list

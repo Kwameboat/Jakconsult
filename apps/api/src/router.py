@@ -46,6 +46,7 @@ from src.routers.courses.activities import collab as activity_collab_router_modu
 from src.routers.courses.activities import comments as activity_comments_router_module
 from src.routers.courses import contributions as contributions_router_module
 from src.routers import learner_notes as learner_notes_router_module
+from src.routers import cpd as cpd_router_module
 from src.routers.courses import translations as course_translations_router_module
 from src.routers.podcasts import podcasts as podcasts_router_module
 from src.routers.podcasts import episodes as episodes_router_module
@@ -306,6 +307,13 @@ v1_router.include_router(
     learner_notes_router_module.router,
     prefix="/notes",
     tags=["learner-notes"],
+    dependencies=[Depends(require_authenticated_user)],
+)
+# CPD for nurses and midwives: learner ledger and NMC participant report.
+v1_router.include_router(
+    cpd_router_module.router,
+    prefix="/cpd",
+    tags=["cpd"],
     dependencies=[Depends(require_authenticated_user)],
 )
 v1_router.include_router(course_translations_router_module.course_router, prefix="/courses", tags=["course-translations"])

@@ -24,6 +24,7 @@ const EditCourseContributors = dynamic(() => import('@components/Dashboard/Pages
 const EditCourseContributions = dynamic(() => import('@components/Dashboard/Pages/Course/EditCourseContributions/EditCourseContributions'), { loading: tabLoading })
 const EditCourseCertification = dynamic(() => import('@components/Dashboard/Pages/Course/EditCourseCertification/EditCourseCertification'), { loading: tabLoading })
 const EditCourseSEO = dynamic(() => import('@components/Dashboard/Pages/Course/EditCourseSEO/EditCourseSEO'), { loading: tabLoading })
+const EditCourseCpd = dynamic(() => import('@components/Dashboard/Pages/Course/EditCourseCpd/EditCourseCpd'), { loading: tabLoading })
 const EditCourseSchedule = dynamic(() => import('@components/Dashboard/Pages/Course/EditCourseSchedule/EditCourseSchedule'), { loading: tabLoading })
 const EditCourseLanguages = dynamic(() => import('@components/Dashboard/Pages/Course/EditCourseLanguages/EditCourseLanguages'), { loading: tabLoading })
 // Translation mode (`?lang=fr`): the translated tabs swap their body
@@ -96,6 +97,8 @@ function CourseEditorTabPage(props: { params: Promise<CourseOverviewParams> }) {
       ) : null
     case 'languages':
       return hasPermission('update') ? <EditCourseLanguages orgslug={params.orgslug} /> : null
+    case 'cpd':
+      return hasPermission('update') ? <EditCourseCpd /> : null
     case 'certification':
       // Plan-gates only the certificate part; the completion screen is open to all.
       return hasPermission('create_certifications') ? <EditCourseCertification orgslug={params.orgslug} /> : null

@@ -1,8 +1,9 @@
 """Provider-agnostic embeddings (Pydantic AI).
 
 Embeddings follow the configured AI provider wherever that provider exposes an embeddings API:
-Google and the OpenAI family (OpenAI, Azure, Together, and local Ollama). Providers without
-an embeddings API (Anthropic, DeepSeek, Moonshot, Mistral, OpenRouter, Bedrock) transparently fall back to
+Google, the OpenAI family (OpenAI, Azure, Together, and local Ollama) and OpenRouter (its
+OpenAI-compatible ``/embeddings`` endpoint). Providers without an embeddings API (Anthropic,
+DeepSeek, Moonshot, Mistral, Bedrock) transparently fall back to
 Google embeddings when ``gemini_api_key`` is set, otherwise a clear error is raised.
 
 The output dimensionality is pinned (default 768) to match the ``Vector(768)`` pgvector column
@@ -37,7 +38,11 @@ _DEFAULT_EMBEDDING_MODEL = {
     "google": "gemini-embedding-001",
     "openai": "text-embedding-3-small",
     "ollama": "nomic-embed-text",
+    # Truncated to 768 dims via the `dimensions` setting.
+    "openrouter": "openai/text-embedding-3-small",
 }
+
+OPENROUTER_BASE_URL = "https://openrouter.ai/api/v1"
 
 
 def embedding_dimensions() -> int:
@@ -68,6 +73,9 @@ def embeddings_configured() -> bool:
         return True
     if prov in _OPENAI_ALIASES:
         return bool(api_key)
+    if prov == "openrouter":
+        # The embeddings provider reuses the main key, so it must be OpenRouter's.
+        return bool(api_key and main_provider == "openrouter")
     return bool(gemini_key)
 
 
@@ -122,7 +130,24 @@ def build_embedding_model() -> EmbeddingModel:
             settings=settings,
         )
 
-    # Providers without an embeddings API (anthropic, deepseek, moonshot, mistral, openrouter, bedrock):
+    if prov == "openrouter":
+        from pydantic_ai.embeddings.openai import OpenAIEmbeddingModel
+        from pydantic_ai.providers.openai import OpenAIProvider
+
+        if not (api_key and main_provider == "openrouter"):
+            raise AINotConfiguredError(
+                "OpenRouter embeddings require LEARNHOUSE_AI_PROVIDER=openrouter and an "
+                "OpenRouter key in LEARNHOUSE_AI_API_KEY."
+            )
+        return OpenAIEmbeddingModel(
+            model_name or _DEFAULT_EMBEDDING_MODEL["openrouter"],
+            provider=shared_provider(
+                OpenAIProvider, api_key=api_key, base_url=OPENROUTER_BASE_URL
+            ),
+            settings=settings,
+        )
+
+    # Providers without an embeddings API (anthropic, deepseek, moonshot, mistral, bedrock):
     # fall back to Google embeddings when a Gemini key is available.
     gemini_key = getattr(cfg, "gemini_api_key", None)
     if gemini_key:

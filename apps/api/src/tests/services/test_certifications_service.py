@@ -1361,6 +1361,8 @@ class TestCertificateLookup:
             "username": "regular",
             "first_name": "Regular",
             "last_name": "User",
+            # No NMC PIN on this holder's profile.
+            "nmc_pin": None,
         }
 
     @pytest.mark.asyncio

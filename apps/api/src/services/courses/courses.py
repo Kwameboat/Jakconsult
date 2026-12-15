@@ -69,6 +69,10 @@ def _validate_course_extra_metadata(meta: dict) -> dict:
     alone (it clears the key on update). Other keys stay free-form headless
     metadata.
     """
+    if "cpd" in meta:
+        from src.services.cpd.cpd import validate_cpd_metadata
+
+        meta = {**meta, "cpd": validate_cpd_metadata(meta.get("cpd"))}
     course_end = meta.get("course_end")
     if course_end is None:
         return meta

@@ -2,7 +2,9 @@ import { Metadata } from 'next'
 import { getSeoContext } from '@/lib/seo/context.server'
 import { buildListMetadata, seoAlternates } from '@/lib/seo/pageMetadata'
 import { verificationMetadata } from '@/lib/seo/meta'
-import { getServerAPIUrl } from '@services/config/config'
+import { getConfig, getServerAPIUrl } from '@services/config/config'
+import { redirect } from 'next/navigation'
+import { getServerSession } from '@/lib/auth/server'
 
 // The home page's own search and sharing settings (page builder → Page),
 // cached like the extra pages' metadata. Never the page itself: it renders on the client.
@@ -34,8 +36,20 @@ export async function generateMetadata(props: MetadataProps): Promise<Metadata> 
   return verification ? { ...metadata, verification } : metadata
 }
 
+// Login-first home (NEXT_PUBLIC_LEARNHOUSE_LOGIN_HOME=true): for an academy on a
+// subdomain of a site that already has its own public pages. Visitors land on
+// the login page and learners go straight to their courses; no landing page.
+// Browser-relative paths; the proxy adds the /orgs/{slug} prefix.
+function loginHomeEnabled(): boolean {
+  const v = getConfig('NEXT_PUBLIC_LEARNHOUSE_LOGIN_HOME') || process.env.NEXT_PUBLIC_LEARNHOUSE_LOGIN_HOME || ''
+  return v.toLowerCase() === 'true'
+}
+
 const OrgHomePage = async (params: any) => {
   const orgslug = (await params.params).orgslug
+  if (loginHomeEnabled()) {
+    redirect((await getServerSession()) ? '/courses' : '/login?redirect=/courses')
+  }
   return <HomeClient orgslug={orgslug} />
 }
 

@@ -181,6 +181,24 @@ def test_embeddings_follow_ollama_provider(monkeypatch):
     assert type(embeddings_mod.build_embedding_model()).__name__ == "OpenAIEmbeddingModel"
 
 
+def test_embeddings_follow_openrouter_provider(monkeypatch):
+    _patch_embed_config(monkeypatch, provider="openrouter", api_key="sk-or-key")
+    model = embeddings_mod.build_embedding_model()
+    assert type(model).__name__ == "OpenAIEmbeddingModel"
+    assert model.model_name == "openai/text-embedding-3-small"
+    assert embeddings_mod.embeddings_configured()
+
+
+def test_openrouter_embeddings_need_an_openrouter_key(monkeypatch):
+    # An explicit openrouter embedding provider must not reuse another provider's key.
+    _patch_embed_config(
+        monkeypatch, provider="anthropic", api_key="sk-ant", embedding_provider="openrouter"
+    )
+    assert not embeddings_mod.embeddings_configured()
+    with pytest.raises(AINotConfiguredError):
+        embeddings_mod.build_embedding_model()
+
+
 def test_embeddings_explicit_override(monkeypatch):
     # Generation on Anthropic, embeddings explicitly on OpenAI.
     _patch_embed_config(monkeypatch, provider="anthropic", api_key="sk-key", embedding_provider="openai")

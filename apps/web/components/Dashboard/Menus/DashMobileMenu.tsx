@@ -32,6 +32,7 @@ import {
   Garage,
   Newspaper,
   SealCheck,
+  Certificate,
 } from '@phosphor-icons/react'
 import { DiscordIcon } from '@components/Objects/Icons/DiscordIcon'
 import Link from 'next/link'
@@ -119,6 +120,7 @@ function DashMobileMenu() {
   // Everything that isn't a tab, as a grid of large targets in the sheet.
   const sections = [
     { href: '/dash/website', Icon: Globe, label: t('website.title'), match: '/dash/website' },
+    { href: '/dash/cpd', Icon: Certificate, label: t('cpd.dash.nav', 'CPD records') },
     isEnabled('paths') && { href: '/dash/paths', Icon: Circuitry, label: t('paths.title') },
     isEnabled('folders') && { href: '/dash/library', Icon: FolderSimple, label: t('library.library') },
     isEnabled('communities') && { href: '/dash/communities', Icon: Garage, label: t('communities.title') },

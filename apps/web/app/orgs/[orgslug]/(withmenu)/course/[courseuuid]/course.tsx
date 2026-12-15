@@ -20,6 +20,7 @@ import CoursesActions from '@components/Objects/Courses/CourseActions/CoursesAct
 import CourseAuthors from '@components/Objects/Courses/CourseAuthors/CourseAuthors'
 import CourseContributorsStrip from '@components/Objects/Contributions/CourseContributorsStrip'
 import CoursePaths from '@components/Objects/Courses/CoursePaths/CoursePaths'
+import CourseCpdCard from '@components/Objects/Courses/CourseCpd/CourseCpdCard'
 import LinkifiedText from '@components/Objects/StyledElements/LinkifiedText/LinkifiedText'
 import { Breadcrumbs } from '@components/Objects/Breadcrumbs/Breadcrumbs'
 import { useLHSession } from '@components/Contexts/LHSessionContext'
@@ -462,6 +463,7 @@ const CourseClient = (props: any) => {
               {/* Side column: start / continue, paths, authors and updates. */}
               <aside className="w-full md:w-1/4 min-w-0 space-y-4">
                 <CoursesActions courseuuid={courseuuid} orgslug={orgslug} course={course} trailData={trailData} />
+                <CourseCpdCard course={course} />
                 <CoursePaths courseUuid={course.course_uuid} orgslug={orgslug} />
                 <div className="bg-white rounded-2xl nice-shadow p-4">
                   <p className="text-xs font-semibold text-neutral-400 mb-3">{t('courses.authors_and_updates')}</p>

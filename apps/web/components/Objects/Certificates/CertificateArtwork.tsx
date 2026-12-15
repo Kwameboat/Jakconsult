@@ -6,6 +6,7 @@ import { useOrg } from '@components/Contexts/OrgContext'
 import OrgSquareLogo, { hasOrgLogo } from '@components/Objects/Org/OrgSquareLogo'
 import { formatDate } from '@/lib/format'
 import { orgThemeColors } from '@/lib/theme/orgTheme'
+import { cpdProviderRegistration } from '@/lib/cpd'
 
 /** The artwork is laid out once, at A4 landscape in CSS pixels, and scaled to
  * whatever box shows it (see CertificatePreview). Every size below is a real
@@ -58,6 +59,10 @@ export interface CertificateArtworkProps {
   qrCodeLink?: string
   /** Absent in the editors, which preview the certificate without a learner. */
   learnerName?: string
+  /** CPD points the programme awards; shown when the course is a CPD programme. */
+  cpdPoints?: number | null
+  /** The holder's NMC PIN, printed so the points are credited to them. */
+  nmcPin?: string | null
 }
 
 function FrameArt({ frame, accent }: CertificateStyle) {
@@ -144,6 +149,8 @@ function CertificateArtwork({
   awardedDate,
   qrCodeLink,
   learnerName,
+  cpdPoints,
+  nmcPin,
 }: CertificateArtworkProps) {
   const { t, i18n } = useTranslation()
   const org = useOrg() as any
@@ -152,6 +159,8 @@ function CertificateArtwork({
   const typeKey = certificationType || 'completion'
   const date = awardedDate || formatDate(new Date(), i18n.language, { dateStyle: 'long' })
   const signer = certificateInstructor?.trim()
+  const isCpd = typeof cpdPoints === 'number' && cpdPoints > 0
+  const providerReg = cpdProviderRegistration()
 
   const caption: React.CSSProperties = {
     fontSize: 11,
@@ -232,6 +241,27 @@ function CertificateArtwork({
             {certificationDescription}
           </div>
         )}
+        {(isCpd || nmcPin) && (
+          <div
+            dir="auto"
+            style={{
+              display: 'inline-flex',
+              gap: 14,
+              alignItems: 'center',
+              marginTop: 16,
+              padding: '7px 18px',
+              borderRadius: 999,
+              border: `1px solid ${style.accent}`,
+              color: style.accent,
+              fontSize: 14,
+              fontWeight: 600,
+            }}
+          >
+            {isCpd && <span>{t('cpd.certificate.points', { count: cpdPoints, defaultValue: '{{count}} CPD points' })}</span>}
+            {isCpd && nmcPin && <span style={{ opacity: 0.4 }}>·</span>}
+            {nmcPin && <span>{t('cpd.certificate.nmc_pin', { pin: nmcPin, defaultValue: 'NMC PIN: {{pin}}' })}</span>}
+          </div>
+        )}
       </div>
 
       {/* Signatures, seal, verification */}
@@ -278,6 +308,9 @@ function CertificateArtwork({
       {certificateId && (
         <div style={{ position: 'absolute', bottom: 44, left: 0, right: 0, textAlign: 'center', fontSize: 11, color: '#9ca3af', letterSpacing: '0.04em' }}>
           {t('certificate.document.credential_id')} {certificateId}
+          {isCpd && providerReg && (
+            <> · {t('cpd.certificate.provider', { reg: providerReg, defaultValue: 'NMC-recognised CPD Provider, Reg. No. {{reg}}' })}</>
+          )}
         </div>
       )}
     </div>

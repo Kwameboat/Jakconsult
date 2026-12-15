@@ -111,6 +111,8 @@ const CertificatePage: React.FC<CertificatePageProps> = ({ orgslug, courseid, qr
       certificateInstructor: config.certificate_instructor,
       certificateId: userCertificate.certificate_user.user_certification_uuid,
       learnerName,
+      cpdPoints: userCertificate.cpd?.points ?? null,
+      nmcPin: userCertificate.user?.nmc_pin ?? null,
       awardedDate: new Date(userCertificate.certificate_user.created_at).toLocaleDateString('en-US', {
         year: 'numeric',
         month: 'long',

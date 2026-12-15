@@ -44,6 +44,7 @@ import {
   Lightning,
   FlowArrow,
   Circuitry,
+  Certificate,
   SlidersHorizontal,
   Garage,
   Newspaper,
@@ -713,6 +714,16 @@ function DashLeftMenu() {
           )}
 
           <NavSection label={t('dashboard.nav.section_people', { defaultValue: 'People & business' })} collapsed={isCollapsed}>
+            {isOrgStaff && (
+              <NavRow
+                href="/dash/cpd"
+                icon={Certificate}
+                label={t('cpd.dash.nav', 'CPD records')}
+                collapsed={isCollapsed}
+                tooltipSide={tooltipSide}
+                active={isActivePath('/dash/cpd')}
+              />
+            )}
             {canSeeUsers && (
               <>
             {/* Users with hover menu */}
