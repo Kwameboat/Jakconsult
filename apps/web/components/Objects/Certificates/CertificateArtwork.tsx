@@ -7,6 +7,7 @@ import OrgSquareLogo, { hasOrgLogo } from '@components/Objects/Org/OrgSquareLogo
 import { formatDate } from '@/lib/format'
 import { orgThemeColors } from '@/lib/theme/orgTheme'
 import { cpdProviderRegistration } from '@/lib/cpd'
+import JakCertificateArtwork from './JakCertificateArtwork'
 
 /** The artwork is laid out once, at A4 landscape in CSS pixels, and scaled to
  * whatever box shows it (see CertificatePreview). Every size below is a real
@@ -26,6 +27,8 @@ export interface CertificateStyle {
  * accent colour and a frame. The keys are kept so existing certificates keep
  * their look. */
 export const CERTIFICATE_STYLES: Record<string, CertificateStyle> = {
+  // JAK Consult's own design (wave corners, partner logos, signature): see JakCertificateArtwork.
+  jak: { accent: '#0d0e4f', frame: 'single' },
   // Follows the organization theme: the accent comes from the org at render time.
   theme: { accent: '#111827', frame: 'double' },
   professional: { accent: '#111827', frame: 'double' },
@@ -63,6 +66,12 @@ export interface CertificateArtworkProps {
   cpdPoints?: number | null
   /** The holder's NMC PIN, printed so the points are credited to them. */
   nmcPin?: string | null
+  /** The certification's stored config, for designs that use more of it (JAK: partner, logos, signature). */
+  certificateConfig?: Record<string, any> | null
+  /** The programme's dates (CPD start/end), printed on the JAK design. */
+  programme?: { start_date?: string | null; end_date?: string | null } | null
+  /** ISO date of issue, used when a programme has no dates. */
+  awardedOn?: string
 }
 
 function FrameArt({ frame, accent }: CertificateStyle) {
@@ -151,6 +160,9 @@ function CertificateArtwork({
   learnerName,
   cpdPoints,
   nmcPin,
+  certificateConfig,
+  programme,
+  awardedOn,
 }: CertificateArtworkProps) {
   const { t, i18n } = useTranslation()
   const org = useOrg() as any
@@ -161,6 +173,25 @@ function CertificateArtwork({
   const signer = certificateInstructor?.trim()
   const isCpd = typeof cpdPoints === 'number' && cpdPoints > 0
   const providerReg = cpdProviderRegistration()
+
+  if (certificatePattern === 'jak') {
+    return (
+      <JakCertificateArtwork
+        certificationName={certificationName}
+        certificationType={certificationType}
+        certificateInstructor={signer}
+        certificateId={certificateId}
+        awardedDate={awardedDate}
+        awardedOn={awardedOn}
+        learnerName={learnerName}
+        qr={qr}
+        cpdPoints={cpdPoints}
+        nmcPin={nmcPin}
+        programme={programme}
+        config={certificateConfig}
+      />
+    )
+  }
 
   const caption: React.CSSProperties = {
     fontSize: 11,

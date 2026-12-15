@@ -1,3 +1,4 @@
+import { courseCpd } from '@/lib/cpd'
 import { Medal, Trophy } from '@phosphor-icons/react'
 import CertificateDesigner, { type CertificateDesignValues } from '@components/Objects/Certificates/CertificateDesigner';
 import { Switch } from '@components/ui/switch';
@@ -132,6 +133,10 @@ function CertificateSettings() {
       certification_type: config.certification_type || 'completion',
       certificate_pattern: config.certificate_pattern || 'professional',
       certificate_instructor: config.certificate_instructor || instructor,
+      partner_name: config.partner_name || '',
+      partner_logos: config.partner_logos || '',
+      signer_title: config.signer_title || '',
+      signature_image: config.signature_image || '',
     };
   }, [existingCertification, courseStructure?.authors, courseStructure?.name, courseStructure?.description]);
 
@@ -227,6 +232,7 @@ function CertificateSettings() {
             values={values}
             errors={errors}
             onChange={(field, value) => draft.set({ ...values, [field]: value })}
+            programme={courseCpd(courseStructure)}
           />
         ) : (
           <EmptyState

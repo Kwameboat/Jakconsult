@@ -15,9 +15,10 @@ import CertificatePreview from '@components/Dashboard/Pages/Course/EditCourseCer
 import { CERTIFICATE_PATTERN_KEYS, getCertificateStyle } from '@components/Objects/Certificates/CertificateArtwork'
 import { useOrg } from '@components/Contexts/OrgContext'
 import { orgThemeColors } from '@/lib/theme/orgTheme'
+import JakDesignFields from './JakDesignFields'
 
 export const CERTIFICATE_TYPES = [
-  'completion', 'achievement', 'assessment', 'participation', 'mastery',
+  'competency', 'completion', 'achievement', 'assessment', 'participation', 'mastery',
   'professional', 'continuing', 'workshop', 'specialization',
 ]
 
@@ -27,12 +28,33 @@ export interface CertificateDesignValues {
   certification_type: string
   certificate_pattern: string
   certificate_instructor: string
+  /** JAK design: "… in partnership with {partner_name}". */
+  partner_name?: string
+  /** JAK design: uploaded partner logo files, comma-separated, shown top right. */
+  partner_logos?: string
+  /** JAK design: the signer's title under their name. */
+  signer_title?: string
+  /** JAK design: uploaded image of the signature. */
+  signature_image?: string
 }
 
 /** A miniature of a style's frame, for the picker. */
 function StyleSwatch({ pattern }: { pattern: string }) {
   const org = useOrg() as any
   const { accent, frame } = getCertificateStyle(pattern, orgThemeColors(org).accent)
+  if (pattern === 'jak') {
+    return (
+      <div className="relative w-full aspect-[1123/794] rounded-[3px] shadow-sm ring-1 ring-black/5 overflow-hidden" style={{ background: '#fbf8f1' }}>
+        <div className="absolute -top-[30%] -start-[18%] w-[45%] h-[90%] rounded-full" style={{ background: '#0d0e4f', boxShadow: '4px 0 0 #ef0000' }} />
+        <div className="absolute -bottom-[30%] -end-[18%] w-[45%] h-[90%] rounded-full" style={{ background: '#0d0e4f', boxShadow: '-4px 0 0 #ef0000' }} />
+        <div className="absolute inset-0 flex flex-col items-center justify-center gap-[6%]">
+          <div className="h-[8%] w-[40%] rounded-sm bg-black" />
+          <div className="h-[4%] w-[24%] rounded-full" style={{ background: '#ef0000' }} />
+          <div className="h-[3%] w-[44%] rounded-full bg-gray-300" />
+        </div>
+      </div>
+    )
+  }
   const ring = frame === 'hairline' || frame === 'bar' || frame === 'brackets' ? '#e5e7eb' : accent
   return (
     <div className="relative w-full aspect-[1123/794] bg-white rounded-[3px] shadow-sm ring-1 ring-black/5">
@@ -65,11 +87,14 @@ function CertificateDesigner({
   errors = {},
   onChange,
   footer,
+  programme,
 }: {
   values: CertificateDesignValues
   errors?: Partial<Record<keyof CertificateDesignValues, string>>
   onChange: (field: keyof CertificateDesignValues, value: string) => void
   footer?: React.ReactNode
+  /** The course's CPD dates, so the JAK preview shows the programme date. */
+  programme?: { start_date?: string | null; end_date?: string | null } | null
 }) {
   const { t } = useTranslation()
 
@@ -164,6 +189,8 @@ function CertificateDesigner({
           </div>
         </div>
 
+        {values.certificate_pattern === 'jak' && <JakDesignFields values={values} onChange={onChange} />}
+
         {footer}
       </Form.Root>
 
@@ -176,6 +203,8 @@ function CertificateDesigner({
               certificationType={values.certification_type}
               certificatePattern={values.certificate_pattern}
               certificateInstructor={values.certificate_instructor}
+              certificateConfig={values}
+              programme={programme}
             />
           </div>
           <p className="text-xs text-gray-500 mt-3 text-center">{t('certificate.designer.preview_hint')}</p>

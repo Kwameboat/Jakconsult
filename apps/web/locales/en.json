@@ -5941,6 +5941,7 @@
           "certificate_instructor_placeholder": "e.g., Dr. Jane Smith"
         },
         "types": {
+          "competency": "Competency",
           "completion": "Course Completion",
           "achievement": "Achievement Based",
           "assessment": "Assessment Based",
@@ -5952,6 +5953,10 @@
           "specialization": "Specialization"
         },
         "patterns": {
+          "jak": {
+            "name": "JAK Consult",
+            "description": "Wave corners, partner logos and signature"
+          },
           "royal": {
             "name": "Royal",
             "description": "Ornate with crown motifs"

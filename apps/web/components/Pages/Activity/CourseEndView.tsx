@@ -224,6 +224,9 @@ const CourseEndView: React.FC<CourseEndViewProps> = ({
       learnerName,
       cpdPoints: userCertificate.cpd?.points ?? null,
       nmcPin: userCertificate.user?.nmc_pin ?? null,
+      certificateConfig: config,
+      programme: userCertificate.cpd ?? null,
+      awardedOn: userCertificate.certificate_user.created_at,
       awardedDate: new Date(userCertificate.certificate_user.created_at).toLocaleDateString(
         i18n.language === 'fr' ? 'fr-FR' : 'en-US',
         { year: 'numeric', month: 'long', day: 'numeric' },

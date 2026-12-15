@@ -79,6 +79,9 @@ function CertificateVerificationPage({ certificateUuid }: { certificateUuid: str
         learnerName,
         cpdPoints: course?.cpd?.points ?? null,
         nmcPin: holder.nmc_pin ?? null,
+        certificateConfig: config,
+        programme: course?.cpd ?? null,
+        awardedOn: record.certificate_user.created_at,
       }}
       issuerName={org.name}
       issuedAt={record.certificate_user.created_at}

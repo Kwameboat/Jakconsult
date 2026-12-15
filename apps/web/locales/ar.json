@@ -6331,6 +6331,7 @@
           "certificate_instructor_placeholder": "مثال: د. أحمد محمد"
         },
         "types": {
+          "competency": "الكفاءة",
           "completion": "إكمال دورة",
           "achievement": "إنجاز",
           "assessment": "بناءً على التقييم",
@@ -6342,6 +6343,10 @@
           "specialization": "تخصص"
         },
         "patterns": {
+          "jak": {
+            "name": "JAK Consult",
+            "description": "زوايا متموجة وشعارات الشركاء والتوقيع"
+          },
           "royal": {
             "name": "ملكي",
             "description": "مزين بزخارف التاج"
