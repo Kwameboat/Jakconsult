@@ -3,7 +3,7 @@ import "server-only";
 // itself: each helper asks the API to send a registered billing template
 // (POST cloud_internal/send_billing_email), so billing mail uses the same
 // layout, provider, suppression list and plain-text part as every other
-// LearnHouse email (apps/api/src/services/email).
+// JAK Consult email (apps/api/src/services/email).
 //
 // Every caller still invokes these with `.catch(...)`, and they never throw:
 // a mail failure (or an unconfigured deploy) must never block the Stripe flow.

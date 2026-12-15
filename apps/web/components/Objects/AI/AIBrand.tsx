@@ -7,7 +7,7 @@ import lrnaiIcon from 'public/lrnai_icon.png'
 import aiAppIcon from 'public/learnhouse_ai_simple_colored.png'
 import aiAvatar from 'public/ai_avatar.png'
 
-// LearnHouse AI brand kit. Every AI feature wears the same mark and the same
+// JAK Consult AI brand kit. Every AI feature wears the same mark and the same
 // navy-to-violet gradient, so learners and authors can tell at a glance that
 // something is AI-powered. The rest of the app keeps a very light relief; the
 // gradient is the one exception, reserved for AI identity.
@@ -47,7 +47,7 @@ type AIMarkProps = {
   /** Outer size in px. The source PNG is 160px, so it stays crisp up to ~64. */
   size?: number
   /**
-   * app   – the LearnHouse AI logo (white "l" and star on the navy-to-violet
+   * app   – the JAK Consult AI logo (white "l" and star on the navy-to-violet
    *         rounded square). The default, on light and dark surfaces alike.
    * tile  – legacy alias of app.
    * plain – the bare white star, only for spots where the full logo can't fit.

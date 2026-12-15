@@ -55,7 +55,7 @@ def migrate(
     status: Annotated[bool, typer.Option("--status", help="Only show the database and code revisions")] = False,
     strict: Annotated[bool, typer.Option("--strict", help="Fail if the models needed schema the migrations didn't provide (CI)")] = False,
 ):
-    """Bring the database schema to this version of LearnHouse.
+    """Bring the database schema to this version of JAK Consult.
 
     The API does this on startup unless LEARNHOUSE_AUTO_MIGRATE=false; run it
     yourself to migrate ahead of a deploy (the Kubernetes chart does) or to
@@ -94,7 +94,7 @@ def migrate(
 def install(
     short: Annotated[bool, typer.Option(help="Install with predefined values")] = False
 ):
-    """Install LearnHouse: schema, default elements, organization, and admin user.
+    """Install JAK Consult: schema, default elements, organization, and admin user.
 
     Typer entry point; uses asyncio.run because no loop is running yet.
     Programmatic async callers (FastAPI lifespan, etc.) should await

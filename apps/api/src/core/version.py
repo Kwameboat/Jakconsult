@@ -1,4 +1,4 @@
-"""The LearnHouse version this API reports (OpenAPI docs, ``app.version``).
+"""The JAK Consult version this API reports (OpenAPI docs, ``app.version``).
 
 One source of truth instead of a literal in ``app.py`` that drifted from the
 release: ``LEARNHOUSE_VERSION`` when the deployment sets it (e.g. from the

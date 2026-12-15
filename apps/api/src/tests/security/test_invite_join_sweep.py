@@ -911,8 +911,8 @@ def test_dates_and_sender_line_in_the_emails_language():
     for lang in SUPPORTED_LANGUAGES:
         assert human_date(day, lang)
         line = t(lang, "common.sent_by", org="Acme")
-        assert "Acme" in line and "LearnHouse" in line and "{org}" not in line
-    assert layout.sent_by("fr", "Acme") == "Envoyé par Acme via LearnHouse"
+        assert "Acme" in line and "JAK Consult" in line and "{org}" not in line
+    assert layout.sent_by("fr", "Acme") == "Envoyé par Acme via JAK Consult"
 
 
 def test_invited_webhook_schema_matches_its_payload():

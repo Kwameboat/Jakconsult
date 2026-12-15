@@ -1,4 +1,4 @@
-// The LearnHouse version this web build was made from, for the dashboard
+// The JAK Consult version this web build was made from, for the dashboard
 // sidebar. Both values are inlined at build time by next.config.js.
 
 export type LearnHouseVersion = {

@@ -12,12 +12,12 @@ export const dynamic = 'force-dynamic'
 
 export const metadata: Metadata = {
   title: {
-    template: '%s | LearnHouse Backoffice',
-    default: 'LearnHouse Backoffice',
+    template: '%s | JAK Consult Backoffice',
+    default: 'JAK Consult Backoffice',
   },
 }
 
-// LearnHouse Backoffice is Enterprise Edition. This shell wraps everything
+// JAK Consult Backoffice is Enterprise Edition. This shell wraps everything
 // under /backoffice, including /backoffice/login, which sits outside the
 // (dashboard) route group. On an OSS deployment it returns the screen and
 // short-circuits BackofficeProviders, so no session is bootstrapped and no login

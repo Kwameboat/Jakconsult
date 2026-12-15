@@ -54,7 +54,7 @@ export default function AuthBrandingTab({
   const org = useOrg() as any
   const session = useLHSession() as any
   const accessToken = session?.data?.tokens?.access_token
-  // Enterprise orgs do not show the LearnHouse mark on the sign-in panel.
+  // Enterprise orgs do not show the JAK Consult mark on the sign-in panel.
   const isWhiteLabel = isWhiteLabelPlan(usePlan())
   const [uploading, setUploading] = React.useState(false)
   const fileRef = React.useRef<HTMLInputElement>(null)

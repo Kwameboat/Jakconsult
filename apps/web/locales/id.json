@@ -48,11 +48,11 @@
     "help": "Bantuan",
     "help_menu": {
       "documentation": "Dokumentasi",
-      "website": "Situs Web LearnHouse",
+      "website": "Situs Web JAK Consult",
       "discord": "Discord",
       "report_feedback": "Laporkan Masalah atau Umpan Balik",
       "feedback_title": "Kirim Umpan Balik",
-      "feedback_description": "Bantu kami meningkatkan LearnHouse dengan berbagi pemikiran Anda, melaporkan bug, atau menyarankan fitur baru.",
+      "feedback_description": "Bantu kami meningkatkan JAK Consult dengan berbagi pemikiran Anda, melaporkan bug, atau menyarankan fitur baru.",
       "feedback_placeholder": "Beritahu kami apa yang Anda pikirkan...",
       "feedback_success": "Terima kasih atas umpan balik Anda!",
       "send_feedback": "Kirim Umpan Balik",
@@ -268,7 +268,7 @@
         },
         "custom_domains": {
           "title": "Mengajar di domain Anda sendiri",
-          "b1": "learn.yourschool.com, bukan alamat LearnHouse",
+          "b1": "learn.yourschool.com, bukan alamat JAK Consult",
           "b2": "Sertifikat SSL disertakan dan diperpanjang untuk Anda",
           "b3": "Pelajar tetap masuk di domain Anda"
         },
@@ -474,7 +474,7 @@
     "billing": "Tagihan",
     "create_organization": "Buat organisasi",
     "start_your_own_organization": "Buat organisasi Anda sendiri",
-    "copyright": "© {{year}} LearnHouse, Inc.",
+    "copyright": "© {{year}} JAK Consult",
     "delete_organization_error": "Tidak dapat menghapus organisasi ini. Silakan coba lagi.",
     "org_actions": "Tindakan organisasi",
     "manage_upgrade": "Kelola / Tingkatkan",
@@ -644,11 +644,11 @@
     "privacy_policy": "Kebijakan Privasi",
     "image_title_forgot": "Atur ulang kata sandi Anda.",
     "image_subtitle_forgot": "Kami akan membantu Anda kembali ke akun Anda dalam sekejap.",
-    "image_title_login": "Selamat datang kembali di LearnHouse.",
+    "image_title_login": "Selamat datang kembali di JAK Consult.",
     "image_subtitle_login": "Lanjutkan dari tempat Anda berhenti: kursus, siswa, dan alat Anda sudah menanti.",
     "image_title_reset": "Hampir selesai.",
     "image_subtitle_reset": "Buat kata sandi yang kuat untuk menjaga keamanan akun Anda.",
-    "image_title_signup": "Mulai mengajar dengan LearnHouse.",
+    "image_title_signup": "Mulai mengajar dengan JAK Consult.",
     "image_subtitle_signup": "Buat akun Anda dan luncurkan kursus pertama Anda dalam hitungan menit.",
     "image_title_verify": "Verifikasi email Anda.",
     "image_subtitle_verify": "Satu langkah cepat untuk mengamankan akun Anda dan memulai.",
@@ -1021,14 +1021,14 @@
     "import": {
       "scorm_package": "Paket SCORM",
       "scorm_description": "Impor paket SCORM 1.2 atau SCORM 2004",
-      "learnhouse_courses": "Kursus LearnHouse",
-      "learnhouse_description": "Impor kursus yang diekspor dari LearnHouse",
+      "learnhouse_courses": "Kursus JAK Consult",
+      "learnhouse_description": "Impor kursus yang diekspor dari JAK Consult",
       "upload_package": "Unggah Paket",
       "configure": "Konfigurasi",
       "complete": "Selesai",
       "click_to_upload": "Klik untuk mengunggah atau seret dan lepas",
-      "learnhouse_format": "Ekspor kursus LearnHouse (.zip)",
-      "learnhouse_info": "Unggah paket ekspor kursus LearnHouse (.zip). Anda dapat memilih kursus mana yang akan diimpor dan mengkonfigurasi opsi impor.",
+      "learnhouse_format": "Ekspor kursus JAK Consult (.zip)",
+      "learnhouse_info": "Unggah paket ekspor kursus JAK Consult (.zip). Anda dapat memilih kursus mana yang akan diimpor dan mengkonfigurasi opsi impor.",
       "analyze_package": "Analisis Paket",
       "ready_to_analyze": "Siap untuk dianalisis",
       "invalid_file_format": "Silakan unggah file .zip",
@@ -1079,7 +1079,7 @@
       "lms_ready_to_convert": "Siap dikonversi",
       "lms_invalid_file_format": "Silakan unggah file .mbz, .imscc, .zip, atau .tar.gz",
       "lms_file_too_large": "Ekspor melebihi batas unggah {{size}} MB",
-      "lms_info": "Ekspor dikonversi menjadi konten LearnHouse di server. Kursus besar dapat memakan waktu beberapa menit, jadi biarkan jendela ini tetap terbuka hingga selesai.",
+      "lms_info": "Ekspor dikonversi menjadi konten JAK Consult di server. Kursus besar dapat memakan waktu beberapa menit, jadi biarkan jendela ini tetap terbuka hingga selesai.",
       "lms_start": "Unggah dan Konversi",
       "lms_uploading": "Mengunggah... {{progress}}%",
       "lms_upload_finishing": "Menyelesaikan unggahan...",
@@ -4426,7 +4426,7 @@
     "not_supported_title": "Aktivitas ini tidak didukung",
     "not_supported_description": "Tipe aktivitas ini memerlukan autentikasi dan tidak dapat disematkan.",
     "visit_activity": "Kunjungi Halaman Aktivitas",
-    "powered_by": "Didukung oleh LearnHouse"
+    "powered_by": "Didukung oleh JAK Consult"
   },
   "assignments": {
     "submit_assignment": "Kirim Tugas",
@@ -4902,7 +4902,7 @@
     "stripe_wait": "Harap tunggu sementara kami selesai mengatur integrasi Stripe Anda...",
     "stripe_return": "Anda sekarang dapat kembali ke dasbor untuk mulai menggunakan pembayaran.",
     "stripe_retry": "Silakan coba lagi atau hubungi dukungan jika masalah berlanjut.",
-    "stripe_login_required": "Anda belum masuk ke LearnHouse di browser ini. Masuklah, lalu mulai koneksi lagi dari pengaturan pembayaran Anda.",
+    "stripe_login_required": "Anda belum masuk ke JAK Consult di browser ini. Masuklah, lalu mulai koneksi lagi dari pengaturan pembayaran Anda.",
     "subscription": "Langganan",
     "benefits": "Manfaat:",
     "min_price": "Harga minimum:",
@@ -5330,7 +5330,7 @@
           "rate_limited": "Terlalu banyak percobaan. Harap tunggu sebentar lalu coba lagi.",
           "status_error": "Tidak dapat memuat pengaturan dua faktor Anda.",
           "copy_failed": "Tidak dapat menyalin. Silakan pilih teks dan salin secara manual.",
-          "codes_file_header": "Kode cadangan dua faktor LearnHouse. Setiap kode hanya dapat digunakan sekali.",
+          "codes_file_header": "Kode cadangan dua faktor JAK Consult. Setiap kode hanya dapat digunakan sekali.",
           "already_enabled": "Autentikasi dua faktor sudah diaktifkan pada akun ini.",
           "setup_failed": "Tidak dapat memulai penyiapan dua faktor. Silakan coba lagi.",
           "enabled_toast": "Autentikasi dua faktor kini diaktifkan.",
@@ -5549,7 +5549,7 @@
           "description": "Konfigurasikan pengaturan pribadi, kata sandi, email Anda"
         }
       },
-      "learnhouse_university": "Universitas LearnHouse",
+      "learnhouse_university": "Universitas JAK Consult",
       "welcome_back": "Selamat datang kembali",
       "plan": "paket",
       "create_course": "Buat Kursus",
@@ -5604,8 +5604,8 @@
       "import_course": "Impor kursus",
       "import_scorm": "Impor SCORM",
       "import_scorm_description": "Impor paket SCORM untuk membuat kursus baru",
-      "import_learnhouse": "Impor Kursus LearnHouse",
-      "import_learnhouse_description": "Impor kursus yang diekspor dari LearnHouse",
+      "import_learnhouse": "Impor Kursus JAK Consult",
+      "import_learnhouse_description": "Impor kursus yang diekspor dari JAK Consult",
       "import_select_type": "Pilih jenis kursus yang akan diimpor",
       "import_lms": "Impor dari LMS Lain",
       "import_lms_description": "Konversi kursus yang diekspor dari platform pembelajaran lain",
@@ -7195,8 +7195,8 @@
         "email_sender_name_desc": "Nama yang dilihat penerima pada email yang dikirim untuk organisasi ini: tautan login, reset kata sandi, undangan, email verifikasi, dan email selamat datang. Email tersebut juga membawa logo Anda, warna merek pada tombol, dan pengaturan watermark Anda. Hanya namanya yang berubah di sini; alamat pengirim tetap milik platform, yang menjaga email ini lolos pemeriksaan SPF dan DKIM. Biarkan kosong untuk menggunakan default platform.",
         "default_language": "Bahasa default",
         "default_language_desc": "Bahasa yang dilihat pengunjung baru secara default dan bahasa yang digunakan untuk email yang dikirim atas nama organisasi ini. Anggota tetap dapat mengganti bahasa antarmuka mereka.",
-        "watermark_label": "Watermark \"Made with LearnHouse\"",
-        "watermark_desc": "Tampilkan watermark branding LearnHouse di halaman organisasi Anda",
+        "watermark_label": "Watermark \"Made with JAK Consult\"",
+        "watermark_desc": "Tampilkan watermark branding JAK Consult di halaman organisasi Anda",
         "watermark_free_plan": "Watermark selalu ditampilkan pada paket gratis",
         "watermark_opt_in": "Disembunyikan di paket Anda. Aktifkan untuk menampilkan lencana di halaman organisasi Anda."
       },
@@ -7348,7 +7348,7 @@
         },
         "previews": {
           "thumbnail_title": "Thumbnail",
-          "thumbnail_desc": "Gambar sampul organisasi Anda saat dicantumkan atau dibagikan: di halaman jelajah LearnHouse dan pada pratinjau tautan.",
+          "thumbnail_desc": "Gambar sampul organisasi Anda saat dicantumkan atau dibagikan: di halaman jelajah JAK Consult dan pada pratinjau tautan.",
           "thumbnail_add": "Tambah thumbnail",
           "thumbnail_replace": "Ganti thumbnail",
           "gallery_title": "Galeri pratinjau",
@@ -8154,7 +8154,7 @@
         },
         "beta": "Beta",
         "active_zaps_other": "{{count}} Zap aktif",
-        "zapier_description": "Hubungkan LearnHouse ke ribuan aplikasi tanpa menulis kode.",
+        "zapier_description": "Hubungkan JAK Consult ke ribuan aplikasi tanpa menulis kode.",
         "manage_zaps": "Kelola Zap",
         "connect": "Hubungkan",
         "add_endpoint": "Tambah Endpoint",
@@ -8251,7 +8251,7 @@
           "regenerate_failed": "Gagal membuat ulang token"
         },
         "docs_subtitle": "Jelajahi dan uji endpoint API menggunakan token API Anda",
-        "contact_support": "Hubungi dukungan LearnHouse",
+        "contact_support": "Hubungi dukungan JAK Consult",
         "name": "Nama",
         "token_prefix": "Awalan Token",
         "last_used": "Terakhir Digunakan",
@@ -8589,7 +8589,7 @@
           "footer_title": "Footer",
           "language_desc": "Bahasa default dan nama pada email yang dikirim atas nama organisasi Anda.",
           "language_title": "Bahasa & email",
-          "profile_desc": "Cara organisasi Anda dinamai dan dideskripsikan di seluruh LearnHouse.",
+          "profile_desc": "Cara organisasi Anda dinamai dan dideskripsikan di seluruh JAK Consult.",
           "profile_title": "Profil"
         },
         "landing": {
@@ -8606,8 +8606,8 @@
           "preview_empty": "Tidak ada tautan yang terlihat"
         },
         "other": {
-          "branding_desc": "Menentukan apakah logo LearnHouse tampil di halaman publik Anda.",
-          "branding_title": "Branding LearnHouse",
+          "branding_desc": "Menentukan apakah logo JAK Consult tampil di halaman publik Anda.",
+          "branding_title": "Branding JAK Consult",
           "delete_script_title": "Hapus skrip ini?",
           "edit_script": "Edit skrip"
         },
@@ -8640,8 +8640,8 @@
           "contract": "Ditagih sesuai kontrak",
           "free": "Tidak perlu pembayaran",
           "poc": "Gratis sampai {{date}}, lalu kembali ke {{plan}}",
-          "trial": "Uji coba yang diatur bersama tim LearnHouse",
-          "suspended": "Akses dibatasi. Hubungi LearnHouse untuk memulihkannya.",
+          "trial": "Uji coba yang diatur bersama tim JAK Consult",
+          "suspended": "Akses dibatasi. Hubungi JAK Consult untuk memulihkannya.",
           "licensed": "Di-host sendiri dengan lisensi Enterprise Edition, tanpa batas paket",
           "community": "Community Edition yang di-host sendiri, tanpa batas paket",
           "billing_page": "Faktur dan detail pembayaran ada di halaman tagihan",
@@ -8668,9 +8668,9 @@
           "ended_desc": "Kembali ke {{plan}} sejak {{date}}. Upgrade untuk mendapatkan kembali fitur POC.",
           "contact": "Kontak Anda",
           "trial_title": "Uji coba",
-          "trial_desc": "Organisasi Anda sedang dalam uji coba yang diatur oleh tim LearnHouse. Fitur paket Anda berlaku sampai uji coba dikonversi atau berakhir.",
+          "trial_desc": "Organisasi Anda sedang dalam uji coba yang diatur oleh tim JAK Consult. Fitur paket Anda berlaku sampai uji coba dikonversi atau berakhir.",
           "suspended_title": "Organisasi ditangguhkan",
-          "suspended_desc": "Beberapa fitur dijeda. Hubungi tim LearnHouse untuk memulihkan akses penuh."
+          "suspended_desc": "Beberapa fitur dijeda. Hubungi tim JAK Consult untuk memulihkan akses penuh."
         },
         "license": {
           "title": "Lisensi",
@@ -8698,7 +8698,7 @@
         },
         "features": {
           "title": "Fitur",
-          "desc": "Semua yang ada di LearnHouse dan apakah paket Anda memilikinya.",
+          "desc": "Semua yang ada di JAK Consult dan apakah paket Anda memilikinya.",
           "filter_all": "Semua",
           "filter_have": "Di paket Anda",
           "filter_missing": "Tidak di paket Anda",
@@ -8714,7 +8714,7 @@
           },
           "on": "Aktif",
           "off": "Nonaktif",
-          "off_platform": "Dinonaktifkan oleh LearnHouse",
+          "off_platform": "Dinonaktifkan oleh JAK Consult",
           "change": "Ubah",
           "up_to": "Hingga {{formatted}}",
           "per_month": "{{formatted}} email per bulan",
@@ -8759,7 +8759,7 @@
             "scim": "Provisioning SCIM",
             "audit_logs": "Log audit",
             "custom_domain": "Domain kustom",
-            "remove_watermark": "Tanpa watermark LearnHouse",
+            "remove_watermark": "Tanpa watermark JAK Consult",
             "peer_review": "Tinjauan sejawat",
             "xapi": "xAPI & LRS"
           }
@@ -8796,7 +8796,7 @@
         "jump_to": "Lompat ke bagian",
         "sections": {
           "organization": "Organisasi",
-          "organization_desc": "Nama dan deskripsi organisasi Anda di LearnHouse.",
+          "organization_desc": "Nama dan deskripsi organisasi Anda di JAK Consult.",
           "contact": "Kontak & tautan",
           "contact_desc": "Email kontak dan tautan yang ditampilkan di halaman publik Anda.",
           "language": "Bahasa & email",
@@ -10091,7 +10091,7 @@
         "analytics": {
           "locked_title": "Analitik per pelajar",
           "locked_plan": "Waktu belajar, riwayat koneksi, semua jawaban, dan ekspor setara bukti hukum untuk setiap pelajar tersedia di paket Pro.",
-          "locked_edition": "Waktu belajar, riwayat koneksi, semua jawaban, dan ekspor setara bukti hukum untuk setiap pelajar tersedia di LearnHouse Enterprise.",
+          "locked_edition": "Waktu belajar, riwayat koneksi, semua jawaban, dan ekspor setara bukti hukum untuk setiap pelajar tersedia di JAK Consult Enterprise.",
           "feature_time": "Waktu per kursus",
           "feature_connections": "Koneksi",
           "feature_answers": "Jawaban tugas",
@@ -11481,7 +11481,7 @@
         "first_request_returns": "Mengembalikan array kursus dalam format JSON.",
         "first_request_title": "Kirim permintaan pertama Anda",
         "hero_subtitle": "Gunakan REST API, hubungkan aplikasi AI lewat MCP, dan tanggapi event dengan webhook. Semua yang Anda perlukan untuk memulai ada di halaman ini.",
-        "hero_title": "Bangun di atas LearnHouse",
+        "hero_title": "Bangun di atas JAK Consult",
         "mcp_endpoint": "Endpoint MCP",
         "org_id": "ID organisasi",
         "org_slug": "Slug organisasi",
@@ -11515,7 +11515,7 @@
             "title": "Tambahkan domain kustom"
           },
           "mcp": {
-            "description": "Gunakan LearnHouse dari Claude, ChatGPT, Cursor, dan klien MCP lainnya.",
+            "description": "Gunakan JAK Consult dari Claude, ChatGPT, Cursor, dan klien MCP lainnya.",
             "title": "Hubungkan aplikasi AI lewat MCP"
           },
           "request": {
@@ -11982,8 +11982,8 @@
       "connections_title": "Aplikasi terhubung",
       "copied": "Disalin",
       "copy": "Salin",
-      "description": "Izinkan anggota memakai LearnHouse dari Claude, ChatGPT, Cursor, dan aplikasi AI lain yang mendukung MCP. Setiap anggota masuk dengan akunnya sendiri, memilih organisasi ini, lalu memilih akses hanya baca atau baca dan edit. Aplikasi tidak pernah bisa melakukan lebih dari yang diizinkan peran anggota.",
-      "description_member": "Gunakan LearnHouse dari Claude, ChatGPT, Cursor, dan aplikasi AI lain yang mendukung MCP. Anda masuk dengan akun ini, memilih organisasi, lalu memilih akses hanya baca atau baca dan edit. Aplikasi tidak pernah bisa melakukan lebih dari yang diizinkan peran Anda.",
+      "description": "Izinkan anggota memakai JAK Consult dari Claude, ChatGPT, Cursor, dan aplikasi AI lain yang mendukung MCP. Setiap anggota masuk dengan akunnya sendiri, memilih organisasi ini, lalu memilih akses hanya baca atau baca dan edit. Aplikasi tidak pernah bisa melakukan lebih dari yang diizinkan peran anggota.",
+      "description_member": "Gunakan JAK Consult dari Claude, ChatGPT, Cursor, dan aplikasi AI lain yang mendukung MCP. Anda masuk dengan akun ini, memilih organisasi, lalu memilih akses hanya baca atau baca dan edit. Aplikasi tidak pernah bisa melakukan lebih dari yang diizinkan peran Anda.",
       "disconnect": "Putuskan",
       "how_to": "Cara menghubungkan",
       "last_used": "terakhir dipakai {{date}}",
@@ -12009,22 +12009,22 @@
         "claude": [
           "Buka Claude dan masuk ke Settings > Connectors.",
           "Pilih Add custom connector lalu tempel {{url}}.",
-          "Klik Connect, masuk ke LearnHouse, dan pilih organisasi ini."
+          "Klik Connect, masuk ke JAK Consult, dan pilih organisasi ini."
         ],
         "chatgpt": [
           "Buka ChatGPT dan masuk ke Settings > Apps and connectors.",
           "Tambahkan custom connector (mode pengembang mungkin perlu diaktifkan) lalu tempel {{url}}.",
-          "Masuk ke LearnHouse saat diminta dan pilih organisasi ini."
+          "Masuk ke JAK Consult saat diminta dan pilih organisasi ini."
         ],
         "cursor": [
           "Buka Cursor Settings > MCP dan tambahkan server baru.",
           "Gunakan URL {{url}} sebagai server HTTP streamable.",
-          "Cursor membuka LearnHouse agar Anda bisa masuk."
+          "Cursor membuka JAK Consult agar Anda bisa masuk."
         ],
         "vscode": [
           "Jalankan perintah MCP: Add Server dan pilih HTTP.",
           "Tempel {{url}} dan beri nama.",
-          "Mulai server dan masuk ke LearnHouse saat diminta."
+          "Mulai server dan masuk ke JAK Consult saat diminta."
         ],
         "claude_code": [
           "Jalankan: claude mcp add --transport http learnhouse {{url}}",
@@ -12937,7 +12937,7 @@
         "atlas": "Atlas",
         "system": "Sistem",
         "scim": "SCIM (penyedia identitas)",
-        "support": "LearnHouse"
+        "support": "JAK Consult"
       },
       "category": {
         "auth": "Masuk",
@@ -12961,7 +12961,7 @@
         "unknown": "Seseorang",
         "via_token": "melalui {{name}}",
         "scim": "Penyedia identitas Anda",
-        "support": "LearnHouse"
+        "support": "JAK Consult"
       },
       "target": {
         "fallback": "sebuah item"
@@ -17706,10 +17706,10 @@
       },
       "teach_the_world": {
         "title": "Belajar & berkembang",
-        "description": "Sumber daya untuk membantu Anda memaksimalkan LearnHouse.",
+        "description": "Sumber daya untuk membantu Anda memaksimalkan JAK Consult.",
         "classroom": "Kelas",
         "classroom_desc": "Pelajari cara mengembangkan dan mengelola kursus Anda",
-        "university": "Universitas LearnHouse",
+        "university": "Universitas JAK Consult",
         "university_desc": "Panduan, tips, dan praktik terbaik"
       },
       "add_content": {
@@ -17754,7 +17754,7 @@
       }
     },
     "welcome": {
-      "title": "Selamat datang di LearnHouse",
+      "title": "Selamat datang di JAK Consult",
       "subtitle": "Buat kursus, undang pembelajar, dan bagikan pengetahuan dengan dunia.",
       "get_started": "Mulai",
       "features_title": "Semua yang Anda butuhkan",
@@ -17872,7 +17872,7 @@
     "launch_plan": "Rencana peluncuran",
     "subtitle": "Enam langkah singkat menuju akademi yang aktif. Setiap langkah dilengkapi video.",
     "watch_tour": "Tonton tur",
-    "tour_title": "Selamat datang di LearnHouse",
+    "tour_title": "Selamat datang di JAK Consult",
     "steps_title": "Langkah",
     "step_number": "Langkah {{n}}",
     "progress_count": "{{done}} dari {{total}} selesai",
@@ -18697,7 +18697,7 @@
         "title": "Ingin mencoba?",
         "body": "Kunjungi",
         "link": "halaman Pengembang",
-        "suffix": "untuk mencoba LearnHouse."
+        "suffix": "untuk mencoba JAK Consult."
       },
       "validation": {
         "required": "Wajib diisi",
@@ -19140,7 +19140,7 @@
       "stripe_title": "Pembayaran kartu dengan Stripe",
       "stripe_body": "Hubungkan akun Stripe untuk berjualan dengan Stripe Checkout, langganan, uji coba, dan kode promo.",
       "any_tool_title": "Jual dengan alat apa pun",
-      "any_tool_body": "Sudah berjualan di Gumroad, Paddle, Lemon Squeezy, Shopify, atau lewat faktur? Lanjutkan saja. LearnHouse hanya perlu tahu siapa yang sudah membayar.",
+      "any_tool_body": "Sudah berjualan di Gumroad, Paddle, Lemon Squeezy, Shopify, atau lewat faktur? Lanjutkan saja. JAK Consult hanya perlu tahu siapa yang sudah membayar.",
       "step1_title": "Buat produk",
       "step1_body": "Pilih <strong>Halaman pembayaran sendiri</strong> lalu tempel tautan pembayaran Anda, atau pilih <strong>Hanya undangan</strong>.",
       "step2_title": "Buat token API",
@@ -19309,25 +19309,25 @@
       "missing_code": "Tautan ini tidak memiliki kode masuk. Buka aktivitas dari LMS Anda lagi.",
       "failed": "Kami tidak dapat memasukkan Anda. Buka aktivitas dari LMS Anda lagi.",
       "error_title": "Kami tidak dapat membuka halaman ini",
-      "new_tab_title": "Buka di LearnHouse",
-      "new_tab_description": "LearnHouse terbuka di tabnya sendiri agar pekerjaan Anda tersimpan.",
+      "new_tab_title": "Buka di JAK Consult",
+      "new_tab_description": "JAK Consult terbuka di tabnya sendiri agar pekerjaan Anda tersimpan.",
       "open_course": "Lanjutkan di tab baru",
-      "signing_in": "Membuka LearnHouse…",
-      "please_wait": "Memasukkan Anda ke LearnHouse.",
+      "signing_in": "Membuka JAK Consult…",
+      "please_wait": "Memasukkan Anda ke JAK Consult.",
       "confirm_title": "Lanjutkan sebagai {{name}}?",
-      "confirm_description": "{{platform}} memasukkan Anda ke LearnHouse sebagai {{name}}. Lanjutkan hanya jika Anda baru saja membukanya dari kursus Anda.",
+      "confirm_description": "{{platform}} memasukkan Anda ke JAK Consult sebagai {{name}}. Lanjutkan hanya jika Anda baru saja membukanya dari kursus Anda.",
       "confirm_button": "Lanjutkan sebagai {{name}}",
       "confirm_platform_fallback": "LMS Anda"
     },
     "link": {
       "error_title": "Kami tidak dapat menautkan akun Anda",
       "loading": "Memuat…",
-      "title": "Tautkan akun LearnHouse Anda",
-      "description": "{{platform}} menyatakan Anda adalah {{email}}, dan akun LearnHouse dengan email tersebut sudah ada. Masuk sekali untuk menautkannya ke LMS Anda.",
+      "title": "Tautkan akun JAK Consult Anda",
+      "description": "{{platform}} menyatakan Anda adalah {{email}}, dan akun JAK Consult dengan email tersebut sudah ada. Masuk sekali untuk menautkannya ke LMS Anda.",
       "signed_in_as": "Masuk sebagai {{email}}",
       "confirm": "Tautkan akun dan lanjutkan",
       "sign_in": "Masuk untuk melanjutkan",
-      "password_label": "Kata sandi LearnHouse Anda, untuk memastikan ini Anda"
+      "password_label": "Kata sandi JAK Consult Anda, untuk memastikan ini Anda"
     },
     "select": {
       "draft": "Draf",
@@ -19335,7 +19335,7 @@
       "show_activities": "Tampilkan aktivitas",
       "error_title": "Terjadi kesalahan",
       "loading": "Memuat kursus…",
-      "deeplink_title": "Tambah konten LearnHouse",
+      "deeplink_title": "Tambah konten JAK Consult",
       "bind_title": "Pilih kursus untuk tautan ini",
       "deeplink_subtitle": "Pilih kursus, aktivitas atau tugas tunggal, komunitas, podcast, papan, plays, atau folder pustaka. Hasil kursus dan tugas dikirim ke buku nilai Anda.",
       "single_item": "LMS ini menambahkan satu item sekali. Jalankan lagi untuk menambah lebih banyak.",
@@ -19379,8 +19379,8 @@
       "connected": "Terhubung",
       "disabled": "Nonaktif",
       "incomplete": "Tidak lengkap",
-      "tool_details": "Detail LearnHouse untuk LMS Anda",
-      "tool_details_help": "Masukkan ini di LMS Anda saat mendaftarkan LearnHouse sebagai alat eksternal.",
+      "tool_details": "Detail JAK Consult untuk LMS Anda",
+      "tool_details_help": "Masukkan ini di LMS Anda saat mendaftarkan JAK Consult sebagai alat eksternal.",
       "login_url": "URL inisiasi login",
       "launch_url": "URL peluncuran / pengalihan",
       "deep_linking_url": "URL deep linking",
@@ -19397,7 +19397,7 @@
       "enabled": "Diaktifkan",
       "grade_sync_toggle": "Kirim progres ke buku nilai",
       "roster_sync_toggle": "Sinkronkan daftar kelas setiap hari",
-      "instructor_toggle": "Instruktur LMS dapat menilai di LearnHouse",
+      "instructor_toggle": "Instruktur LMS dapat menilai di JAK Consult",
       "assignment_columns_toggle": "Satu kolom buku nilai untuk setiap tugas",
       "cohort_groups_toggle": "Satu grup pengguna untuk setiap kursus LMS",
       "revoke_on_drop_toggle": "Hapus akses saat seseorang keluar dari kursus LMS",
@@ -19410,9 +19410,9 @@
       "save": "Simpan",
       "saved": "Tersimpan",
       "placements": "Penempatan",
-      "no_links": "Belum ada peluncuran. Tambahkan LearnHouse ke kursus di LMS Anda dan buka sekali.",
+      "no_links": "Belum ada peluncuran. Tambahkan JAK Consult ke kursus di LMS Anda dan buka sekali.",
       "lms_course": "Kursus LMS",
-      "learnhouse_course": "Konten LearnHouse",
+      "learnhouse_course": "Konten JAK Consult",
       "learners": "Pelajar",
       "grade_sync": "Buku nilai",
       "not_bound": "Belum terhubung",
@@ -19421,10 +19421,10 @@
       "no_grade_service": "Tidak dibagikan oleh LMS",
       "changed_in_lms": "{{count}} diubah di LMS",
       "column_errors": "{{count}} dengan kesalahan kolom",
-      "column_errors_hint": "LMS menolak nilai di beberapa kolom per tugas. Pastikan LMS menerima skor untuk kolom yang dibuat LearnHouse.",
-      "changed_in_lms_hint": "Guru mengubah nilai ini di buku nilai LMS, sehingga LearnHouse tidak lagi memperbaruinya. Klik untuk menimpanya dengan nilai LearnHouse.",
-      "overwrite_confirm": "Ganti nilai yang diubah guru di LMS dengan nilai LearnHouse?",
-      "kept_by_lms_other": "LMS masih menampilkan nilai dari guru untuk {{count}} pelajar. Hapus penimpaan nilai di buku nilai LMS agar nilai LearnHouse dapat tampil.",
+      "column_errors_hint": "LMS menolak nilai di beberapa kolom per tugas. Pastikan LMS menerima skor untuk kolom yang dibuat JAK Consult.",
+      "changed_in_lms_hint": "Guru mengubah nilai ini di buku nilai LMS, sehingga JAK Consult tidak lagi memperbaruinya. Klik untuk menimpanya dengan nilai JAK Consult.",
+      "overwrite_confirm": "Ganti nilai yang diubah guru di LMS dengan nilai JAK Consult?",
+      "kept_by_lms_other": "LMS masih menampilkan nilai dari guru untuk {{count}} pelajar. Hapus penimpaan nilai di buku nilai LMS agar nilai JAK Consult dapat tampil.",
       "not_graded": "Belum dinilai",
       "sync_roster": "Sinkronkan daftar peserta",
       "sync_grades": "Sinkronkan nilai",
@@ -19438,7 +19438,7 @@
       "rotated": "Kunci penandatanganan baru digunakan",
       "remove_link": "Hapus penempatan",
       "remove_link_confirm": "Lupakan penempatan ini? Jika LMS membukanya lagi, akan muncul kembali.",
-      "kept_by_lms_one": "LMS masih menampilkan nilai guru untuk {{count}} peserta didik. Hapus penimpaan nilai di buku nilai LMS agar nilai LearnHouse tampil."
+      "kept_by_lms_one": "LMS masih menampilkan nilai guru untuk {{count}} peserta didik. Hapus penimpaan nilai di buku nilai LMS agar nilai JAK Consult tampil."
     }
   },
   "paths": {
@@ -19909,7 +19909,7 @@
       "password_placeholder": "Masukkan kata sandi Anda",
       "signing_in": "Sedang masuk...",
       "sign_in": "Masuk",
-      "backoffice_only": "Hanya untuk tim platform LearnHouse"
+      "backoffice_only": "Hanya untuk tim platform JAK Consult"
     },
     "pages": {
       "analytics": "Analitik Global",
@@ -19957,7 +19957,7 @@
     },
     "ee_error": {
       "required_title": "Lisensi Enterprise Edition diperlukan",
-      "required_desc": "Endpoint ini bagian dari LearnHouse Enterprise Edition dan tidak tersedia pada deployment ini.",
+      "required_desc": "Endpoint ini bagian dari JAK Consult Enterprise Edition dan tidak tersedia pada deployment ini.",
       "inactive_title": "Fitur Enterprise saat ini tidak tersedia",
       "inactive_desc": "Pemeriksaan lisensi EE gagal (<code>{{reason}}</code>). Setiap endpoint <code>/ee/*</code> mengembalikan 503, sehingga halaman ini tidak dapat memuat datanya.",
       "what_to_check": "Yang perlu diperiksa",
@@ -20181,7 +20181,7 @@
     },
     "ee_required": {
       "title": "Lisensi Enterprise Edition diperlukan",
-      "description": "Dasbor Backoffice adalah bagian dari LearnHouse Enterprise Edition dan tidak tersedia pada deployment ini."
+      "description": "Dasbor Backoffice adalah bagian dari JAK Consult Enterprise Edition dan tidak tersedia pada deployment ini."
     },
     "access_denied": {
       "title": "Akses Ditolak",
@@ -20189,7 +20189,7 @@
     },
     "shell": {
       "platform": "Backoffice",
-      "title": "LearnHouse Backoffice",
+      "title": "JAK Consult Backoffice",
       "subtitle": "Backoffice",
       "navigation": "Navigasi konsol",
       "open_menu": "Buka menu",
@@ -21355,7 +21355,7 @@
       "permission": "Izin",
       "allowed": "Diizinkan",
       "not_allowed": "Tidak diizinkan",
-      "add_desc": "Orang tersebut harus sudah memiliki akun LearnHouse.",
+      "add_desc": "Orang tersebut harus sudah memiliki akun JAK Consult.",
       "identity": "Email atau nama pengguna",
       "identity_hint": "Akun yang sudah ada",
       "note": "Catatan",
@@ -21404,7 +21404,7 @@
     },
     "system": {
       "title": "Sistem",
-      "subtitle": "Kesehatan instance LearnHouse ini dan layanan yang digunakannya.",
+      "subtitle": "Kesehatan instance JAK Consult ini dan layanan yang digunakannya.",
       "unknown": "Tidak diketahui",
       "ok": "Sehat",
       "down": "Mati",
@@ -22000,7 +22000,7 @@
       "edited": "Diedit {{date}}",
       "edit": "Edit",
       "name": "Nama",
-      "name_placeholder": "Selamat datang di LearnHouse",
+      "name_placeholder": "Selamat datang di JAK Consult",
       "category_label": "Kategori",
       "category": {
         "transactional": "Transaksional",
@@ -23321,7 +23321,7 @@
   "error_catalog": {
     "version_mismatch": {
       "title": "Aplikasi baru saja diperbarui",
-      "description": "Versi baru LearnHouse dirilis saat halaman ini terbuka, sehingga sempat tidak sinkron. Memuat ulang akan mengambil versi terbaru."
+      "description": "Versi baru JAK Consult dirilis saat halaman ini terbuka, sehingga sempat tidak sinkron. Memuat ulang akan mengambil versi terbaru."
     },
     "chunk_load": {
       "title": "Sebagian halaman tidak termuat",
@@ -23438,7 +23438,7 @@
         "url": "Tautan rekaman",
         "action_items": "Tindak lanjut",
         "transcribed": "Transkrip siap",
-        "empty_description": "Unggah rekaman atau tempel tautan. Tambahkan transkrip dan LearnHouse akan menulis ringkasannya.",
+        "empty_description": "Unggah rekaman atau tempel tautan. Tambahkan transkrip dan JAK Consult akan menulis ringkasannya.",
         "empty_title": "Belum ada rekaman",
         "in_course": "Di kursus",
         "transcript_optional": "Transkrip (opsional)",
@@ -23558,7 +23558,7 @@
         "make_default": "Jadikan default",
         "use_own_app": "Gunakan aplikasi Anda sendiri",
         "client_id": "Client ID",
-        "meet_description": "Bawaan, dihosting oleh LearnHouse",
+        "meet_description": "Bawaan, dihosting oleh JAK Consult",
         "default": "Default",
         "defaults_title": "Default",
         "reminders_description": "Email dikirim ke orang yang mengonfirmasi kehadiran dan ke host.",
@@ -23738,9 +23738,9 @@
       "where": "Di mana",
       "repeat_monthly": "Setiap bulan",
       "provider": "Alat rapat",
-      "provider_connected_hint": "LearnHouse membuat rapat {{provider}} dengan {{account}}.",
+      "provider_connected_hint": "JAK Consult membuat rapat {{provider}} dengan {{account}}.",
       "attendance_completion_hint": "Menandai aktivitas kursus selesai setelah pelajar hadir cukup lama",
-      "provider_embedded_hint": "Berjalan di dalam LearnHouse. Tidak perlu akun lain.",
+      "provider_embedded_hint": "Berjalan di dalam JAK Consult. Tidak perlu akun lain.",
       "waiting_room": "Ruang tunggu",
       "no_board": "Tanpa papan",
       "provider_link_hint": "Tempel tautan {{provider}} Anda. Obrolan, tanya jawab, polling, dan kehadiran tetap berjalan di sini.",
@@ -23908,7 +23908,7 @@
       "recording_started": "Sedang merekam. Semua orang di panggilan dapat melihatnya.",
       "stop_recording": "Hentikan rekaman",
       "remove": "Keluarkan dari panggilan",
-      "unavailable_body": "Obrolan, tanya jawab, dan polling berfungsi seperti biasa. Minta administrator Anda menyiapkan LearnHouse Meet.",
+      "unavailable_body": "Obrolan, tanya jawab, dan polling berfungsi seperti biasa. Minta administrator Anda menyiapkan JAK Consult Meet.",
       "view_only_title": "Panggilan nonaktif saat melihat sebagai orang lain",
       "view_only_body": "Anda melihat ruangan ini sebagai anggota lain dalam mode hanya-baca, jadi Anda tidak bisa bergabung ke panggilan atas namanya. Akhiri sesi itu untuk bergabung sebagai diri sendiri.",
       "media_blocked_body": "Browser Anda terhubung ke server panggilan, tetapi audio dan video tidak bisa tersambung. Firewall atau VPN mungkin memblokir panggilan: coba jaringan lain, lalu coba lagi. Obrolan, tanya jawab, dan polling tetap berfungsi.",
@@ -23954,7 +23954,7 @@
       "recordings": "Rekaman",
       "cancelled_body": "Sesi ini dibatalkan oleh host.",
       "who": "Siapa yang dapat bergabung",
-      "in_learnhouse": "{{provider}}, di dalam LearnHouse",
+      "in_learnhouse": "{{provider}}, di dalam JAK Consult",
       "sign_in_to_join": "Masuk untuk konfirmasi kehadiran dan bergabung.",
       "in_the_room": "Di dalam ruang",
       "waiting_body": "Sudah waktunya. Host belum memulai; masuklah ke ruang tunggu dan Anda akan dimasukkan.",
@@ -24000,7 +24000,7 @@
         "submit_series": "Jadwalkan {{count}} sesi",
         "title": "Jadwalkan sesi langsung",
         "submit": "Jadwalkan sesi",
-        "description": "Selenggarakan kelas, jam konsultasi, atau acara secara langsung di dalam LearnHouse."
+        "description": "Selenggarakan kelas, jam konsultasi, atau acara secara langsung di dalam JAK Consult."
       }
     },
     "course_modal": {
@@ -24366,7 +24366,7 @@
   },
   "ai_brand": {
     "badge": "AI",
-    "mark_alt": "LearnHouse AI",
+    "mark_alt": "JAK Consult AI",
     "thinking": "AI sedang berpikir…"
   },
   "learner": {
@@ -24828,8 +24828,8 @@
     "revoke_hint": "Anda dapat memutuskan koneksi aplikasi kapan saja dari Akun > Aplikasi AI.",
     "signed_in_as": "Masuk sebagai {{user}}",
     "the_org": "organisasi",
-    "title": "{{client}} ingin terhubung ke LearnHouse",
-    "unverified": "LearnHouse belum memverifikasi aplikasi ini. Lanjutkan hanya jika Anda sendiri yang memulai koneksi ini."
+    "title": "{{client}} ingin terhubung ke JAK Consult",
+    "unverified": "JAK Consult belum memverifikasi aplikasi ini. Lanjutkan hanya jika Anda sendiri yang memulai koneksi ini."
   },
   "public_boards": {
     "empty_description": "Papan adalah papan tulis bersama tempat orang merencanakan, menggambar, dan bekerja bersama secara langsung. Papan publik muncul di sini.",
@@ -24935,7 +24935,7 @@
       "cost_per_attempt_other": "~{{count}} kredit per percobaan pelajar",
       "goal": "Tujuan pelajar",
       "goal_hint": "Yang harus dicapai dalam obrolan",
-      "graded_by": "Dinilai oleh LearnHouse AI",
+      "graded_by": "Dinilai oleh JAK Consult AI",
       "key_point_placeholder": "Poin yang harus disebutkan pelajar",
       "key_points": "Poin kunci",
       "key_points_hint": "Hal yang harus tercakup dalam penjelasan (1-8)",
@@ -25573,7 +25573,7 @@
       "ai_desc": "Bantuan tambahan bertenaga AI. Setiap penggunaan memakai kredit AI organisasi Anda.",
       "ai_hints": "Jelaskan kesalahan saya",
       "ai_hints_desc": "Setelah jawaban salah, pelajar dapat bertanya kepada AI mengapa jawabannya salah.",
-      "ai_title": "LearnHouse AI",
+      "ai_title": "JAK Consult AI",
       "challenge": "Tantangan waktu",
       "challenge_desc": "Seluruh Play melawan waktu.",
       "combo": "Pengali kombo",
@@ -25656,7 +25656,7 @@
       "step_types": "Jenis langkah",
       "step_types_count_one": "{{count}} jenis",
       "step_types_count_other": "{{count}} jenis",
-      "subtitle": "LearnHouse AI menulis langkah yang bisa Anda edit sebelum menyimpan.",
+      "subtitle": "JAK Consult AI menulis langkah yang bisa Anda edit sebelum menyimpan.",
       "tab_adjust": "Sesuaikan",
       "tab_append": "Tambah langkah",
       "tab_new": "Play baru",
@@ -25796,8 +25796,8 @@
         "explaining": "Menjelaskan…",
         "feedback_above": "Lihat umpan balik AI di atas.",
         "goal": "Tujuan Anda",
-        "graded_by": "LearnHouse AI",
-        "graded_note": "Dinilai oleh LearnHouse AI",
+        "graded_by": "JAK Consult AI",
+        "graded_note": "Dinilai oleh JAK Consult AI",
         "grading": "Menilai…",
         "key_points": "Poin kunci",
         "message_placeholder": "Ketik pesan Anda…",
@@ -25808,7 +25808,7 @@
         "open_answer": "Jawab dengan kata-kata Anda sendiri",
         "passed": "Lulus",
         "persona": "Persona",
-        "played_by_ai": "Diperankan oleh LearnHouse AI",
+        "played_by_ai": "Diperankan oleh JAK Consult AI",
         "point_covered": "Tercakup",
         "point_missed": "Terlewat",
         "reason_anonymous": "Masuk untuk mendapatkan umpan balik AI pada langkah ini.",
@@ -26178,8 +26178,8 @@
       "word_bank_source": "Tulis rumus luas lingkaran."
     },
     "step_groups": {
-      "ai": "LearnHouse AI",
-      "ai_desc": "Jawaban terbuka yang dinilai langsung oleh LearnHouse AI. Setiap percobaan pelajar memakai kredit AI organisasi.",
+      "ai": "JAK Consult AI",
+      "ai_desc": "Jawaban terbuka yang dinilai langsung oleh JAK Consult AI. Setiap percobaan pelajar memakai kredit AI organisasi.",
       "apply": "Terapkan",
       "apply_desc": "Gunakan yang telah dipelajari dalam situasi nyata.",
       "check": "Periksa pemahaman",
@@ -26506,7 +26506,7 @@
   "play_activity": {
     "type_label": "Play",
     "type_description": "Play langkah demi langkah dari Plays Anda, diselesaikan dengan lulus.",
-    "needs_enterprise": "Aktivitas ini memerlukan LearnHouse Enterprise",
+    "needs_enterprise": "Aktivitas ini memerlukan JAK Consult Enterprise",
     "preview": "Play langkah demi langkah (buka untuk memainkannya)",
     "step_count_one": "{{count}} langkah",
     "step_count_other": "{{count}} langkah",
@@ -27912,7 +27912,7 @@
         },
         "okta": {
           "name": "Okta",
-          "s1": "Di Okta Admin Console, buka aplikasi LearnHouse Anda (atau buat integrasi aplikasi) dan aktifkan provisioning SCIM di General → App Settings.",
+          "s1": "Di Okta Admin Console, buka aplikasi JAK Consult Anda (atau buat integrasi aplikasi) dan aktifkan provisioning SCIM di General → App Settings.",
           "s2": "Buka Provisioning → Integration dan tempel SCIM connector base URL.",
           "s3": "Atur kolom pengenal unik untuk pengguna ke userName.",
           "s4": "Aktifkan Push New Users, Push Profile Updates, dan Push Groups.",
@@ -27939,7 +27939,7 @@
           "name": "JumpCloud · OneLogin",
           "s1": "JumpCloud: di SSO Applications, buka tab Identity Management aplikasi (atau tambahkan aplikasi SCIM kustom), tempel base URL dan token sebagai token Bearer, uji, lalu aktifkan.",
           "s2": "OneLogin: tambahkan aplikasi SCIM Provisioner with SAML (SCIM v2 Enterprise), atur SCIM Base URL dan SCIM Bearer Token, lalu aktifkan provisioning.",
-          "s3": "Keduanya mengirim email sebagai userName secara default; grup disinkronkan ke grup pengguna LearnHouse.",
+          "s3": "Keduanya mengirim email sebagai userName secara default; grup disinkronkan ke grup pengguna JAK Consult.",
           "s4": "Klien SCIM 2.0 apa pun dapat digunakan: filter pada userName, emails.value, dan externalId, serta PATCH dan PUT didukung."
         }
       },
@@ -27949,9 +27949,9 @@
         "default_role_hint": "Aturan grup di bawah dapat memberi peran yang berbeda.",
         "default_role_default": "Default (anggota)",
         "link_existing": "Tautkan akun yang sudah ada",
-        "link_existing_hint": "Jika seseorang sudah punya akun LearnHouse dengan email yang sama, tambahkan ke organisasi alih-alih menolaknya.",
+        "link_existing_hint": "Jika seseorang sudah punya akun JAK Consult dengan email yang sama, tambahkan ke organisasi alih-alih menolaknya.",
         "deprovision": "Saat seseorang dinonaktifkan atau dihapus",
-        "deprovision_hint": "Akun LearnHouse mereka tidak pernah dihapus; hanya akses mereka ke organisasi ini yang berubah.",
+        "deprovision_hint": "Akun JAK Consult mereka tidak pernah dihapus; hanya akses mereka ke organisasi ini yang berubah.",
         "deactivate": "Nonaktifkan",
         "deactivate_hint": "Cabut akses, simpan profil dan riwayat pelatihan mereka. Mengaktifkan kembali memulihkan peran dan grup mereka.",
         "remove": "Hapus",
@@ -29349,7 +29349,7 @@
         "reason": "Alasan",
         "added_on": "Ditambahkan",
         "global": "Platform",
-        "global_hint": "Diblokir di semua organisasi LearnHouse setelah hard bounce atau keluhan. Tidak dapat dihapus di sini.",
+        "global_hint": "Diblokir di semua organisasi JAK Consult setelah hard bounce atau keluhan. Tidak dapat dihapus di sini.",
         "remove": "Hapus",
         "remove_title": "Hapus supresi ini?",
         "remove_message": "{{email}} dapat menerima email newsletter lagi jika berlangganan.",
@@ -29677,8 +29677,8 @@
       "provider": {
         "title": "Penyedia email",
         "description": "Siapa yang mengirimkan email Anda",
-        "not_allowed": "Paket Anda mengirim melalui platform LearnHouse, yang menangani pemanasan, bounce, dan keluhan untuk Anda. Menggunakan penyedia sendiri tidak tersedia di platform ini.",
-        "platform": "LearnHouse",
+        "not_allowed": "Paket Anda mengirim melalui platform JAK Consult, yang menangani pemanasan, bounce, dan keluhan untuk Anda. Menggunakan penyedia sendiri tidak tersedia di platform ini.",
+        "platform": "JAK Consult",
         "platform_hint": "Pengiriman terkelola, tidak perlu disiapkan",
         "smtp": "Server SMTP Anda",
         "smtp_hint": "Penyedia apa pun yang menawarkan SMTP",
@@ -29717,7 +29717,7 @@
         "recipients_one": "{{formatted}} penerima",
         "recipients_other": "{{formatted}} penerima",
         "review_hint": "Kampanye yang lebih besar dari ini diperiksa singkat oleh manusia, agar kesalahan tidak merusak reputasi Anda.",
-        "footer": "Batas ini melindungi reputasi semua orang yang mengirim melalui LearnHouse. Batas naik secara otomatis selama tingkat bounce dan keluhan Anda tetap rendah."
+        "footer": "Batas ini melindungi reputasi semua orang yang mengirim melalui JAK Consult. Batas naik secara otomatis selama tingkat bounce dan keluhan Anda tetap rendah."
       },
       "bimi": {
         "title": "Logo di kotak masuk (BIMI)",
@@ -30446,12 +30446,12 @@
       }
     },
     "reasons": {
-      "review_threshold": "{{count}} penerima melebihi {{threshold}} yang boleh dikirimi pengirim baru sebelum ditinjau oleh tim LearnHouse.",
+      "review_threshold": "{{count}} penerima melebihi {{threshold}} yang boleh dikirimi pengirim baru sebelum ditinjau oleh tim JAK Consult.",
       "volume_spike": "Ditahan untuk ditinjau: {{count}} email adalah lonjakan mendadak dari volume biasa Anda.",
       "campaign_bounces": "{{bounced}} dari {{sent}} email pertama bounce, jadi daftar ini tampaknya sudah usang.",
       "bounce_rate": "Tingkat bounce {{rate}}% dalam {{days}} hari terakhir (batas {{limit}}%).",
       "complaint_rate": "Tingkat keluhan spam {{rate}}% dalam {{days}} hari terakhir (batas {{limit}}%).",
-      "suspended": "Ditangguhkan oleh tim LearnHouse: {{reason}}"
+      "suspended": "Ditangguhkan oleh tim JAK Consult: {{reason}}"
     },
     "sender": {
       "custom": "Nama Anda sendiri",
@@ -30937,7 +30937,7 @@
     "history": {
       "empty": "Belum ada yang terjadi di grup ini",
       "via": {
-        "system": "LearnHouse",
+        "system": "JAK Consult",
         "rules": "Aturan",
         "schedule": "Jadwal",
         "expiry": "Tanggal akhir",
@@ -31149,7 +31149,7 @@
     "reconnect": "Hubungkan ulang",
     "manage": "Kelola",
     "finish_setup": "Selesaikan penyiapan",
-    "footnote": "LearnHouse hanya mengirim kolom yang Anda petakan, dan hanya setelah Anda meninjau apa yang akan dibagikan.",
+    "footnote": "JAK Consult hanya mengirim kolom yang Anda petakan, dan hanya setelah Anda meninjau apa yang akan dibagikan.",
     "load_error": "Integrasi tidak dapat dimuat",
     "retry": "Coba lagi",
     "loading": "Memuat…",
@@ -31170,7 +31170,7 @@
     },
     "environment": {
       "title": "Org Salesforce yang mana?",
-      "description": "Selanjutnya Anda akan masuk ke Salesforce dan menyetujui akses untuk LearnHouse.",
+      "description": "Selanjutnya Anda akan masuk ke Salesforce dan menyetujui akses untuk JAK Consult.",
       "production": "Produksi",
       "production_hint": "Org live Anda (login.salesforce.com)",
       "sandbox": "Sandbox",
@@ -31204,15 +31204,15 @@
     "disconnect": {
       "button": "Putuskan",
       "title": "Putuskan {{provider}}?",
-      "message": "LearnHouse berhenti menyinkronkan, mencabut aksesnya, dan melupakan record yang dibuatnya. Kontak yang sudah ada di {{provider}} tetap di sana.",
+      "message": "JAK Consult berhenti menyinkronkan, mencabut aksesnya, dan melupakan record yang dibuatnya. Kontak yang sudah ada di {{provider}} tetap di sana.",
       "confirm": "Putuskan"
     },
     "broken": {
       "title": "Koneksi perlu perhatian",
-      "description": "LearnHouse tidak bisa lagi menjangkau CRM Anda. Hubungkan ulang dari halaman Integrasi."
+      "description": "JAK Consult tidak bisa lagi menjangkau CRM Anda. Hubungkan ulang dari halaman Integrasi."
     },
     "consent": {
-      "title": "Tinjau apa yang dibagikan LearnHouse ke {{provider}}",
+      "title": "Tinjau apa yang dibagikan JAK Consult ke {{provider}}",
       "intro": "Belum ada yang dikirim. Setelah Anda menyetujui, data anggota mulai disinkronkan ke {{account}}.",
       "fields_title": "Kolom anggota",
       "fields_hint": "Hanya kolom terpetakan ini yang dikirim. Anda dapat mengubah pemetaan kapan saja.",
@@ -31274,7 +31274,7 @@
     },
     "mapping": {
       "title": "Pemetaan kolom",
-      "description": "Pilih kolom LearnHouse yang dikirim ke {{provider}}, dan sedikit kolom yang dikirim balik.",
+      "description": "Pilih kolom JAK Consult yang dikirim ke {{provider}}, dan sedikit kolom yang dikirim balik.",
       "preset": "Preset pemetaan",
       "presets": {
         "recommended": "Direkomendasikan",
@@ -31282,7 +31282,7 @@
         "basic": "Dasar saja",
         "custom": "Kustom"
       },
-      "learnhouse_field": "Kolom LearnHouse",
+      "learnhouse_field": "Kolom JAK Consult",
       "direction": "Arah",
       "crm_field": "Kolom {{provider}}",
       "on": "Aktif",
@@ -31295,7 +31295,7 @@
       "remove": "Hapus kolom",
       "saved": "Pemetaan disimpan",
       "preset_applied": "Preset diterapkan",
-      "only_mapped": "Hanya kolom terpetakan yang keluar dari LearnHouse. Kolom yang berasal dari CRM hanya dapat mengisi data orang dan jawaban pendaftaran di organisasi ini.",
+      "only_mapped": "Hanya kolom terpetakan yang keluar dari JAK Consult. Kolom yang berasal dari CRM hanya dapat mengisi data orang dan jawaban pendaftaran di organisasi ini.",
       "groups": {
         "standard": "Anggota",
         "people": "Data orang",
@@ -31304,15 +31304,15 @@
       },
       "create_title_one": "{{count}} kolom yang direkomendasikan belum ada di CRM Anda",
       "create_title_other": "{{count}} kolom yang direkomendasikan belum ada di CRM Anda",
-      "create_hint_hubspot": "LearnHouse dapat menambahkannya ke grup properti “LearnHouse”.",
-      "create_hint_salesforce": "LearnHouse dapat menambahkannya sebagai kolom kustom di Contact, yang terlihat oleh pengguna yang terhubung.",
+      "create_hint_hubspot": "JAK Consult dapat menambahkannya ke grup properti “JAK Consult”.",
+      "create_hint_salesforce": "JAK Consult dapat menambahkannya sebagai kolom kustom di Contact, yang terlihat oleh pengguna yang terhubung.",
       "create_button": "Buat kolom",
       "create_confirm_title": "Tambahkan kolom ke {{provider}}?",
-      "create_confirm_message": "LearnHouse akan membuat kolom ini di {{provider}}. Kolom ini hanya berisi data pembelajaran dan dapat dihapus dari {{provider}} nanti.",
+      "create_confirm_message": "JAK Consult akan membuat kolom ini di {{provider}}. Kolom ini hanya berisi data pembelajaran dan dapat dihapus dari {{provider}} nanti.",
       "created": "Kolom dibuat"
     },
     "sources": {
-      "learnhouse_id": "ID LearnHouse",
+      "learnhouse_id": "ID JAK Consult",
       "first_name": "Nama depan",
       "last_name": "Nama belakang",
       "username": "Nama pengguna",
@@ -31369,8 +31369,8 @@
     },
     "companies": {
       "title": "Perusahaan",
-      "description_hubspot": "Perusahaan di LearnHouse menjadi company di HubSpot, beserta anggota yang terkait.",
-      "description_salesforce": "Perusahaan di LearnHouse menjadi akun Salesforce, dengan anggotanya ditautkan sebagai kontak.",
+      "description_hubspot": "Perusahaan di JAK Consult menjadi company di HubSpot, beserta anggota yang terkait.",
+      "description_salesforce": "Perusahaan di JAK Consult menjadi akun Salesforce, dengan anggotanya ditautkan sebagai kontak.",
       "sync": "Sinkronkan perusahaan",
       "sync_hint": "Nama, situs web, dan jumlah anggota. Anggota ditautkan ke record perusahaan."
     },
@@ -31390,8 +31390,8 @@
     },
     "rules": {
       "title": "Dari CRM",
-      "description_hubspot": "Saat kontak masuk ke daftar HubSpot atau mencapai tahap lifecycle, LearnHouse dapat mengundangnya, menambahkannya ke grup, dan mendaftarkannya ke kursus.",
-      "description_salesforce": "Saat kontak bergabung ke kampanye atau sebuah kolom bernilai tertentu, LearnHouse dapat mengundangnya, menambahkannya ke grup, dan mendaftarkannya ke kursus.",
+      "description_hubspot": "Saat kontak masuk ke daftar HubSpot atau mencapai tahap lifecycle, JAK Consult dapat mengundangnya, menambahkannya ke grup, dan mendaftarkannya ke kursus.",
+      "description_salesforce": "Saat kontak bergabung ke kampanye atau sebuah kolom bernilai tertentu, JAK Consult dapat mengundangnya, menambahkannya ke grup, dan mendaftarkannya ke kursus.",
       "new": "Aturan baru",
       "new_title": "Aturan baru",
       "edit_title": "Edit aturan",
@@ -31504,23 +31504,23 @@
     },
     "inbound_url": {
       "title": "URL masuk",
-      "hubspot": "HubSpot mengirim perubahan ke sini. Di LearnHouse Cloud, ini sudah disiapkan untuk Anda; jika memakai aplikasi sendiri, tambahkan sebagai URL webhook aplikasi dan berlangganan perubahan properti kontak.",
+      "hubspot": "HubSpot mengirim perubahan ke sini. Di JAK Consult Cloud, ini sudah disiapkan untuk Anda; jika memakai aplikasi sendiri, tambahkan sebagai URL webhook aplikasi dan berlangganan perubahan properti kontak.",
       "salesforce": "Di Salesforce, buat outbound message pada Contact atau Campaign Member dengan URL endpoint ini, lalu tambahkan ke flow atau workflow rule. Rahasiakan URL ini."
     },
     "connection": {
       "title": "Koneksi",
-      "description": "Akun CRM yang disinkronkan dengan LearnHouse.",
+      "description": "Akun CRM yang disinkronkan dengan JAK Consult.",
       "connected_at": "Terhubung",
       "app": "Aplikasi",
       "own_app": "Aplikasi Anda sendiri",
-      "platform_app": "Aplikasi LearnHouse",
+      "platform_app": "Aplikasi JAK Consult",
       "consent": "Persetujuan diberikan"
     },
     "error_generic": "Terjadi kesalahan. Coba lagi."
   },
   "demo_instance": {
     "access": {
-      "eyebrow": "Demo LearnHouse Anda",
+      "eyebrow": "Demo JAK Consult Anda",
       "welcome": "Selamat datang",
       "welcome_name": "Selamat datang, {{name}}",
       "ready": "Demo pribadi Anda sudah siap.",
@@ -31530,7 +31530,7 @@
       "open_until_days": "Terbuka sampai {{date}} · sisa hari: {{count}}",
       "enter": "Masuk ke demo Anda",
       "no_password": "Tanpa kata sandi. Tautan ini khusus untuk Anda.",
-      "footer": "Didukung oleh LearnHouse",
+      "footer": "Didukung oleh JAK Consult",
       "refused_title": "Tautan ini tidak dapat digunakan",
       "ask_owner": "Minta tautan baru kepada pengirimnya.",
       "refused_invalid": "Tautan demo ini tidak valid.",
@@ -31544,8 +31544,8 @@
     "ended": {
       "title": "Demo ini telah berakhir",
       "still_open": "Demo ini masih terbuka",
-      "body": "Terima kasih telah mencoba LearnHouse. Demo Anda kini ditutup.",
-      "body_company": "Terima kasih telah mencoba LearnHouse bersama {{company}}. Demo Anda kini ditutup.",
+      "body": "Terima kasih telah mencoba JAK Consult. Demo Anda kini ditutup.",
+      "body_company": "Terima kasih telah mencoba JAK Consult bersama {{company}}. Demo Anda kini ditutup.",
       "next": "Ingin lanjut? Kami bisa memperpanjangnya atau menyiapkan platform Anda sendiri.",
       "back": "Kembali ke demo",
       "owner": "Kontak Anda: {{name}}"
@@ -31700,7 +31700,7 @@
     },
     "push": {
       "title": "Notifikasi push",
-      "description": "Kirim notifikasi ke aplikasi seluler LearnHouse di ponselmu."
+      "description": "Kirim notifikasi ke aplikasi seluler JAK Consult di ponselmu."
     },
     "categories": {
       "messages": "Pesan",
@@ -32126,7 +32126,7 @@
     "entering": "Membuka {{org}}…",
     "entry_failed": "Gagal memulai impersonasi",
     "no_access_title": "Anda tidak memiliki akses ke {{org}}",
-    "no_access_desc": "Minta akses impersonasi ke admin LearnHouse.",
+    "no_access_desc": "Minta akses impersonasi ke admin JAK Consult.",
     "back_to_console": "Kembali ke Backoffice",
     "retry": "Coba lagi",
     "refused_private": "Pesan pribadi pelajar tetap pribadi, bahkan saat Anda melihat sebagai mereka.",
@@ -32141,13 +32141,13 @@
     "entry_error_org": "Organisasi ini tidak ditemukan.",
     "entry_error_no_members": "Organisasi ini tidak punya anggota untuk ditiru. Pratinjau peran dari Backoffice saja.",
     "entry_error_staff": "Staf platform tidak dapat ditiru.",
-    "entry_error_link": "Halaman ini dibuka dari tautan di luar LearnHouse. Klik Coba lagi untuk menyamar di organisasi ini."
+    "entry_error_link": "Halaman ini dibuka dari tautan di luar JAK Consult. Klik Coba lagi untuk menyamar di organisasi ini."
   },
   "mobile_app": {
     "title": "Dapatkan aplikasi seluler",
     "heading": "Belajar dari ponsel",
-    "body": "Buka aplikasi LearnHouse dan pindai kode ini untuk terhubung ke sekolah ini.",
-    "qr_alt": "Kode QR untuk membuka sekolah ini di aplikasi LearnHouse",
+    "body": "Buka aplikasi JAK Consult dan pindai kode ini untuk terhubung ke sekolah ini.",
+    "qr_alt": "Kode QR untuk membuka sekolah ini di aplikasi JAK Consult",
     "qr_actions": "Klik kanan untuk menyimpan atau menyalin kode QR",
     "copy_image": "Salin gambar",
     "download_png": "Unduh PNG",
@@ -32160,8 +32160,8 @@
   "license": {
     "locked": {
       "title": "Platform ini tidak tersedia",
-      "description": "Lisensi LearnHouse platform ini telah habis, jadi platform dijeda untuk sementara.",
-      "admin_hint": "Administrator: hubungi LearnHouse untuk memulihkan akses.",
+      "description": "Lisensi JAK Consult platform ini telah habis, jadi platform dijeda untuk sementara.",
+      "admin_hint": "Administrator: hubungi JAK Consult untuk memulihkan akses.",
       "retry": "Coba lagi"
     },
     "banner": {
@@ -32845,7 +32845,7 @@
     "watermark_email": "Email",
     "watermark_name": "Nama",
     "drm_title": "Pemeriksaan lisensi untuk video terlindungi",
-    "drm_description": "Setiap pelajar mendapat token berumur pendek. {{provider}} memeriksanya ke LearnHouse sebelum memutar video yang dilindungi DRM, jadi hanya orang yang bisa membuka pelajaran yang mendapat lisensi.",
+    "drm_description": "Setiap pelajar mendapat token berumur pendek. {{provider}} memeriksanya ke JAK Consult sebelum memutar video yang dilindungi DRM, jadi hanya orang yang bisa membuka pelajaran yang mendapat lisensi.",
     "drm_url_label": "URL backend otorisasi",
     "drm_url_hint": "Tempel di pengaturan backend otorisasi {{provider}}. Aktifkan mode ketat di sana agar tidak ada yang diputar jika pemeriksaan tidak terjangkau.",
     "drm_uuid_hint": "Tautkan video terlindungi dengan ID videonya (UUID di {{provider}}), agar setiap token cocok dengan tepat satu video.",
@@ -32867,7 +32867,7 @@
         "statements": "Statement"
       },
       "record_title": "Catatan pembelajaran",
-      "record_subtitle": "LearnHouse mengubah aktivitas peserta didik menjadi statement xAPI, menyimpannya di LRS bawaan Anda, dan meneruskannya ke koneksi Anda.",
+      "record_subtitle": "JAK Consult mengubah aktivitas peserta didik menjadi statement xAPI, menyimpannya di LRS bawaan Anda, dan meneruskannya ke koneksi Anda.",
       "platform_events": "Catat peristiwa pembelajaran sebagai statement xAPI",
       "platform_events_hint": "Pendaftaran, pelajaran, kuis, tugas, sertifikat, dan lainnya. Konten paket (Tin Can, cmi5) selalu dilaporkan.",
       "actor_format": "Identifikasi peserta didik dengan",
@@ -32878,8 +32878,8 @@
       },
       "actor_hint": {
         "mbox": "Statement membawa email peserta didik, sehingga LRS mana pun dapat mencocokkannya dengan orang.",
-        "mbox_sha1sum": "Statement membawa SHA-1 dari email: bisa dicocokkan, tetapi alamatnya tidak pernah keluar dari LearnHouse.",
-        "account": "Statement membawa ID LearnHouse peserta didik di situs Anda, tanpa email."
+        "mbox_sha1sum": "Statement membawa SHA-1 dari email: bisa dicocokkan, tetapi alamatnya tidak pernah keluar dari JAK Consult.",
+        "account": "Statement membawa ID JAK Consult peserta didik di situs Anda, tanpa email."
       },
       "retention": "Simpan statement",
       "retention_hint": "Berapa lama LRS bawaan menyimpan statement. Koneksi Anda menyimpan salinannya sendiri.",
@@ -32915,7 +32915,7 @@
       },
       "stat": {
         "total": "Statement tersimpan",
-        "platform": "Peristiwa LearnHouse (30 hari)",
+        "platform": "Peristiwa JAK Consult (30 hari)",
         "content": "Dari paket (30 hari)",
         "external": "Dari sistem lain (30 hari)"
       },
@@ -32940,7 +32940,7 @@
       "sources": "Kirim",
       "source": {
         "all": "Semua",
-        "platform": "Peristiwa LearnHouse",
+        "platform": "Peristiwa JAK Consult",
         "content": "Konten paket",
         "external": "Dari sistem lain"
       },
@@ -32983,7 +32983,7 @@
       "secret_once": "Salin secret sekarang: hanya ditampilkan sekali.",
       "done": "Selesai",
       "no_credentials": "Belum ada kredensial",
-      "no_credentials_hint": "Paket yang dijalankan di LearnHouse memakai kunci berumur pendek sendiri; kredensial untuk sistem lain.",
+      "no_credentials_hint": "Paket yang dijalankan di JAK Consult memakai kunci berumur pendek sendiri; kredensial untuk sistem lain.",
       "last_used": "Terakhir dipakai: {{date}}",
       "revoke": "Cabut kredensial",
       "revoke_confirm": "Cabut {{name}}? Sistem yang memakainya langsung kehilangan akses.",

@@ -5,7 +5,7 @@ Once on boot and then once a day, the API sends one small request with:
 
 - a random-looking instance id (a hash of the first organization's uuid, so
   the real uuid never leaves the server and the id survives restarts),
-- the LearnHouse version and edition (oss / ee) and the frontend domain,
+- the JAK Consult version and edition (oss / ee) and the frontend domain,
 - totals: organizations, users (active in the last day / week / month, new,
   verified, with MFA, by signup method), courses, chapters, activities (by
   type), course languages and translations, enrollments, completions,
@@ -24,7 +24,7 @@ Only counts and switches: no names, emails, titles or content, and the
 request comes from the server, never from a visitor's browser.
 
 Turn it off with ``LEARNHOUSE_TELEMETRY_DISABLED=true`` (``DO_NOT_TRACK=1``
-works too). It never runs on LearnHouse Cloud, in development mode or under
+works too). It never runs on JAK Consult Cloud, in development mode or under
 the test suite, and it never raises: a blocked or slow network only means the
 check-in is skipped.
 """
@@ -74,7 +74,7 @@ def _skip_reason() -> Optional[str]:
     if get_learnhouse_config().general_config.development_mode:
         return "development mode"
     if get_deployment_mode() == "saas":
-        return "LearnHouse Cloud"
+        return "JAK Consult Cloud"
     return None
 
 
@@ -356,7 +356,7 @@ async def send_once() -> bool:
         async with httpx.AsyncClient(timeout=TIMEOUT_SECONDS) as client:
             response = await client.get(
                 f"{url}?{urlencode(fields)}",
-                headers={"User-Agent": f"LearnHouse/{fields['v']}"},
+                headers={"User-Agent": f"JAK Consult/{fields['v']}"},
             )
         return response.status_code < 400
     except asyncio.CancelledError:

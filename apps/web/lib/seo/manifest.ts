@@ -1,6 +1,6 @@
 /**
  * Per-org Web App Manifest: installable on phones with the org's own name,
- * colors and icon (never LearnHouse branding on a white-label org).
+ * colors and icon (never JAK Consult branding on a white-label org).
  */
 export type ManifestInput = {
   name: string

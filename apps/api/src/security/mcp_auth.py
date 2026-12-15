@@ -5,7 +5,7 @@ Two kinds of credential get through:
 * OAuth access tokens (`lho_at_...`) from src/services/mcp/oauth.py. They act
   as the member who consented, inside the org they picked. This is what MCP
   clients use, and it works on every plan.
-* LearnHouse API tokens (`lh_...`), bounded by the token's own rights. Handy
+* JAK Consult API tokens (`lh_...`), bounded by the token's own rights. Handy
   for scripts and CI. Backoffice tokens (`lh_sa_...`) are refused: they are
   cross-org and the MCP surface is strictly org scoped.
 
@@ -163,7 +163,7 @@ class MCPAuthMiddleware:
                 authorization = value.decode("latin-1")
                 break
         if not authorization.lower().startswith("bearer "):
-            await _reject(scope, send, 401, None, "Sign in to connect to LearnHouse")
+            await _reject(scope, send, 401, None, "Sign in to connect to JAK Consult")
             return
 
         token = authorization[7:].strip()

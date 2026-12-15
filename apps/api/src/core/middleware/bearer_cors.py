@@ -3,7 +3,7 @@
 The embed components (@learnhouse/react, @learnhouse/vue) and browser apps
 using @learnhouse/sdk run on the customer's own domain and call the API with a
 bearer token (an embed session, or a user's access token). The API's own CORS
-only admits LearnHouse's domains, with credentials, because it is what keeps
+only admits JAK Consult's domains, with credentials, because it is what keeps
 other sites from reading responses with the visitor's session cookie.
 
 Origins that CORS does not trust get ``Access-Control-Allow-Origin: *`` here,

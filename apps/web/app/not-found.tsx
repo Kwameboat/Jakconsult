@@ -21,7 +21,7 @@ export default function NotFound() {
           {/* Lazy: this page is part of every route's payload (the not-found
               boundary), and an eager <img> here made React preload the logo
               on every page, competing with the app's own scripts. */}
-          <img src="/lrn-text.svg" alt="LearnHouse" width={120} height={18} loading="lazy" className="h-[18px] w-auto" />
+          <img src="/lrn-text.svg" alt="JAK Consult" width={120} height={18} loading="lazy" className="h-[18px] w-auto" />
         </a>
       </header>
 

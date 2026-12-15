@@ -94,7 +94,7 @@ export function buildRss(doc: FeedDoc): string {
     self ? `<atom:link href="${esc(self)}" rel="self" type="application/rss+xml"/>` : '',
     doc.language ? `<language>${esc(doc.language)}</language>` : '',
     `<lastBuildDate>${new Date(latest(doc)).toUTCString()}</lastBuildDate>`,
-    '<generator>LearnHouse</generator>',
+    '<generator>JAK Consult</generator>',
     doc.image ? `<image><url>${esc(doc.image)}</url><title>${esc(doc.title)}</title><link>${esc(doc.homeUrl)}</link></image>` : '',
   ]
     .filter(Boolean)
@@ -138,7 +138,7 @@ export function buildAtom(doc: FeedDoc): string {
     `<link rel="alternate" type="text/html" href="${esc(doc.homeUrl)}"/>`,
     doc.author ? `<author><name>${esc(doc.author)}</name></author>` : `<author><name>${esc(doc.title)}</name></author>`,
     doc.image ? `<logo>${esc(doc.image)}</logo>` : '',
-    '<generator>LearnHouse</generator>',
+    '<generator>JAK Consult</generator>',
   ]
     .filter(Boolean)
     .join('\n  ')
@@ -270,7 +270,7 @@ export function buildPodcastRss(doc: PodcastFeedInput): string {
     `<description>${cdata(xmlSafe(doc.description || doc.title))}</description>`,
     `<language>${esc(doc.language || 'en')}</language>`,
     `<lastBuildDate>${new Date(latest(doc)).toUTCString()}</lastBuildDate>`,
-    '<generator>LearnHouse</generator>',
+    '<generator>JAK Consult</generator>',
     `<itunes:author>${esc(doc.author || doc.ownerName || doc.title)}</itunes:author>`,
     `<itunes:summary>${esc(clipDescription(doc.description || doc.title, 4000))}</itunes:summary>`,
     `<itunes:type>episodic</itunes:type>`,

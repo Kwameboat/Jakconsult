@@ -48,11 +48,11 @@
     "help": "Hulp",
     "help_menu": {
       "documentation": "Documentatie",
-      "website": "LearnHouse-website",
+      "website": "JAK Consult-website",
       "discord": "Discord",
       "report_feedback": "Probleem of feedback melden",
       "feedback_title": "Feedback Verzenden",
-      "feedback_description": "Help ons LearnHouse te verbeteren door je gedachten te delen, bugs te melden of nieuwe functies voor te stellen.",
+      "feedback_description": "Help ons JAK Consult te verbeteren door je gedachten te delen, bugs te melden of nieuwe functies voor te stellen.",
       "feedback_placeholder": "Vertel ons wat je denkt...",
       "feedback_success": "Bedankt voor je feedback!",
       "send_feedback": "Feedback Verzenden",
@@ -269,7 +269,7 @@
         },
         "custom_domains": {
           "title": "Geef les op je eigen domein",
-          "b1": "leren.jouwschool.nl in plaats van een LearnHouse-adres",
+          "b1": "leren.jouwschool.nl in plaats van een JAK Consult-adres",
           "b2": "SSL-certificaat inbegrepen en automatisch vernieuwd",
           "b3": "Cursisten blijven ingelogd op je domein"
         },
@@ -475,7 +475,7 @@
     "billing": "Facturering",
     "create_organization": "Organisatie aanmaken",
     "start_your_own_organization": "Start je eigen organisatie",
-    "copyright": "© {{year}} LearnHouse, Inc.",
+    "copyright": "© {{year}} JAK Consult",
     "delete_organization_error": "Kan deze organisatie niet verwijderen. Probeer het opnieuw.",
     "org_actions": "Organisatieacties",
     "manage_upgrade": "Beheren / Upgraden",
@@ -639,17 +639,17 @@
     "invite_required_desc": "Een uitnodigingscode is vereist om lid te worden van {{org}}",
     "invite_code": "Uitnodigingscode",
     "validate_invite": "Uitnodiging valideren",
-    "terms_text": "Door door te gaan, ga je akkoord met LearnHouse's",
+    "terms_text": "Door door te gaan, ga je akkoord met JAK Consult's",
     "terms_of_service": "Servicevoorwaarden",
     "and": "en",
     "privacy_policy": "Privacybeleid",
     "image_title_forgot": "Stel je wachtwoord opnieuw in.",
     "image_subtitle_forgot": "We helpen je in een mum van tijd weer in je account.",
-    "image_title_login": "Welkom terug bij LearnHouse.",
+    "image_title_login": "Welkom terug bij JAK Consult.",
     "image_subtitle_login": "Ga verder waar je gebleven was: je cursussen, studenten en tools staan klaar.",
     "image_title_reset": "Bijna klaar.",
     "image_subtitle_reset": "Maak een sterk wachtwoord om je account veilig te houden.",
-    "image_title_signup": "Begin met lesgeven met LearnHouse.",
+    "image_title_signup": "Begin met lesgeven met JAK Consult.",
     "image_subtitle_signup": "Maak je account aan en lanceer je eerste cursus in enkele minuten.",
     "image_title_verify": "Verifieer je e-mailadres.",
     "image_subtitle_verify": "Eén snelle stap om je account te beveiligen en aan de slag te gaan.",
@@ -1031,14 +1031,14 @@
     "import": {
       "scorm_package": "SCORM Pakket",
       "scorm_description": "SCORM 1.2 of SCORM 2004 pakketten importeren",
-      "learnhouse_courses": "LearnHouse Cursussen",
-      "learnhouse_description": "Cursussen importeren die zijn geëxporteerd vanuit LearnHouse",
+      "learnhouse_courses": "JAK Consult Cursussen",
+      "learnhouse_description": "Cursussen importeren die zijn geëxporteerd vanuit JAK Consult",
       "upload_package": "Pakket Uploaden",
       "configure": "Configureren",
       "complete": "Voltooid",
       "click_to_upload": "Klik om te uploaden of sleep en zet neer",
-      "learnhouse_format": "LearnHouse cursus export (.zip)",
-      "learnhouse_info": "Upload een LearnHouse cursus export pakket (.zip). Je kunt selecteren welke cursussen je wilt importeren en importopties configureren.",
+      "learnhouse_format": "JAK Consult cursus export (.zip)",
+      "learnhouse_info": "Upload een JAK Consult cursus export pakket (.zip). Je kunt selecteren welke cursussen je wilt importeren en importopties configureren.",
       "analyze_package": "Pakket Analyseren",
       "ready_to_analyze": "Klaar om te analyseren",
       "invalid_file_format": "Upload alstublieft een .zip bestand",
@@ -1090,7 +1090,7 @@
       "lms_ready_to_convert": "Klaar om te converteren",
       "lms_invalid_file_format": "Upload een .mbz-, .imscc-, .zip- of .tar.gz-bestand",
       "lms_file_too_large": "De export is groter dan de uploadlimiet van {{size}} MB",
-      "lms_info": "De export wordt op de server omgezet naar LearnHouse-inhoud. Grote cursussen kunnen een paar minuten duren, houd dit venster open tot het klaar is.",
+      "lms_info": "De export wordt op de server omgezet naar JAK Consult-inhoud. Grote cursussen kunnen een paar minuten duren, houd dit venster open tot het klaar is.",
       "lms_start": "Uploaden en converteren",
       "lms_uploading": "Uploaden... {{progress}}%",
       "lms_upload_finishing": "Upload afronden...",
@@ -4447,7 +4447,7 @@
     "not_supported_title": "Deze activiteit wordt niet ondersteund",
     "not_supported_description": "Dit type activiteit vereist authenticatie en kan niet worden ingebed.",
     "visit_activity": "Activiteitpagina bezoeken",
-    "powered_by": "Mogelijk gemaakt door LearnHouse"
+    "powered_by": "Mogelijk gemaakt door JAK Consult"
   },
   "assignments": {
     "submit_assignment": "Opdracht indienen",
@@ -4924,7 +4924,7 @@
     "stripe_wait": "Wacht even terwijl we je Stripe-integratie instellen...",
     "stripe_return": "Je kunt nu terugkeren naar het dashboard om betalingen te gaan gebruiken.",
     "stripe_retry": "Probeer het opnieuw of neem contact op met de klantenservice als het probleem aanhoudt.",
-    "stripe_login_required": "Je bent in deze browser niet ingelogd bij LearnHouse. Log in en start de koppeling daarna opnieuw vanuit je betalingsinstellingen.",
+    "stripe_login_required": "Je bent in deze browser niet ingelogd bij JAK Consult. Log in en start de koppeling daarna opnieuw vanuit je betalingsinstellingen.",
     "subscription": "Abonnement",
     "benefits": "Voordelen:",
     "min_price": "Minimale prijs:",
@@ -5352,7 +5352,7 @@
           "rate_limited": "Te veel pogingen. Wacht even en probeer het opnieuw.",
           "status_error": "Kan je tweefactorinstellingen niet laden.",
           "copy_failed": "Kopiëren mislukt. Selecteer de tekst en kopieer hem handmatig.",
-          "codes_file_header": "Back-upcodes voor tweefactorauthenticatie van LearnHouse. Elke code kan één keer worden gebruikt.",
+          "codes_file_header": "Back-upcodes voor tweefactorauthenticatie van JAK Consult. Elke code kan één keer worden gebruikt.",
           "already_enabled": "Tweefactorauthenticatie is al ingeschakeld voor dit account.",
           "setup_failed": "Kan het instellen van tweefactorauthenticatie niet starten. Probeer het opnieuw.",
           "enabled_toast": "Tweefactorauthenticatie is nu ingeschakeld.",
@@ -5572,7 +5572,7 @@
           "description": "Uw persoonlijke instellingen, wachtwoorden en e-mail configureren"
         }
       },
-      "learnhouse_university": "LearnHouse Universiteit",
+      "learnhouse_university": "JAK Consult Universiteit",
       "welcome_back": "Welkom terug",
       "plan": "abonnement",
       "create_course": "Cursus aanmaken",
@@ -5627,8 +5627,8 @@
       "import_course": "Cursus importeren",
       "import_scorm": "SCORM importeren",
       "import_scorm_description": "Importeer een SCORM-pakket om een nieuwe cursus te maken",
-      "import_learnhouse": "LearnHouse-cursus importeren",
-      "import_learnhouse_description": "Importeer een cursus die uit LearnHouse is geëxporteerd",
+      "import_learnhouse": "JAK Consult-cursus importeren",
+      "import_learnhouse_description": "Importeer een cursus die uit JAK Consult is geëxporteerd",
       "import_select_type": "Selecteer het type cursus dat je wilt importeren",
       "import_lms": "Importeren uit een ander LMS",
       "import_lms_description": "Converteer een cursus die uit een ander leerplatform is geëxporteerd",
@@ -7218,8 +7218,8 @@
         "email_sender_name_desc": "De naam die ontvangers zien bij e-mails die voor deze organisatie worden verstuurd: inloglinks, wachtwoordresets, uitnodigingen, verificatie- en welkomstmails. Deze e-mails bevatten ook je logo, je merkkleur op knoppen en je watermerkinstelling. Hier verandert alleen de naam; het verzendadres blijft dat van het platform, waardoor deze e-mails SPF- en DKIM-controles blijven doorstaan. Laat leeg om de standaard van het platform te gebruiken.",
         "default_language": "Standaardtaal",
         "default_language_desc": "De taal die nieuwe bezoekers standaard zien en die wordt gebruikt voor e-mails namens deze organisatie. Leden kunnen hun eigen interfacetaal nog steeds wijzigen.",
-        "watermark_label": "\"Made with LearnHouse\"-watermerk",
-        "watermark_desc": "LearnHouse-watermerk tonen op organisatiepagina's",
+        "watermark_label": "\"Made with JAK Consult\"-watermerk",
+        "watermark_desc": "JAK Consult-watermerk tonen op organisatiepagina's",
         "watermark_free_plan": "Watermerk wordt altijd getoond bij het gratis plan",
         "watermark_opt_in": "Verborgen in je abonnement. Zet dit aan om de badge op de pagina's van je organisatie te tonen."
       },
@@ -7371,7 +7371,7 @@
         },
         "previews": {
           "thumbnail_title": "Miniatuur",
-          "thumbnail_desc": "De omslagafbeelding van je organisatie wanneer die wordt vermeld of gedeeld: op de LearnHouse-verkenpagina en in linkvoorbeelden.",
+          "thumbnail_desc": "De omslagafbeelding van je organisatie wanneer die wordt vermeld of gedeeld: op de JAK Consult-verkenpagina en in linkvoorbeelden.",
           "thumbnail_add": "Miniatuur toevoegen",
           "thumbnail_replace": "Miniatuur vervangen",
           "gallery_title": "Voorbeeldgalerij",
@@ -8178,7 +8178,7 @@
         "beta": "Bèta",
         "active_zaps_one": "{{count}} actieve Zap",
         "active_zaps_other": "{{count}} actieve Zaps",
-        "zapier_description": "Koppel LearnHouse zonder code te schrijven aan duizenden apps.",
+        "zapier_description": "Koppel JAK Consult zonder code te schrijven aan duizenden apps.",
         "manage_zaps": "Zaps beheren",
         "connect": "Verbinden",
         "add_endpoint": "Endpoint toevoegen",
@@ -8274,7 +8274,7 @@
           "regenerate_failed": "Opnieuw genereren van token mislukt"
         },
         "docs_subtitle": "Verken en test API-endpoints met je API-tokens",
-        "contact_support": "Contact opnemen met LearnHouse-support",
+        "contact_support": "Contact opnemen met JAK Consult-support",
         "name": "Naam",
         "token_prefix": "Tokenvoorvoegsel",
         "last_used": "Laatst gebruikt",
@@ -8612,7 +8612,7 @@
           "footer_title": "Voettekst",
           "language_desc": "De standaardtaal en de naam op e-mails die voor je organisatie worden verstuurd.",
           "language_title": "Taal en e-mails",
-          "profile_desc": "Hoe je organisatie overal in LearnHouse wordt genoemd en beschreven.",
+          "profile_desc": "Hoe je organisatie overal in JAK Consult wordt genoemd en beschreven.",
           "profile_title": "Profiel"
         },
         "landing": {
@@ -8629,8 +8629,8 @@
           "preview_empty": "Geen links zichtbaar"
         },
         "other": {
-          "branding_desc": "Of het LearnHouse-logo op je openbare pagina's verschijnt.",
-          "branding_title": "LearnHouse-branding",
+          "branding_desc": "Of het JAK Consult-logo op je openbare pagina's verschijnt.",
+          "branding_title": "JAK Consult-branding",
           "delete_script_title": "Dit script verwijderen?",
           "edit_script": "Script bewerken"
         },
@@ -8663,8 +8663,8 @@
           "contract": "Gefactureerd via contract",
           "free": "Geen betaling nodig",
           "poc": "Gratis tot {{date}}, daarna terug naar {{plan}}",
-          "trial": "Een proefperiode ingesteld met het LearnHouse-team",
-          "suspended": "De toegang is beperkt. Neem contact op met LearnHouse om die te herstellen.",
+          "trial": "Een proefperiode ingesteld met het JAK Consult-team",
+          "suspended": "De toegang is beperkt. Neem contact op met JAK Consult om die te herstellen.",
           "licensed": "Zelf gehost met een Enterprise Edition-licentie, zonder abonnementslimieten",
           "community": "Zelf gehoste Community Edition, zonder abonnementslimieten",
           "billing_page": "Facturen en betaalgegevens vind je op de factuurpagina",
@@ -8694,9 +8694,9 @@
           "ended_desc": "Sinds {{date}} weer op {{plan}}. Upgrade om de POC-functies terug te krijgen.",
           "contact": "Je contactpersoon",
           "trial_title": "Proefperiode",
-          "trial_desc": "Je organisatie zit in een proefperiode die het LearnHouse-team heeft ingesteld. De functies van je abonnement gelden tot de proefperiode wordt omgezet of afloopt.",
+          "trial_desc": "Je organisatie zit in een proefperiode die het JAK Consult-team heeft ingesteld. De functies van je abonnement gelden tot de proefperiode wordt omgezet of afloopt.",
           "suspended_title": "Organisatie geschorst",
-          "suspended_desc": "Sommige functies zijn gepauzeerd. Neem contact op met het LearnHouse-team om volledige toegang te herstellen."
+          "suspended_desc": "Sommige functies zijn gepauzeerd. Neem contact op met het JAK Consult-team om volledige toegang te herstellen."
         },
         "license": {
           "title": "Licentie",
@@ -8725,7 +8725,7 @@
         },
         "features": {
           "title": "Functies",
-          "desc": "Alles in LearnHouse en of je abonnement het bevat.",
+          "desc": "Alles in JAK Consult en of je abonnement het bevat.",
           "filter_all": "Alle",
           "filter_have": "In je abonnement",
           "filter_missing": "Niet in je abonnement",
@@ -8741,7 +8741,7 @@
           },
           "on": "Aan",
           "off": "Uit",
-          "off_platform": "Uitgeschakeld door LearnHouse",
+          "off_platform": "Uitgeschakeld door JAK Consult",
           "change": "Wijzigen",
           "up_to": "Tot {{formatted}}",
           "per_month": "{{formatted}} e-mails per maand",
@@ -8786,7 +8786,7 @@
             "scim": "SCIM-provisioning",
             "audit_logs": "Auditlogs",
             "custom_domain": "Eigen domein",
-            "remove_watermark": "Geen LearnHouse-watermerk",
+            "remove_watermark": "Geen JAK Consult-watermerk",
             "peer_review": "Peerreview",
             "xapi": "xAPI en LRS"
           }
@@ -8826,7 +8826,7 @@
         "jump_to": "Naar sectie",
         "sections": {
           "organization": "Organisatie",
-          "organization_desc": "Hoe je organisatie in LearnHouse heet en wordt beschreven.",
+          "organization_desc": "Hoe je organisatie in JAK Consult heet en wordt beschreven.",
           "contact": "Contact & links",
           "contact_desc": "Het contactadres en de links op je openbare pagina's.",
           "language": "Taal & e-mail",
@@ -10122,7 +10122,7 @@
         "analytics": {
           "locked_title": "Analyses per cursist",
           "locked_plan": "Bestede tijd, verbindingsgeschiedenis, elk antwoord en een juridisch bruikbare export per cursist zitten in het Pro-abonnement.",
-          "locked_edition": "Bestede tijd, verbindingsgeschiedenis, elk antwoord en een juridisch bruikbare export per cursist zitten in LearnHouse Enterprise.",
+          "locked_edition": "Bestede tijd, verbindingsgeschiedenis, elk antwoord en een juridisch bruikbare export per cursist zitten in JAK Consult Enterprise.",
           "feature_time": "Tijd per cursus",
           "feature_connections": "Verbindingen",
           "feature_answers": "Antwoorden op opdrachten",
@@ -11512,7 +11512,7 @@
         "first_request_returns": "Geeft een JSON-array met cursussen terug.",
         "first_request_title": "Doe je eerste verzoek",
         "hero_subtitle": "Gebruik de REST API, koppel AI-apps via MCP en reageer op gebeurtenissen met webhooks. Alles wat je nodig hebt om te beginnen staat op deze pagina.",
-        "hero_title": "Bouw op LearnHouse",
+        "hero_title": "Bouw op JAK Consult",
         "mcp_endpoint": "MCP-endpoint",
         "org_id": "Organisatie-ID",
         "org_slug": "Organisatie-slug",
@@ -11546,7 +11546,7 @@
             "title": "Een eigen domein toevoegen"
           },
           "mcp": {
-            "description": "Gebruik LearnHouse vanuit Claude, ChatGPT, Cursor en andere MCP-clients.",
+            "description": "Gebruik JAK Consult vanuit Claude, ChatGPT, Cursor en andere MCP-clients.",
             "title": "Een AI-app koppelen via MCP"
           },
           "request": {
@@ -12013,8 +12013,8 @@
       "connections_title": "Verbonden apps",
       "copied": "Gekopieerd",
       "copy": "Kopiëren",
-      "description": "Laat leden LearnHouse gebruiken vanuit Claude, ChatGPT, Cursor en andere AI-apps die MCP ondersteunen. Elk lid logt in met een eigen account, kiest deze organisatie en kiest alleen-lezen of lezen en bewerken. Apps kunnen nooit meer dan de rol van het lid toestaat.",
-      "description_member": "Gebruik LearnHouse vanuit Claude, ChatGPT, Cursor en andere AI-apps die MCP ondersteunen. Je logt in met dit account, kiest de organisatie en kiest alleen-lezen of lezen en bewerken. De app kan nooit meer dan je rol toestaat.",
+      "description": "Laat leden JAK Consult gebruiken vanuit Claude, ChatGPT, Cursor en andere AI-apps die MCP ondersteunen. Elk lid logt in met een eigen account, kiest deze organisatie en kiest alleen-lezen of lezen en bewerken. Apps kunnen nooit meer dan de rol van het lid toestaat.",
+      "description_member": "Gebruik JAK Consult vanuit Claude, ChatGPT, Cursor en andere AI-apps die MCP ondersteunen. Je logt in met dit account, kiest de organisatie en kiest alleen-lezen of lezen en bewerken. De app kan nooit meer dan je rol toestaat.",
       "disconnect": "Loskoppelen",
       "how_to": "Hoe te verbinden",
       "last_used": "laatst gebruikt {{date}}",
@@ -12040,22 +12040,22 @@
         "claude": [
           "Open Claude en ga naar Instellingen > Connectors.",
           "Kies Aangepaste connector toevoegen en plak {{url}}.",
-          "Klik op Verbinden, meld je aan bij LearnHouse en kies deze organisatie."
+          "Klik op Verbinden, meld je aan bij JAK Consult en kies deze organisatie."
         ],
         "chatgpt": [
           "Open ChatGPT en ga naar Instellingen > Apps en connectors.",
           "Voeg een aangepaste connector toe (mogelijk moet de ontwikkelaarsmodus aan staan) en plak {{url}}.",
-          "Meld je aan bij LearnHouse wanneer erom wordt gevraagd en kies deze organisatie."
+          "Meld je aan bij JAK Consult wanneer erom wordt gevraagd en kies deze organisatie."
         ],
         "cursor": [
           "Open Cursor Settings > MCP en voeg een nieuwe server toe.",
           "Gebruik de URL {{url}} als streamable HTTP-server.",
-          "Cursor opent LearnHouse om je aan te melden."
+          "Cursor opent JAK Consult om je aan te melden."
         ],
         "vscode": [
           "Voer het commando MCP: Add Server uit en kies HTTP.",
           "Plak {{url}} en geef de server een naam.",
-          "Start de server en meld je aan bij LearnHouse wanneer erom wordt gevraagd."
+          "Start de server en meld je aan bij JAK Consult wanneer erom wordt gevraagd."
         ],
         "claude_code": [
           "Voer uit: claude mcp add --transport http learnhouse {{url}}",
@@ -12972,7 +12972,7 @@
         "atlas": "Atlas",
         "system": "Systeem",
         "scim": "SCIM (identiteitsprovider)",
-        "support": "LearnHouse"
+        "support": "JAK Consult"
       },
       "category": {
         "auth": "Inloggen",
@@ -12996,7 +12996,7 @@
         "unknown": "Iemand",
         "via_token": "via {{name}}",
         "scim": "Je identiteitsprovider",
-        "support": "LearnHouse"
+        "support": "JAK Consult"
       },
       "target": {
         "fallback": "een item"
@@ -17742,10 +17742,10 @@
       },
       "teach_the_world": {
         "title": "Leer & groei",
-        "description": "Bronnen om je te helpen het meeste uit LearnHouse te halen.",
+        "description": "Bronnen om je te helpen het meeste uit JAK Consult te halen.",
         "classroom": "Het klaslokaal",
         "classroom_desc": "Leer hoe je je cursussen kunt laten groeien en beheren",
-        "university": "LearnHouse Universiteit",
+        "university": "JAK Consult Universiteit",
         "university_desc": "Handleidingen, tips en best practices"
       },
       "add_content": {
@@ -17790,7 +17790,7 @@
       }
     },
     "welcome": {
-      "title": "Welkom bij LearnHouse",
+      "title": "Welkom bij JAK Consult",
       "subtitle": "Maak cursussen, nodig leerlingen uit en deel kennis met de wereld.",
       "get_started": "Aan de slag",
       "features_title": "Alles wat je nodig hebt",
@@ -17908,7 +17908,7 @@
     "launch_plan": "Lanceerplan",
     "subtitle": "Zes korte stappen naar een live academy. Bij elke stap hoort een video.",
     "watch_tour": "Bekijk de rondleiding",
-    "tour_title": "Welkom bij LearnHouse",
+    "tour_title": "Welkom bij JAK Consult",
     "steps_title": "Stappen",
     "step_number": "Stap {{n}}",
     "progress_count": "{{done}} van {{total}} klaar",
@@ -18737,7 +18737,7 @@
         "title": "Wil je testen?",
         "body": "Ga naar de",
         "link": "Ontwikkelaarspagina",
-        "suffix": "om LearnHouse in plaats daarvan uit te proberen."
+        "suffix": "om JAK Consult in plaats daarvan uit te proberen."
       },
       "validation": {
         "required": "Verplicht",
@@ -19181,7 +19181,7 @@
       "stripe_title": "Kaartbetalingen met Stripe",
       "stripe_body": "Koppel een Stripe-account om te verkopen met Stripe Checkout, abonnementen, proefperiodes en promotiecodes.",
       "any_tool_title": "Verkoop met elke tool",
-      "any_tool_body": "Verkoop je al via Gumroad, Paddle, Lemon Squeezy, Shopify of op factuur? Ga zo door. LearnHouse hoeft alleen te weten wie heeft betaald.",
+      "any_tool_body": "Verkoop je al via Gumroad, Paddle, Lemon Squeezy, Shopify of op factuur? Ga zo door. JAK Consult hoeft alleen te weten wie heeft betaald.",
       "step1_title": "Maak een product",
       "step1_body": "Kies <strong>Je eigen afrekenpagina</strong> en plak je afrekenlink, of kies <strong>Alleen op uitnodiging</strong>.",
       "step2_title": "Maak een API-token",
@@ -19351,25 +19351,25 @@
       "missing_code": "Bij deze link ontbreekt de inlogcode. Open de activiteit opnieuw vanuit je LMS.",
       "failed": "We konden je niet inloggen. Open de activiteit opnieuw vanuit je LMS.",
       "error_title": "We konden deze pagina niet openen",
-      "new_tab_title": "Openen in LearnHouse",
-      "new_tab_description": "LearnHouse opent in een eigen tabblad zodat je werk wordt opgeslagen.",
+      "new_tab_title": "Openen in JAK Consult",
+      "new_tab_description": "JAK Consult opent in een eigen tabblad zodat je werk wordt opgeslagen.",
       "open_course": "Doorgaan in een nieuw tabblad",
-      "signing_in": "LearnHouse openen…",
-      "please_wait": "We loggen je in bij LearnHouse.",
+      "signing_in": "JAK Consult openen…",
+      "please_wait": "We loggen je in bij JAK Consult.",
       "confirm_title": "Doorgaan als {{name}}?",
-      "confirm_description": "{{platform}} logt je in bij LearnHouse als {{name}}. Ga alleen verder als je dit zojuist vanuit je cursus hebt geopend.",
+      "confirm_description": "{{platform}} logt je in bij JAK Consult als {{name}}. Ga alleen verder als je dit zojuist vanuit je cursus hebt geopend.",
       "confirm_button": "Doorgaan als {{name}}",
       "confirm_platform_fallback": "Je LMS"
     },
     "link": {
       "error_title": "We konden je account niet koppelen",
       "loading": "Laden…",
-      "title": "Koppel je LearnHouse-account",
-      "description": "{{platform}} meldt dat je {{email}} bent, en er bestaat al een LearnHouse-account met dat e-mailadres. Log er één keer op in om het aan je LMS te koppelen.",
+      "title": "Koppel je JAK Consult-account",
+      "description": "{{platform}} meldt dat je {{email}} bent, en er bestaat al een JAK Consult-account met dat e-mailadres. Log er één keer op in om het aan je LMS te koppelen.",
       "signed_in_as": "Ingelogd als {{email}}",
       "confirm": "Account koppelen en doorgaan",
       "sign_in": "Log in om door te gaan",
-      "password_label": "Je LearnHouse-wachtwoord, om te bevestigen dat jij het bent"
+      "password_label": "Je JAK Consult-wachtwoord, om te bevestigen dat jij het bent"
     },
     "select": {
       "draft": "Concept",
@@ -19377,7 +19377,7 @@
       "show_activities": "Activiteiten tonen",
       "error_title": "Er is iets misgegaan",
       "loading": "Cursussen laden…",
-      "deeplink_title": "LearnHouse-content toevoegen",
+      "deeplink_title": "JAK Consult-content toevoegen",
       "bind_title": "Kies een cursus voor deze link",
       "deeplink_subtitle": "Kies cursussen, losse activiteiten of opdrachten, communities, podcasts, borden, plays of bibliotheekmappen. Resultaten van cursussen en opdrachten worden naar je cijferboek gestuurd.",
       "single_item": "Dit LMS voegt één item tegelijk toe. Voer het opnieuw uit om er meer toe te voegen.",
@@ -19421,8 +19421,8 @@
       "connected": "Verbonden",
       "disabled": "Uitgeschakeld",
       "incomplete": "Onvolledig",
-      "tool_details": "LearnHouse-gegevens voor je LMS",
-      "tool_details_help": "Voer deze in je LMS in wanneer je LearnHouse als externe tool registreert.",
+      "tool_details": "JAK Consult-gegevens voor je LMS",
+      "tool_details_help": "Voer deze in je LMS in wanneer je JAK Consult als externe tool registreert.",
       "login_url": "URL voor inloginitiatie",
       "launch_url": "Launch- / redirect-URL",
       "deep_linking_url": "Deep linking-URL",
@@ -19439,7 +19439,7 @@
       "enabled": "Ingeschakeld",
       "grade_sync_toggle": "Voortgang naar het cijferboek sturen",
       "roster_sync_toggle": "Klaslijsten dagelijks synchroniseren",
-      "instructor_toggle": "LMS-docenten kunnen in LearnHouse beoordelen",
+      "instructor_toggle": "LMS-docenten kunnen in JAK Consult beoordelen",
       "assignment_columns_toggle": "Een cijferboekkolom per opdracht",
       "cohort_groups_toggle": "Een gebruikersgroep per LMS-cursus",
       "revoke_on_drop_toggle": "Toegang intrekken wanneer iemand de LMS-cursus verlaat",
@@ -19452,9 +19452,9 @@
       "save": "Opslaan",
       "saved": "Opgeslagen",
       "placements": "Plaatsingen",
-      "no_links": "Nog geen launches. Voeg LearnHouse toe aan een cursus in je LMS en open het één keer.",
+      "no_links": "Nog geen launches. Voeg JAK Consult toe aan een cursus in je LMS en open het één keer.",
       "lms_course": "LMS-cursus",
-      "learnhouse_course": "LearnHouse-content",
+      "learnhouse_course": "JAK Consult-content",
       "learners": "Leerlingen",
       "grade_sync": "Cijferboek",
       "not_bound": "Nog niet verbonden",
@@ -19463,11 +19463,11 @@
       "no_grade_service": "Niet gedeeld door het LMS",
       "changed_in_lms": "{{count}} gewijzigd in het LMS",
       "column_errors": "{{count}} met kolomfouten",
-      "column_errors_hint": "Het LMS heeft het cijfer in sommige kolommen per opdracht geweigerd. Controleer of het scores accepteert voor kolommen die LearnHouse aanmaakt.",
-      "changed_in_lms_hint": "Een docent heeft deze cijfers in het cijferboek van het LMS gewijzigd, dus LearnHouse werkt ze niet meer bij. Klik om ze te overschrijven met de LearnHouse-cijfers.",
-      "overwrite_confirm": "De cijfers die docenten in het LMS hebben gewijzigd vervangen door de LearnHouse-cijfers?",
-      "kept_by_lms_one": "De LMS toont nog steeds het cijfer van de docent voor {{count}} cursist. Verwijder de cijferoverschrijving in het cijferboek van de LMS om de LearnHouse-cijfers te tonen.",
-      "kept_by_lms_other": "De LMS toont nog steeds het cijfer van de docent voor {{count}} leerlingen. Verwijder de cijferoverschrijving in het cijferboek van de LMS zodat de cijfers van LearnHouse zichtbaar worden.",
+      "column_errors_hint": "Het LMS heeft het cijfer in sommige kolommen per opdracht geweigerd. Controleer of het scores accepteert voor kolommen die JAK Consult aanmaakt.",
+      "changed_in_lms_hint": "Een docent heeft deze cijfers in het cijferboek van het LMS gewijzigd, dus JAK Consult werkt ze niet meer bij. Klik om ze te overschrijven met de JAK Consult-cijfers.",
+      "overwrite_confirm": "De cijfers die docenten in het LMS hebben gewijzigd vervangen door de JAK Consult-cijfers?",
+      "kept_by_lms_one": "De LMS toont nog steeds het cijfer van de docent voor {{count}} cursist. Verwijder de cijferoverschrijving in het cijferboek van de LMS om de JAK Consult-cijfers te tonen.",
+      "kept_by_lms_other": "De LMS toont nog steeds het cijfer van de docent voor {{count}} leerlingen. Verwijder de cijferoverschrijving in het cijferboek van de LMS zodat de cijfers van JAK Consult zichtbaar worden.",
       "not_graded": "Niet beoordeeld",
       "sync_roster": "Klaslijst synchroniseren",
       "sync_grades": "Cijfers synchroniseren",
@@ -19951,7 +19951,7 @@
       "password_placeholder": "Voer je wachtwoord in",
       "signing_in": "Inloggen...",
       "sign_in": "Inloggen",
-      "backoffice_only": "Alleen voor het LearnHouse-platformteam"
+      "backoffice_only": "Alleen voor het JAK Consult-platformteam"
     },
     "pages": {
       "analytics": "Globale analyses",
@@ -19999,7 +19999,7 @@
     },
     "ee_error": {
       "required_title": "Enterprise Edition-licentie vereist",
-      "required_desc": "Dit endpoint maakt deel uit van LearnHouse Enterprise Edition en is niet beschikbaar in deze implementatie.",
+      "required_desc": "Dit endpoint maakt deel uit van JAK Consult Enterprise Edition en is niet beschikbaar in deze implementatie.",
       "inactive_title": "Enterprise-functies zijn momenteel niet beschikbaar",
       "inactive_desc": "De EE-licentiecontrole is mislukt (<code>{{reason}}</code>). Elk <code>/ee/*</code>-endpoint geeft 503 terug, dus deze pagina kan haar gegevens niet laden.",
       "what_to_check": "Wat je kunt controleren",
@@ -20223,7 +20223,7 @@
     },
     "ee_required": {
       "title": "Enterprise Edition-licentie vereist",
-      "description": "Het Backoffice-dashboard maakt deel uit van LearnHouse Enterprise Edition en is niet beschikbaar in deze implementatie."
+      "description": "Het Backoffice-dashboard maakt deel uit van JAK Consult Enterprise Edition en is niet beschikbaar in deze implementatie."
     },
     "access_denied": {
       "title": "Toegang geweigerd",
@@ -20231,7 +20231,7 @@
     },
     "shell": {
       "platform": "Backoffice",
-      "title": "LearnHouse Backoffice",
+      "title": "JAK Consult Backoffice",
       "subtitle": "Backoffice",
       "navigation": "Consolenavigatie",
       "open_menu": "Menu openen",
@@ -21397,7 +21397,7 @@
       "permission": "Recht",
       "allowed": "Toegestaan",
       "not_allowed": "Niet toegestaan",
-      "add_desc": "De persoon heeft een bestaand LearnHouse-account nodig.",
+      "add_desc": "De persoon heeft een bestaand JAK Consult-account nodig.",
       "identity": "E-mail of gebruikersnaam",
       "identity_hint": "Bestaand account",
       "note": "Notitie",
@@ -21446,7 +21446,7 @@
     },
     "system": {
       "title": "Systeem",
-      "subtitle": "Gezondheid van deze LearnHouse-instantie en de diensten waarop ze draait.",
+      "subtitle": "Gezondheid van deze JAK Consult-instantie en de diensten waarop ze draait.",
       "unknown": "Onbekend",
       "ok": "In orde",
       "down": "Offline",
@@ -22042,7 +22042,7 @@
       "edited": "Bewerkt op {{date}}",
       "edit": "Bewerken",
       "name": "Naam",
-      "name_placeholder": "Welkom bij LearnHouse",
+      "name_placeholder": "Welkom bij JAK Consult",
       "category_label": "Categorie",
       "category": {
         "transactional": "Transactioneel",
@@ -23363,7 +23363,7 @@
   "error_catalog": {
     "version_mismatch": {
       "title": "De app is zojuist bijgewerkt",
-      "description": "Er is een nieuwe versie van LearnHouse uitgebracht terwijl deze pagina openstond, waardoor ze even niet meer synchroon liep. Door opnieuw te laden krijg je de nieuwste versie."
+      "description": "Er is een nieuwe versie van JAK Consult uitgebracht terwijl deze pagina openstond, waardoor ze even niet meer synchroon liep. Door opnieuw te laden krijg je de nieuwste versie."
     },
     "chunk_load": {
       "title": "Een deel van de pagina is niet geladen",
@@ -23481,7 +23481,7 @@
         "url": "Link naar opname",
         "action_items": "Actiepunten",
         "transcribed": "Transcript klaar",
-        "empty_description": "Upload de opname of plak een link. Voeg een transcript toe en LearnHouse schrijft de samenvatting.",
+        "empty_description": "Upload de opname of plak een link. Voeg een transcript toe en JAK Consult schrijft de samenvatting.",
         "empty_title": "Nog geen opnames",
         "in_course": "In cursus",
         "transcript_optional": "Transcript (optioneel)",
@@ -23600,7 +23600,7 @@
         "make_default": "Standaard maken",
         "use_own_app": "Gebruik je eigen app",
         "client_id": "Client-ID",
-        "meet_description": "Ingebouwd, gehost door LearnHouse",
+        "meet_description": "Ingebouwd, gehost door JAK Consult",
         "default": "Standaard",
         "defaults_title": "Standaardinstellingen",
         "reminders_description": "E-mails gaan naar wie zich heeft aangemeld en naar de host.",
@@ -23780,9 +23780,9 @@
       "where": "Waar",
       "repeat_monthly": "Elke maand",
       "provider": "Vergadertool",
-      "provider_connected_hint": "LearnHouse maakt de {{provider}}-vergadering aan met {{account}}.",
+      "provider_connected_hint": "JAK Consult maakt de {{provider}}-vergadering aan met {{account}}.",
       "attendance_completion_hint": "Markeert de cursusactiviteit als voltooid zodra een leerling lang genoeg blijft",
-      "provider_embedded_hint": "Draait binnen LearnHouse. Niemand heeft een ander account nodig.",
+      "provider_embedded_hint": "Draait binnen JAK Consult. Niemand heeft een ander account nodig.",
       "waiting_room": "Wachtruimte",
       "no_board": "Geen bord",
       "provider_link_hint": "Plak je {{provider}}-link. Chat, Q&A, polls en aanwezigheid werken nog steeds hier.",
@@ -23950,7 +23950,7 @@
       "recording_started": "Opname bezig. Iedereen in het gesprek kan dit zien.",
       "stop_recording": "Opname stoppen",
       "remove": "Uit gesprek verwijderen",
-      "unavailable_body": "Chat, Q&A en polls werken zoals gewoonlijk. Vraag je beheerder om LearnHouse Meet in te stellen.",
+      "unavailable_body": "Chat, Q&A en polls werken zoals gewoonlijk. Vraag je beheerder om JAK Consult Meet in te stellen.",
       "view_only_title": "Bellen staat uit terwijl je meekijkt als iemand anders",
       "view_only_body": "Je bekijkt deze ruimte als een ander lid in alleen-lezen-modus, dus je kunt niet namens diegene aan het gesprek deelnemen. Beëindig die sessie om als jezelf deel te nemen.",
       "media_blocked_body": "Je browser heeft de gespreksserver bereikt, maar audio en video kwamen niet door. Een firewall of VPN blokkeert mogelijk gesprekken: probeer een ander netwerk en probeer het opnieuw. Chat, vragen en polls werken nog steeds.",
@@ -23996,7 +23996,7 @@
       "recordings": "Opname",
       "cancelled_body": "Deze sessie is geannuleerd door de host.",
       "who": "Wie mag deelnemen",
-      "in_learnhouse": "{{provider}}, binnen LearnHouse",
+      "in_learnhouse": "{{provider}}, binnen JAK Consult",
       "sign_in_to_join": "Log in om je aan te melden en deel te nemen.",
       "in_the_room": "In de ruimte",
       "waiting_body": "Het is tijd. De host is nog niet begonnen; betreed de wachtruimte en je wordt binnengelaten.",
@@ -24042,7 +24042,7 @@
         "submit_series": "{{count}} sessies plannen",
         "title": "Een live sessie plannen",
         "submit": "Sessie plannen",
-        "description": "Geef een les, spreekuur of evenement, live binnen LearnHouse."
+        "description": "Geef een les, spreekuur of evenement, live binnen JAK Consult."
       }
     },
     "course_modal": {
@@ -24408,7 +24408,7 @@
   },
   "ai_brand": {
     "badge": "AI",
-    "mark_alt": "LearnHouse AI",
+    "mark_alt": "JAK Consult AI",
     "thinking": "AI is aan het denken…"
   },
   "learner": {
@@ -24870,8 +24870,8 @@
     "revoke_hint": "Je kunt de app op elk moment loskoppelen via Account > AI-apps.",
     "signed_in_as": "Ingelogd als {{user}}",
     "the_org": "de organisatie",
-    "title": "{{client}} wil verbinding maken met LearnHouse",
-    "unverified": "LearnHouse heeft deze app niet geverifieerd. Ga alleen verder als je deze verbinding zelf hebt gestart."
+    "title": "{{client}} wil verbinding maken met JAK Consult",
+    "unverified": "JAK Consult heeft deze app niet geverifieerd. Ga alleen verder als je deze verbinding zelf hebt gestart."
   },
   "public_boards": {
     "empty_description": "Borden zijn gedeelde whiteboards waar mensen live plannen, schetsen en samenwerken. Openbare borden verschijnen hier.",
@@ -24977,7 +24977,7 @@
       "cost_per_attempt_other": "~{{count}} credits per poging van de cursist",
       "goal": "Doel van de cursist",
       "goal_hint": "Wat hij in de chat moet bereiken",
-      "graded_by": "Beoordeeld door LearnHouse AI",
+      "graded_by": "Beoordeeld door JAK Consult AI",
       "key_point_placeholder": "Een punt dat de cursist moet noemen",
       "key_points": "Kernpunten",
       "key_points_hint": "Wat de uitleg moet behandelen (1-8)",
@@ -25615,7 +25615,7 @@
       "ai_desc": "Extra hulp met AI. Elk gebruik kost AI-credits van je organisatie.",
       "ai_hints": "Leg mijn fout uit",
       "ai_hints_desc": "Na een fout antwoord kunnen cursisten de AI vragen waarom het fout was.",
-      "ai_title": "LearnHouse AI",
+      "ai_title": "JAK Consult AI",
       "challenge": "Tijdsuitdaging",
       "challenge_desc": "De hele play tegen de klok.",
       "combo": "Combomultiplier",
@@ -25698,7 +25698,7 @@
       "step_types": "Staptypen",
       "step_types_count_one": "{{count}} type",
       "step_types_count_other": "{{count}} typen",
-      "subtitle": "LearnHouse AI schrijft stappen die je kunt bewerken voordat je opslaat.",
+      "subtitle": "JAK Consult AI schrijft stappen die je kunt bewerken voordat je opslaat.",
       "tab_adjust": "Aanpassen",
       "tab_append": "Stappen toevoegen",
       "tab_new": "Nieuwe play",
@@ -25838,8 +25838,8 @@
         "explaining": "Uitleg wordt gegeven…",
         "feedback_above": "Zie de AI-feedback hierboven.",
         "goal": "Jouw doel",
-        "graded_by": "LearnHouse AI",
-        "graded_note": "Beoordeeld door LearnHouse AI",
+        "graded_by": "JAK Consult AI",
+        "graded_note": "Beoordeeld door JAK Consult AI",
         "grading": "Beoordelen…",
         "key_points": "Kernpunten",
         "message_placeholder": "Typ je bericht…",
@@ -25850,7 +25850,7 @@
         "open_answer": "Antwoord in je eigen woorden",
         "passed": "Geslaagd",
         "persona": "Personage",
-        "played_by_ai": "Gespeeld door LearnHouse AI",
+        "played_by_ai": "Gespeeld door JAK Consult AI",
         "point_covered": "Behandeld",
         "point_missed": "Gemist",
         "reason_anonymous": "Log in om AI-feedback op deze stap te krijgen.",
@@ -26220,8 +26220,8 @@
       "word_bank_source": "Schrijf de formule voor de oppervlakte van een cirkel."
     },
     "step_groups": {
-      "ai": "LearnHouse AI",
-      "ai_desc": "Open antwoorden die live worden beoordeeld door LearnHouse AI. Elke poging van een cursist gebruikt AI-credits van de organisatie.",
+      "ai": "JAK Consult AI",
+      "ai_desc": "Open antwoorden die live worden beoordeeld door JAK Consult AI. Elke poging van een cursist gebruikt AI-credits van de organisatie.",
       "apply": "Toepassen",
       "apply_desc": "Gebruik wat is geleerd in realistische situaties.",
       "check": "Begrip controleren",
@@ -26548,7 +26548,7 @@
   "play_activity": {
     "type_label": "Play",
     "type_description": "Een stapsgewijze play uit je Plays, voltooid door hem te halen.",
-    "needs_enterprise": "Deze activiteit vereist LearnHouse Enterprise",
+    "needs_enterprise": "Deze activiteit vereist JAK Consult Enterprise",
     "preview": "Stapsgewijze play (open om te spelen)",
     "step_count_one": "{{count}} stap",
     "step_count_other": "{{count}} stappen",
@@ -27954,7 +27954,7 @@
         },
         "okta": {
           "name": "Okta",
-          "s1": "Open in de Okta Admin Console je LearnHouse-app (of maak een app-integratie) en schakel SCIM-provisioning in onder General → App Settings.",
+          "s1": "Open in de Okta Admin Console je JAK Consult-app (of maak een app-integratie) en schakel SCIM-provisioning in onder General → App Settings.",
           "s2": "Open Provisioning → Integration en plak de SCIM-connector basis-URL.",
           "s3": "Stel het veld voor de unieke identificatie van gebruikers in op userName.",
           "s4": "Schakel Push New Users, Push Profile Updates en Push Groups in.",
@@ -27981,7 +27981,7 @@
           "name": "JumpCloud · OneLogin",
           "s1": "JumpCloud: open in SSO Applications het tabblad Identity Management van de app (of voeg een aangepaste SCIM-app toe), plak de basis-URL en het token als Bearer-token, test en activeer.",
           "s2": "OneLogin: voeg de app SCIM Provisioner with SAML (SCIM v2 Enterprise) toe, stel de SCIM Base URL en SCIM Bearer Token in en schakel provisioning in.",
-          "s3": "Beide sturen standaard het e-mailadres als userName; groepen synchroniseren naar LearnHouse-gebruikersgroepen.",
+          "s3": "Beide sturen standaard het e-mailadres als userName; groepen synchroniseren naar JAK Consult-gebruikersgroepen.",
           "s4": "Elke SCIM 2.0-client werkt: filters op userName, emails.value en externalId, PATCH en PUT worden ondersteund."
         }
       },
@@ -27991,9 +27991,9 @@
         "default_role_hint": "Groepsregels hieronder kunnen een andere rol geven.",
         "default_role_default": "Standaard (lid)",
         "link_existing": "Bestaande accounts koppelen",
-        "link_existing_hint": "Als iemand al een LearnHouse-account met hetzelfde e-mailadres heeft, voeg het dan toe aan de organisatie in plaats van te weigeren.",
+        "link_existing_hint": "Als iemand al een JAK Consult-account met hetzelfde e-mailadres heeft, voeg het dan toe aan de organisatie in plaats van te weigeren.",
         "deprovision": "Wanneer iemand wordt gedeactiveerd of verwijderd",
-        "deprovision_hint": "Hun LearnHouse-account wordt nooit verwijderd; alleen hun toegang tot deze organisatie verandert.",
+        "deprovision_hint": "Hun JAK Consult-account wordt nooit verwijderd; alleen hun toegang tot deze organisatie verandert.",
         "deactivate": "Deactiveren",
         "deactivate_hint": "Toegang intrekken, profiel en traininggeschiedenis behouden. Heractiveren herstelt hun rol en groepen.",
         "remove": "Verwijderen",
@@ -29391,7 +29391,7 @@
         "reason": "Reden",
         "added_on": "Toegevoegd",
         "global": "Platform",
-        "global_hint": "Geblokkeerd voor elke LearnHouse-organisatie na een harde bounce of klacht. Dit kan hier niet worden verwijderd.",
+        "global_hint": "Geblokkeerd voor elke JAK Consult-organisatie na een harde bounce of klacht. Dit kan hier niet worden verwijderd.",
         "remove": "Verwijderen",
         "remove_title": "Deze blokkade verwijderen?",
         "remove_message": "{{email}} kan weer nieuwsbriefmails ontvangen als het adres is ingeschreven.",
@@ -29719,8 +29719,8 @@
       "provider": {
         "title": "E-mailprovider",
         "description": "Wie je e-mails aflevert",
-        "not_allowed": "Je abonnement verzendt via het LearnHouse-platform, dat opwarmen, bounces en klachten voor je afhandelt. Een eigen provider gebruiken is op dit platform niet beschikbaar.",
-        "platform": "LearnHouse",
+        "not_allowed": "Je abonnement verzendt via het JAK Consult-platform, dat opwarmen, bounces en klachten voor je afhandelt. Een eigen provider gebruiken is op dit platform niet beschikbaar.",
+        "platform": "JAK Consult",
         "platform_hint": "Beheerde aflevering, niets in te stellen",
         "smtp": "Je eigen SMTP-server",
         "smtp_hint": "Elke provider die SMTP aanbiedt",
@@ -29759,7 +29759,7 @@
         "recipients_one": "{{formatted}} ontvanger",
         "recipients_other": "{{formatted}} ontvangers",
         "review_hint": "Grotere campagnes krijgen een snelle controle door een mens, zodat een fout je reputatie niet schaadt.",
-        "footer": "Deze limieten beschermen de reputatie van iedereen die via LearnHouse verzendt. Ze groeien automatisch zolang je bounce- en klachtenpercentages laag blijven."
+        "footer": "Deze limieten beschermen de reputatie van iedereen die via JAK Consult verzendt. Ze groeien automatisch zolang je bounce- en klachtenpercentages laag blijven."
       },
       "bimi": {
         "title": "Logo in de inbox (BIMI)",
@@ -30488,12 +30488,12 @@
       }
     },
     "reasons": {
-      "review_threshold": "{{count}} ontvangers is meer dan de {{threshold}} die een nieuwe afzender mag mailen voordat het LearnHouse-team een controle doet.",
+      "review_threshold": "{{count}} ontvangers is meer dan de {{threshold}} die een nieuwe afzender mag mailen voordat het JAK Consult-team een controle doet.",
       "volume_spike": "Wacht op controle: {{count}} e-mails is een plotselinge sprong boven je gebruikelijke volume.",
       "campaign_bounces": "{{bounced}} van de eerste {{sent}} e-mails zijn gebounced, dus de lijst lijkt verouderd.",
       "bounce_rate": "Bouncepercentage {{rate}}% in de afgelopen {{days}} dagen (limiet {{limit}}%).",
       "complaint_rate": "Spamklachtenpercentage {{rate}}% in de afgelopen {{days}} dagen (limiet {{limit}}%).",
-      "suspended": "Geschorst door het LearnHouse-team: {{reason}}"
+      "suspended": "Geschorst door het JAK Consult-team: {{reason}}"
     },
     "sender": {
       "custom": "Eigen naam",
@@ -30979,7 +30979,7 @@
     "history": {
       "empty": "Er is nog niets gebeurd in deze groep",
       "via": {
-        "system": "LearnHouse",
+        "system": "JAK Consult",
         "rules": "De regels",
         "schedule": "Een planning",
         "expiry": "Een einddatum",
@@ -31191,7 +31191,7 @@
     "reconnect": "Opnieuw koppelen",
     "manage": "Beheren",
     "finish_setup": "Installatie afronden",
-    "footnote": "LearnHouse verstuurt alleen de velden die je koppelt, en pas nadat je hebt bekeken wat er wordt gedeeld.",
+    "footnote": "JAK Consult verstuurt alleen de velden die je koppelt, en pas nadat je hebt bekeken wat er wordt gedeeld.",
     "load_error": "Integraties konden niet worden geladen",
     "retry": "Opnieuw proberen",
     "loading": "Laden…",
@@ -31212,7 +31212,7 @@
     },
     "environment": {
       "title": "Welke Salesforce-org?",
-      "description": "Je logt hierna in bij Salesforce en geeft LearnHouse toegang.",
+      "description": "Je logt hierna in bij Salesforce en geeft JAK Consult toegang.",
       "production": "Productie",
       "production_hint": "Je live org (login.salesforce.com)",
       "sandbox": "Sandbox",
@@ -31246,15 +31246,15 @@
     "disconnect": {
       "button": "Ontkoppelen",
       "title": "{{provider}} ontkoppelen?",
-      "message": "LearnHouse stopt met synchroniseren, trekt zijn toegang in en vergeet welke records het heeft aangemaakt. Contacten die al in {{provider}} staan, blijven daar.",
+      "message": "JAK Consult stopt met synchroniseren, trekt zijn toegang in en vergeet welke records het heeft aangemaakt. Contacten die al in {{provider}} staan, blijven daar.",
       "confirm": "Ontkoppelen"
     },
     "broken": {
       "title": "De koppeling heeft aandacht nodig",
-      "description": "LearnHouse kan je CRM niet meer bereiken. Koppel het opnieuw via de pagina Integraties."
+      "description": "JAK Consult kan je CRM niet meer bereiken. Koppel het opnieuw via de pagina Integraties."
     },
     "consent": {
-      "title": "Bekijk wat LearnHouse deelt met {{provider}}",
+      "title": "Bekijk wat JAK Consult deelt met {{provider}}",
       "intro": "Er is nog niets verstuurd. Zodra je akkoord gaat, worden ledengegevens gesynchroniseerd met {{account}}.",
       "fields_title": "Ledenvelden",
       "fields_hint": "Alleen deze gekoppelde velden worden verstuurd. Je kunt de koppeling op elk moment wijzigen.",
@@ -31316,7 +31316,7 @@
     },
     "mapping": {
       "title": "Veldkoppeling",
-      "description": "Kies welke LearnHouse-velden naar {{provider}} gaan en welke paar terugkomen.",
+      "description": "Kies welke JAK Consult-velden naar {{provider}} gaan en welke paar terugkomen.",
       "preset": "Koppelingsvoorinstelling",
       "presets": {
         "recommended": "Aanbevolen",
@@ -31324,7 +31324,7 @@
         "basic": "Alleen de basis",
         "custom": "Aangepast"
       },
-      "learnhouse_field": "LearnHouse-veld",
+      "learnhouse_field": "JAK Consult-veld",
       "direction": "Richting",
       "crm_field": "{{provider}}-veld",
       "on": "Aan",
@@ -31337,7 +31337,7 @@
       "remove": "Veld verwijderen",
       "saved": "Koppeling opgeslagen",
       "preset_applied": "Voorinstelling toegepast",
-      "only_mapped": "Alleen gekoppelde velden verlaten LearnHouse. Velden die uit het CRM komen, kunnen alleen personengegevens en aanmeldantwoorden van deze organisatie invullen.",
+      "only_mapped": "Alleen gekoppelde velden verlaten JAK Consult. Velden die uit het CRM komen, kunnen alleen personengegevens en aanmeldantwoorden van deze organisatie invullen.",
       "groups": {
         "standard": "Lid",
         "people": "Persoonsgegevens",
@@ -31346,15 +31346,15 @@
       },
       "create_title_one": "{{count}} aanbevolen veld staat nog niet in je CRM",
       "create_title_other": "{{count}} aanbevolen velden staan nog niet in je CRM",
-      "create_hint_hubspot": "LearnHouse kan ze toevoegen aan een eigenschapsgroep \"LearnHouse\".",
-      "create_hint_salesforce": "LearnHouse kan ze toevoegen als aangepaste velden op Contact, zichtbaar voor de gekoppelde gebruiker.",
+      "create_hint_hubspot": "JAK Consult kan ze toevoegen aan een eigenschapsgroep \"JAK Consult\".",
+      "create_hint_salesforce": "JAK Consult kan ze toevoegen als aangepaste velden op Contact, zichtbaar voor de gekoppelde gebruiker.",
       "create_button": "Velden aanmaken",
       "create_confirm_title": "Velden toevoegen aan {{provider}}?",
-      "create_confirm_message": "LearnHouse maakt deze velden aan in {{provider}}. Ze bevatten alleen leergegevens en kunnen later in {{provider}} worden verwijderd.",
+      "create_confirm_message": "JAK Consult maakt deze velden aan in {{provider}}. Ze bevatten alleen leergegevens en kunnen later in {{provider}} worden verwijderd.",
       "created": "Velden aangemaakt"
     },
     "sources": {
-      "learnhouse_id": "LearnHouse-ID",
+      "learnhouse_id": "JAK Consult-ID",
       "first_name": "Voornaam",
       "last_name": "Achternaam",
       "username": "Gebruikersnaam",
@@ -31411,8 +31411,8 @@
     },
     "companies": {
       "title": "Bedrijven",
-      "description_hubspot": "LearnHouse-bedrijven worden HubSpot-bedrijven, met hun leden eraan gekoppeld.",
-      "description_salesforce": "LearnHouse-bedrijven worden Salesforce-accounts, met hun leden eraan gekoppeld als contacten.",
+      "description_hubspot": "JAK Consult-bedrijven worden HubSpot-bedrijven, met hun leden eraan gekoppeld.",
+      "description_salesforce": "JAK Consult-bedrijven worden Salesforce-accounts, met hun leden eraan gekoppeld als contacten.",
       "sync": "Bedrijven synchroniseren",
       "sync_hint": "Naam, website en aantal leden. Leden worden gekoppeld aan het bedrijfsrecord."
     },
@@ -31432,8 +31432,8 @@
     },
     "rules": {
       "title": "Vanuit het CRM",
-      "description_hubspot": "Wanneer een contact aan een HubSpot-lijst wordt toegevoegd of een levenscyclusfase bereikt, kan LearnHouse het uitnodigen, aan een groep toevoegen en inschrijven.",
-      "description_salesforce": "Wanneer een contact aan een campagne wordt toegevoegd of een veld een waarde krijgt, kan LearnHouse het uitnodigen, aan een groep toevoegen en inschrijven.",
+      "description_hubspot": "Wanneer een contact aan een HubSpot-lijst wordt toegevoegd of een levenscyclusfase bereikt, kan JAK Consult het uitnodigen, aan een groep toevoegen en inschrijven.",
+      "description_salesforce": "Wanneer een contact aan een campagne wordt toegevoegd of een veld een waarde krijgt, kan JAK Consult het uitnodigen, aan een groep toevoegen en inschrijven.",
       "new": "Nieuwe regel",
       "new_title": "Nieuwe regel",
       "edit_title": "Regel bewerken",
@@ -31546,23 +31546,23 @@
     },
     "inbound_url": {
       "title": "Inkomende URL",
-      "hubspot": "HubSpot stuurt wijzigingen hierheen. Op LearnHouse Cloud is dit al voor je ingesteld; gebruik je je eigen app, voeg deze dan toe als webhook-URL van de app en abonneer je op wijzigingen in contacteigenschappen.",
+      "hubspot": "HubSpot stuurt wijzigingen hierheen. Op JAK Consult Cloud is dit al voor je ingesteld; gebruik je je eigen app, voeg deze dan toe als webhook-URL van de app en abonneer je op wijzigingen in contacteigenschappen.",
       "salesforce": "Maak in Salesforce een outbound message op Contact of Campaign Member met deze URL als endpoint, en voeg die toe aan een flow of workflowregel. Houd deze URL geheim."
     },
     "connection": {
       "title": "Koppeling",
-      "description": "Het CRM-account waarmee LearnHouse synchroniseert.",
+      "description": "Het CRM-account waarmee JAK Consult synchroniseert.",
       "connected_at": "Gekoppeld",
       "app": "App",
       "own_app": "Je eigen app",
-      "platform_app": "LearnHouse-app",
+      "platform_app": "JAK Consult-app",
       "consent": "Toestemming gegeven"
     },
     "error_generic": "Er ging iets mis. Probeer het opnieuw."
   },
   "demo_instance": {
     "access": {
-      "eyebrow": "Jouw LearnHouse-demo",
+      "eyebrow": "Jouw JAK Consult-demo",
       "welcome": "Welkom",
       "welcome_name": "Welkom, {{name}}",
       "ready": "Jouw privédemo staat klaar.",
@@ -31572,7 +31572,7 @@
       "open_until_days": "Open tot {{date}} · resterende dagen: {{count}}",
       "enter": "Ga naar je demo",
       "no_password": "Geen wachtwoord nodig. Deze link is alleen voor jou.",
-      "footer": "Mogelijk gemaakt door LearnHouse",
+      "footer": "Mogelijk gemaakt door JAK Consult",
       "refused_title": "Deze link kan niet worden gebruikt",
       "ask_owner": "Vraag degene die hem stuurde om een nieuwe.",
       "refused_invalid": "Deze demolink is ongeldig.",
@@ -31586,8 +31586,8 @@
     "ended": {
       "title": "Deze demo is afgelopen",
       "still_open": "Deze demo is nog open",
-      "body": "Bedankt voor het uitproberen van LearnHouse. Je demo is nu gesloten.",
-      "body_company": "Bedankt voor het uitproberen van LearnHouse met {{company}}. Je demo is nu gesloten.",
+      "body": "Bedankt voor het uitproberen van JAK Consult. Je demo is nu gesloten.",
+      "body_company": "Bedankt voor het uitproberen van JAK Consult met {{company}}. Je demo is nu gesloten.",
       "next": "Wil je doorgaan? We kunnen hem verlengen of je eigen platform opzetten.",
       "back": "Terug naar de demo",
       "owner": "Jouw contactpersoon: {{name}}"
@@ -31744,7 +31744,7 @@
     },
     "push": {
       "title": "Pushmeldingen",
-      "description": "Stuur meldingen naar de LearnHouse-app op je telefoon."
+      "description": "Stuur meldingen naar de JAK Consult-app op je telefoon."
     },
     "categories": {
       "messages": "Berichten",
@@ -32171,7 +32171,7 @@
     "entering": "{{org}} openen…",
     "entry_failed": "Kon impersonatie niet starten",
     "no_access_title": "Je hebt geen toegang tot {{org}}",
-    "no_access_desc": "Vraag een LearnHouse-beheerder om toegang tot impersonatie.",
+    "no_access_desc": "Vraag een JAK Consult-beheerder om toegang tot impersonatie.",
     "back_to_console": "Terug naar de Backoffice",
     "retry": "Opnieuw proberen",
     "refused_private": "Privéberichten van een cursist blijven privé, ook als je als die cursist kijkt.",
@@ -32186,13 +32186,13 @@
     "entry_error_org": "Deze organisatie is niet gevonden.",
     "entry_error_no_members": "Deze organisatie heeft geen lid om te imiteren. Bekijk in plaats daarvan een rol vanuit Backoffice.",
     "entry_error_staff": "Platformmedewerkers kunnen niet worden geïmiteerd.",
-    "entry_error_link": "Deze pagina is geopend via een link buiten LearnHouse. Klik op Opnieuw proberen om deze organisatie over te nemen."
+    "entry_error_link": "Deze pagina is geopend via een link buiten JAK Consult. Klik op Opnieuw proberen om deze organisatie over te nemen."
   },
   "mobile_app": {
     "title": "Download de mobiele app",
     "heading": "Leer op je telefoon",
-    "body": "Open de LearnHouse-app en scan deze code om verbinding te maken met deze school.",
-    "qr_alt": "QR-code om deze school te openen in de LearnHouse-app",
+    "body": "Open de JAK Consult-app en scan deze code om verbinding te maken met deze school.",
+    "qr_alt": "QR-code om deze school te openen in de JAK Consult-app",
     "qr_actions": "Klik met rechts om de QR-code op te slaan of te kopiëren",
     "copy_image": "Afbeelding kopiëren",
     "download_png": "PNG downloaden",
@@ -32205,8 +32205,8 @@
   "license": {
     "locked": {
       "title": "Dit platform is niet beschikbaar",
-      "description": "De LearnHouse-licentie is verlopen, dus het platform is voorlopig gepauzeerd.",
-      "admin_hint": "Beheerders: neem contact op met LearnHouse om de toegang te herstellen.",
+      "description": "De JAK Consult-licentie is verlopen, dus het platform is voorlopig gepauzeerd.",
+      "admin_hint": "Beheerders: neem contact op met JAK Consult om de toegang te herstellen.",
       "retry": "Opnieuw proberen"
     },
     "banner": {
@@ -32890,7 +32890,7 @@
     "watermark_email": "E-mail",
     "watermark_name": "Naam",
     "drm_title": "Licentiecontrole voor beveiligde video’s",
-    "drm_description": "Elke cursist krijgt een kortlevend token. {{provider}} controleert het bij LearnHouse voordat een met DRM beveiligde video start, zodat alleen wie de les kan openen een licentie krijgt.",
+    "drm_description": "Elke cursist krijgt een kortlevend token. {{provider}} controleert het bij JAK Consult voordat een met DRM beveiligde video start, zodat alleen wie de les kan openen een licentie krijgt.",
     "drm_url_label": "URL van de autorisatie-backend",
     "drm_url_hint": "Plak deze in de instellingen voor de autorisatie-backend van {{provider}}. Zet daar de strikte modus aan, zodat er niets speelt als de controle onbereikbaar is.",
     "drm_uuid_hint": "Link beveiligde video’s via hun video-ID (de UUID in {{provider}}), zodat elk token bij precies één video hoort.",
@@ -32912,7 +32912,7 @@
         "statements": "Statements"
       },
       "record_title": "Leerrecords",
-      "record_subtitle": "LearnHouse zet wat cursisten doen om in xAPI-statements, slaat ze op in je ingebouwde LRS en stuurt ze door naar je koppelingen.",
+      "record_subtitle": "JAK Consult zet wat cursisten doen om in xAPI-statements, slaat ze op in je ingebouwde LRS en stuurt ze door naar je koppelingen.",
       "platform_events": "Leergebeurtenissen vastleggen als xAPI-statements",
       "platform_events_hint": "Inschrijvingen, lessen, quizzen, opdrachten, certificaten en meer. Pakketcontent (Tin Can, cmi5) meldt altijd.",
       "actor_format": "Cursisten identificeren via",
@@ -32923,8 +32923,8 @@
       },
       "actor_hint": {
         "mbox": "Statements bevatten het e-mailadres van de cursist, zodat elke LRS ze aan personen kan koppelen.",
-        "mbox_sha1sum": "Statements bevatten een SHA-1 van het e-mailadres: koppelbaar, maar het adres verlaat LearnHouse nooit.",
-        "account": "Statements bevatten de LearnHouse-ID van de cursist op je site, zonder e-mailadres."
+        "mbox_sha1sum": "Statements bevatten een SHA-1 van het e-mailadres: koppelbaar, maar het adres verlaat JAK Consult nooit.",
+        "account": "Statements bevatten de JAK Consult-ID van de cursist op je site, zonder e-mailadres."
       },
       "retention": "Statements bewaren",
       "retention_hint": "Hoe lang de ingebouwde LRS statements bewaart. Je koppelingen houden hun eigen kopie.",
@@ -32960,7 +32960,7 @@
       },
       "stat": {
         "total": "Opgeslagen statements",
-        "platform": "LearnHouse-gebeurtenissen (30 dagen)",
+        "platform": "JAK Consult-gebeurtenissen (30 dagen)",
         "content": "Uit pakketten (30 dagen)",
         "external": "Uit andere systemen (30 dagen)"
       },
@@ -32985,7 +32985,7 @@
       "sources": "Verzenden",
       "source": {
         "all": "Alles",
-        "platform": "LearnHouse-gebeurtenissen",
+        "platform": "JAK Consult-gebeurtenissen",
         "content": "Pakketcontent",
         "external": "Uit andere systemen"
       },
@@ -33028,7 +33028,7 @@
       "secret_once": "Kopieer het secret nu: het wordt maar één keer getoond.",
       "done": "Klaar",
       "no_credentials": "Nog geen inloggegevens",
-      "no_credentials_hint": "Pakketten die in LearnHouse starten gebruiken hun eigen kortlevende sleutels; inloggegevens zijn voor andere systemen.",
+      "no_credentials_hint": "Pakketten die in JAK Consult starten gebruiken hun eigen kortlevende sleutels; inloggegevens zijn voor andere systemen.",
       "last_used": "Laatst gebruikt: {{date}}",
       "revoke": "Inloggegevens intrekken",
       "revoke_confirm": "{{name}} intrekken? Systemen die het gebruiken verliezen meteen toegang.",

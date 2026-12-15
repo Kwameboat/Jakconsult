@@ -169,7 +169,7 @@ def _build_raw_model(model_name: str) -> Model:
             provider=shared_provider(
                 OpenRouterProvider,
                 api_key=api_key,
-                app_title=getattr(lh_config, "site_name", None) or "LearnHouse",
+                app_title=getattr(lh_config, "site_name", None) or "JAK Consult",
             ),
         )
 

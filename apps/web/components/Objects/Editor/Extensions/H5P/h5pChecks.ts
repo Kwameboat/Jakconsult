@@ -11,7 +11,7 @@ export type H5PFrameProblem = 'mixed_content' | 'same_site' | null
 /**
  * A reason the browser itself will refuse to show the frame.
  * - mixed_content: an http:// frame on an https:// lesson is blocked outright.
- * - same_site: pointing the block at this LearnHouse site would frame our own
+ * - same_site: pointing the block at this JAK Consult site would frame our own
  *   pages (it renders a login or a lesson, never an activity).
  */
 export function frameProblemFor(url: string, pageOrigin: string | null | undefined): H5PFrameProblem {

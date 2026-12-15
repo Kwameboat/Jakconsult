@@ -390,7 +390,7 @@ async def api_plan_picker(
 ) -> dict:
     _user_id, org = await _admin_org(org_id, current_user, db_session)
     if deployment_mode.get_deployment_mode() != "saas":
-        raise HTTPException(status_code=404, detail="Plans are only sold on LearnHouse Cloud")
+        raise HTTPException(status_code=404, detail="Plans are only sold on JAK Consult Cloud")
     from src.services.plans.trial import get_active_trial
 
     row = await state_service.get_or_create(db_session, org)

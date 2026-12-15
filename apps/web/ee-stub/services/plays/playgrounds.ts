@@ -2,7 +2,7 @@
 // play is never found, so the routes that load one answer 404.
 
 function notAvailable(): never {
-  throw Object.assign(new Error('Plays require LearnHouse Enterprise'), { status: 404 })
+  throw Object.assign(new Error('Plays require JAK Consult Enterprise'), { status: 404 })
 }
 
 export async function getOrgPlaygrounds(_orgId: number, _access_token?: string): Promise<any[]> {

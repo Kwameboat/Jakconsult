@@ -48,11 +48,11 @@
     "help": "Yardım",
     "help_menu": {
       "documentation": "Dokümantasyon",
-      "website": "LearnHouse Web Sitesi",
+      "website": "JAK Consult Web Sitesi",
       "discord": "Discord",
       "report_feedback": "Sorun veya Geri Bildirim Bildir",
       "feedback_title": "Geri Bildirim Gönder",
-      "feedback_description": "Düşüncelerinizi paylaşarak, hata bildirerek veya yeni özellikler önererek LearnHouse'u geliştirmemize yardımcı olun.",
+      "feedback_description": "Düşüncelerinizi paylaşarak, hata bildirerek veya yeni özellikler önererek JAK Consult'u geliştirmemize yardımcı olun.",
       "feedback_placeholder": "Aklınızdakileri bize söyleyin...",
       "feedback_success": "Geri bildiriminiz için teşekkürler!",
       "send_feedback": "Geri Bildirim Gönder",
@@ -269,7 +269,7 @@
         },
         "custom_domains": {
           "title": "Kendi alan adınızda ders verin",
-          "b1": "LearnHouse adresi yerine learn.yourschool.com",
+          "b1": "JAK Consult adresi yerine learn.yourschool.com",
           "b2": "SSL sertifikası dahil ve sizin için yenilenir",
           "b3": "Öğrenciler alan adınızda oturum açık kalır"
         },
@@ -475,7 +475,7 @@
     "billing": "Faturalandırma",
     "create_organization": "Organizasyon oluştur",
     "start_your_own_organization": "Kendi organizasyonunu kur",
-    "copyright": "© {{year}} LearnHouse, Inc.",
+    "copyright": "© {{year}} JAK Consult",
     "delete_organization_error": "Bu organizasyon silinemedi. Lütfen tekrar deneyin.",
     "org_actions": "Organizasyon işlemleri",
     "manage_upgrade": "Yönet / Yükselt",
@@ -639,17 +639,17 @@
     "invite_required_desc": "{{org}} organizasyonuna katılmak için davet kodu gerekli",
     "invite_code": "Davet kodu",
     "validate_invite": "Daveti doğrula",
-    "terms_text": "Devam ederek LearnHouse'un",
+    "terms_text": "Devam ederek JAK Consult'un",
     "terms_of_service": "Hizmet Şartları",
     "and": "ve",
     "privacy_policy": "Gizlilik Politikası",
     "image_title_forgot": "Şifrenizi sıfırlayın.",
     "image_subtitle_forgot": "Kısa sürede hesabınıza yeniden erişmenize yardımcı olacağız.",
-    "image_title_login": "LearnHouse'a tekrar hoş geldiniz.",
+    "image_title_login": "JAK Consult'a tekrar hoş geldiniz.",
     "image_subtitle_login": "Kaldığınız yerden devam edin; kurslarınız, öğrencileriniz ve araçlarınız sizi bekliyor.",
     "image_title_reset": "Neredeyse tamam.",
     "image_subtitle_reset": "Hesabınızı güvende tutmak için güçlü bir şifre oluşturun.",
-    "image_title_signup": "LearnHouse ile eğitime başlayın.",
+    "image_title_signup": "JAK Consult ile eğitime başlayın.",
     "image_subtitle_signup": "Hesabınızı oluşturun ve ilk kursunuzu dakikalar içinde yayınlayın.",
     "image_title_verify": "E-postanızı doğrulayın.",
     "image_subtitle_verify": "Hesabınızı güvene almak ve başlamak için tek bir hızlı adım.",
@@ -1031,14 +1031,14 @@
     "import": {
       "scorm_package": "SCORM Paketi",
       "scorm_description": "SCORM 1.2 veya SCORM 2004 paketlerini içe aktar",
-      "learnhouse_courses": "LearnHouse Kursları",
-      "learnhouse_description": "LearnHouse'dan dışa aktarılan kursları içe aktar",
+      "learnhouse_courses": "JAK Consult Kursları",
+      "learnhouse_description": "JAK Consult'dan dışa aktarılan kursları içe aktar",
       "upload_package": "Paket Yükle",
       "configure": "Yapılandır",
       "complete": "Tamamlandı",
       "click_to_upload": "Yüklemek için tıklayın veya sürükleyip bırakın",
-      "learnhouse_format": "LearnHouse kurs dışa aktarımı (.zip)",
-      "learnhouse_info": "LearnHouse kurs dışa aktarma paketi (.zip) yükleyin. Hangi kursların içe aktarılacağını seçebilir ve içe aktarma seçeneklerini yapılandırabilirsiniz.",
+      "learnhouse_format": "JAK Consult kurs dışa aktarımı (.zip)",
+      "learnhouse_info": "JAK Consult kurs dışa aktarma paketi (.zip) yükleyin. Hangi kursların içe aktarılacağını seçebilir ve içe aktarma seçeneklerini yapılandırabilirsiniz.",
       "analyze_package": "Paketi Analiz Et",
       "ready_to_analyze": "Analiz için hazır",
       "invalid_file_format": "Lütfen bir .zip dosyası yükleyin",
@@ -1090,7 +1090,7 @@
       "lms_ready_to_convert": "Dönüştürmeye hazır",
       "lms_invalid_file_format": "Lütfen bir .mbz, .imscc, .zip veya .tar.gz dosyası yükleyin",
       "lms_file_too_large": "Dışa aktarım, {{size}} MB yükleme sınırından büyük",
-      "lms_info": "Dışa aktarım, sunucuda LearnHouse içeriğine dönüştürülür. Büyük kurslar birkaç dakika sürebilir; işlem bitene kadar bu pencereyi açık tutun.",
+      "lms_info": "Dışa aktarım, sunucuda JAK Consult içeriğine dönüştürülür. Büyük kurslar birkaç dakika sürebilir; işlem bitene kadar bu pencereyi açık tutun.",
       "lms_start": "Yükle ve Dönüştür",
       "lms_uploading": "Yükleniyor... %{{progress}}",
       "lms_upload_finishing": "Yükleme tamamlanıyor...",
@@ -4447,7 +4447,7 @@
     "not_supported_title": "Bu etkinlik desteklenmiyor",
     "not_supported_description": "Bu tür etkinlik kimlik doğrulama gerektirir ve yerleştirilemez.",
     "visit_activity": "Etkinlik Sayfasını Ziyaret Et",
-    "powered_by": "LearnHouse tarafından desteklenmektedir"
+    "powered_by": "JAK Consult tarafından desteklenmektedir"
   },
   "assignments": {
     "submit_assignment": "Ödevi Gönder",
@@ -4924,7 +4924,7 @@
     "stripe_wait": "Stripe entegrasyonunuzu kurmayı bitirirken lütfen bekleyin...",
     "stripe_return": "Artık ödemeleri kullanmaya başlamak için panele dönebilirsiniz.",
     "stripe_retry": "Lütfen tekrar deneyin veya sorun devam ederse destek ekibiyle iletişime geçin.",
-    "stripe_login_required": "Bu tarayıcıda LearnHouse'a giriş yapmamışsınız. Oturum açın, ardından ödeme ayarlarınızdan bağlantıyı yeniden başlatın.",
+    "stripe_login_required": "Bu tarayıcıda JAK Consult'a giriş yapmamışsınız. Oturum açın, ardından ödeme ayarlarınızdan bağlantıyı yeniden başlatın.",
     "subscription": "Abonelik",
     "benefits": "Avantajlar:",
     "min_price": "Minimum fiyat:",
@@ -5352,7 +5352,7 @@
           "rate_limited": "Çok fazla deneme yapıldı. Lütfen biraz bekleyip tekrar deneyin.",
           "status_error": "İki adımlı doğrulama ayarlarınız yüklenemedi.",
           "copy_failed": "Kopyalanamadı. Lütfen metni seçip elle kopyalayın.",
-          "codes_file_header": "LearnHouse iki adımlı doğrulama yedek kodları. Her kod bir kez kullanılabilir.",
+          "codes_file_header": "JAK Consult iki adımlı doğrulama yedek kodları. Her kod bir kez kullanılabilir.",
           "already_enabled": "İki adımlı doğrulama bu hesapta zaten etkin.",
           "setup_failed": "İki adımlı doğrulama kurulumu başlatılamadı. Lütfen tekrar deneyin.",
           "enabled_toast": "İki adımlı doğrulama artık etkin.",
@@ -5572,7 +5572,7 @@
           "description": "Kişisel ayarlarınızı, şifrelerinizi ve e-postanızı yapılandırın"
         }
       },
-      "learnhouse_university": "LearnHouse Üniversitesi",
+      "learnhouse_university": "JAK Consult Üniversitesi",
       "welcome_back": "Tekrar hoş geldiniz",
       "plan": "plan",
       "create_course": "Kurs Oluştur",
@@ -5627,8 +5627,8 @@
       "import_course": "Kurs içe aktar",
       "import_scorm": "SCORM İçe Aktar",
       "import_scorm_description": "Yeni bir kurs oluşturmak için bir SCORM paketi içe aktarın",
-      "import_learnhouse": "LearnHouse Kursunu İçe Aktar",
-      "import_learnhouse_description": "LearnHouse'tan dışa aktarılmış bir kursu içe aktarın",
+      "import_learnhouse": "JAK Consult Kursunu İçe Aktar",
+      "import_learnhouse_description": "JAK Consult'tan dışa aktarılmış bir kursu içe aktarın",
       "import_select_type": "İçe aktarılacak kurs türünü seçin",
       "import_lms": "Başka Bir LMS'den İçe Aktar",
       "import_lms_description": "Başka bir öğrenme platformundan dışa aktarılan bir kursu dönüştürün",
@@ -7218,8 +7218,8 @@
         "email_sender_name_desc": "Bu organizasyon için gönderilen e-postalarda alıcıların gördüğü ad: giriş bağlantıları, parola sıfırlamaları, davetiyeler, doğrulama ve hoş geldiniz e-postaları. Bu e-postalar ayrıca logonuzu, düğmelerdeki marka renginizi ve filigran ayarınızı taşır. Burada yalnızca ad değişir; gönderim adresi platformunkiyle aynı kalır ve bu e-postaların SPF ve DKIM kontrollerinden geçmesini sağlar. Platform varsayılanını kullanmak için boş bırakın.",
         "default_language": "Varsayılan dil",
         "default_language_desc": "Yeni ziyaretçilerin varsayılan olarak gördüğü ve bu kuruluş adına gönderilen e-postalarda kullanılan dil. Üyeler kendi arayüz dillerini değiştirmeye devam edebilir.",
-        "watermark_label": "\"Made with LearnHouse\" filigranı",
-        "watermark_desc": "Organizasyon sayfalarınızda LearnHouse marka filigranını gösterin",
+        "watermark_label": "\"Made with JAK Consult\" filigranı",
+        "watermark_desc": "Organizasyon sayfalarınızda JAK Consult marka filigranını gösterin",
         "watermark_free_plan": "Filigran ücretsiz planda her zaman gösterilir",
         "watermark_opt_in": "Planınızda gizlidir. Rozeti kuruluşunuzun sayfalarında göstermek için açın."
       },
@@ -7371,7 +7371,7 @@
         },
         "previews": {
           "thumbnail_title": "Küçük resim",
-          "thumbnail_desc": "Organizasyonunuz listelendiğinde veya paylaşıldığında görünen kapak görseli: LearnHouse keşfet sayfasında ve bağlantı önizlemelerinde.",
+          "thumbnail_desc": "Organizasyonunuz listelendiğinde veya paylaşıldığında görünen kapak görseli: JAK Consult keşfet sayfasında ve bağlantı önizlemelerinde.",
           "thumbnail_add": "Küçük resim ekle",
           "thumbnail_replace": "Küçük resmi değiştir",
           "gallery_title": "Önizleme galerisi",
@@ -8178,7 +8178,7 @@
         "beta": "Beta",
         "active_zaps_one": "{{count}} etkin Zap",
         "active_zaps_other": "{{count}} aktif Zap",
-        "zapier_description": "LearnHouse'u kod yazmadan binlerce uygulamaya bağlayın.",
+        "zapier_description": "JAK Consult'u kod yazmadan binlerce uygulamaya bağlayın.",
         "manage_zaps": "Zap'leri Yönet",
         "connect": "Bağlan",
         "add_endpoint": "Uç Nokta Ekle",
@@ -8274,7 +8274,7 @@
           "regenerate_failed": "Token yeniden oluşturulamadı"
         },
         "docs_subtitle": "API token'larınızı kullanarak API uç noktalarını keşfedin ve test edin",
-        "contact_support": "LearnHouse desteğiyle iletişime geçin",
+        "contact_support": "JAK Consult desteğiyle iletişime geçin",
         "name": "Ad",
         "token_prefix": "Token Öneki",
         "last_used": "Son Kullanım",
@@ -8612,7 +8612,7 @@
           "footer_title": "Alt bilgi",
           "language_desc": "Varsayılan dil ve kuruluşunuz adına gönderilen e-postalardaki ad.",
           "language_title": "Dil ve e-postalar",
-          "profile_desc": "Kuruluşunuzun LearnHouse genelinde nasıl adlandırıldığı ve tanımlandığı.",
+          "profile_desc": "Kuruluşunuzun JAK Consult genelinde nasıl adlandırıldığı ve tanımlandığı.",
           "profile_title": "Profil"
         },
         "landing": {
@@ -8629,8 +8629,8 @@
           "preview_empty": "Görünen bağlantı yok"
         },
         "other": {
-          "branding_desc": "LearnHouse işaretinin herkese açık sayfalarınızda görünüp görünmeyeceği.",
-          "branding_title": "LearnHouse markası",
+          "branding_desc": "JAK Consult işaretinin herkese açık sayfalarınızda görünüp görünmeyeceği.",
+          "branding_title": "JAK Consult markası",
           "delete_script_title": "Bu betik silinsin mi?",
           "edit_script": "Betiği düzenle"
         },
@@ -8663,8 +8663,8 @@
           "contract": "Sözleşmeyle faturalandırılır",
           "free": "Ödeme gerekmez",
           "poc": "{{date}} tarihine kadar ücretsiz, sonra yeniden {{plan}}",
-          "trial": "LearnHouse ekibiyle kurulan bir deneme",
-          "suspended": "Erişim sınırlı. Yeniden açmak için LearnHouse ile iletişime geçin.",
+          "trial": "JAK Consult ekibiyle kurulan bir deneme",
+          "suspended": "Erişim sınırlı. Yeniden açmak için JAK Consult ile iletişime geçin.",
           "licensed": "Enterprise Sürümü lisansıyla kendi sunucunuzda, plan sınırı yok",
           "community": "Kendi sunucunuzda Community Sürümü, plan sınırı yok",
           "billing_page": "Faturalar ve ödeme bilgileri faturalandırma sayfasında",
@@ -8694,9 +8694,9 @@
           "ended_desc": "{{date}} tarihinden beri yeniden {{plan}} kullanıyorsunuz. POC özelliklerini geri almak için yükseltin.",
           "contact": "İletişim kişiniz",
           "trial_title": "Deneme",
-          "trial_desc": "Organizasyonunuz LearnHouse ekibinin kurduğu bir denemede. Planınızın özellikleri, deneme dönüştürülene veya bitene kadar geçerlidir.",
+          "trial_desc": "Organizasyonunuz JAK Consult ekibinin kurduğu bir denemede. Planınızın özellikleri, deneme dönüştürülene veya bitene kadar geçerlidir.",
           "suspended_title": "Organizasyon askıya alındı",
-          "suspended_desc": "Bazı özellikler duraklatıldı. Tam erişimi geri almak için LearnHouse ekibiyle iletişime geçin."
+          "suspended_desc": "Bazı özellikler duraklatıldı. Tam erişimi geri almak için JAK Consult ekibiyle iletişime geçin."
         },
         "license": {
           "title": "Lisans",
@@ -8725,7 +8725,7 @@
         },
         "features": {
           "title": "Özellikler",
-          "desc": "LearnHouse'taki her şey ve planınızda olup olmadığı.",
+          "desc": "JAK Consult'taki her şey ve planınızda olup olmadığı.",
           "filter_all": "Tümü",
           "filter_have": "Planınızda",
           "filter_missing": "Planınızda yok",
@@ -8741,7 +8741,7 @@
           },
           "on": "Açık",
           "off": "Kapalı",
-          "off_platform": "LearnHouse tarafından kapatıldı",
+          "off_platform": "JAK Consult tarafından kapatıldı",
           "change": "Değiştir",
           "up_to": "En fazla {{formatted}}",
           "per_month": "Ayda {{formatted}} e-posta",
@@ -8786,7 +8786,7 @@
             "scim": "SCIM ile kullanıcı sağlama",
             "audit_logs": "Denetim kayıtları",
             "custom_domain": "Özel alan adı",
-            "remove_watermark": "LearnHouse filigranı yok",
+            "remove_watermark": "JAK Consult filigranı yok",
             "peer_review": "Akran değerlendirmesi",
             "xapi": "xAPI ve LRS"
           }
@@ -8826,7 +8826,7 @@
         "jump_to": "Bölüme git",
         "sections": {
           "organization": "Organizasyon",
-          "organization_desc": "Organizasyonunuzun LearnHouse genelindeki adı ve tanımı.",
+          "organization_desc": "Organizasyonunuzun JAK Consult genelindeki adı ve tanımı.",
           "contact": "İletişim ve bağlantılar",
           "contact_desc": "İletişim e-postası ve herkese açık sayfalarınızda gösterilen bağlantılar.",
           "language": "Dil ve e-posta",
@@ -10122,7 +10122,7 @@
         "analytics": {
           "locked_title": "Öğrenci bazında analizler",
           "locked_plan": "Her öğrenci için harcanan süre, bağlantı geçmişi, tüm yanıtlar ve hukuki geçerliliği olan dışa aktarım Pro planıyla gelir.",
-          "locked_edition": "Her öğrenci için harcanan süre, bağlantı geçmişi, tüm yanıtlar ve hukuki geçerliliği olan dışa aktarım LearnHouse Enterprise ile gelir.",
+          "locked_edition": "Her öğrenci için harcanan süre, bağlantı geçmişi, tüm yanıtlar ve hukuki geçerliliği olan dışa aktarım JAK Consult Enterprise ile gelir.",
           "feature_time": "Kurs başına süre",
           "feature_connections": "Bağlantılar",
           "feature_answers": "Ödev yanıtları",
@@ -11512,7 +11512,7 @@
         "first_request_returns": "Kursların JSON dizisini döndürür.",
         "first_request_title": "İlk isteğinizi gönderin",
         "hero_subtitle": "REST API'yi kullanın, yapay zeka uygulamalarını MCP ile bağlayın ve webhook'larla olaylara tepki verin. Başlamak için gereken her şey bu sayfada.",
-        "hero_title": "LearnHouse üzerine geliştirin",
+        "hero_title": "JAK Consult üzerine geliştirin",
         "mcp_endpoint": "MCP uç noktası",
         "org_id": "Kuruluş kimliği",
         "org_slug": "Kuruluş slug'ı",
@@ -11546,7 +11546,7 @@
             "title": "Özel alan adı ekle"
           },
           "mcp": {
-            "description": "LearnHouse'u Claude, ChatGPT, Cursor ve diğer MCP istemcilerinden kullanın.",
+            "description": "JAK Consult'u Claude, ChatGPT, Cursor ve diğer MCP istemcilerinden kullanın.",
             "title": "Bir yapay zeka uygulamasını MCP ile bağla"
           },
           "request": {
@@ -12013,8 +12013,8 @@
       "connections_title": "Bağlı uygulamalar",
       "copied": "Kopyalandı",
       "copy": "Kopyala",
-      "description": "Üyelerin LearnHouse'u Claude, ChatGPT, Cursor ve MCP destekleyen diğer yapay zeka uygulamalarından kullanmasına izin verin. Her üye kendi hesabıyla oturum açar, bu kuruluşu seçer ve salt okunur veya okuma ve düzenleme erişimini belirler. Uygulamalar üyenin rolünün izin verdiğinden fazlasını asla yapamaz.",
-      "description_member": "LearnHouse'u Claude, ChatGPT, Cursor ve MCP destekleyen diğer yapay zeka uygulamalarından kullanın. Bu hesapla oturum açar, kuruluşu seçer ve salt okunur veya okuma ve düzenleme erişimini belirlersiniz. Uygulama rolünüzün izin verdiğinden fazlasını asla yapamaz.",
+      "description": "Üyelerin JAK Consult'u Claude, ChatGPT, Cursor ve MCP destekleyen diğer yapay zeka uygulamalarından kullanmasına izin verin. Her üye kendi hesabıyla oturum açar, bu kuruluşu seçer ve salt okunur veya okuma ve düzenleme erişimini belirler. Uygulamalar üyenin rolünün izin verdiğinden fazlasını asla yapamaz.",
+      "description_member": "JAK Consult'u Claude, ChatGPT, Cursor ve MCP destekleyen diğer yapay zeka uygulamalarından kullanın. Bu hesapla oturum açar, kuruluşu seçer ve salt okunur veya okuma ve düzenleme erişimini belirlersiniz. Uygulama rolünüzün izin verdiğinden fazlasını asla yapamaz.",
       "disconnect": "Bağlantıyı kes",
       "how_to": "Nasıl bağlanılır",
       "last_used": "son kullanım {{date}}",
@@ -12040,22 +12040,22 @@
         "claude": [
           "Claude'u açın ve Settings > Connectors bölümüne gidin.",
           "Add custom connector'ı seçin ve {{url}} adresini yapıştırın.",
-          "Connect'e tıklayın, LearnHouse'ta oturum açın ve bu organizasyonu seçin."
+          "Connect'e tıklayın, JAK Consult'ta oturum açın ve bu organizasyonu seçin."
         ],
         "chatgpt": [
           "ChatGPT'yi açın ve Settings > Apps and connectors bölümüne gidin.",
           "Özel bir connector ekleyin (geliştirici modunun açık olması gerekebilir) ve {{url}} adresini yapıştırın.",
-          "İstendiğinde LearnHouse'ta oturum açın ve bu organizasyonu seçin."
+          "İstendiğinde JAK Consult'ta oturum açın ve bu organizasyonu seçin."
         ],
         "cursor": [
           "Cursor Settings > MCP bölümünü açın ve yeni bir sunucu ekleyin.",
           "{{url}} adresini akışlı (streamable) HTTP sunucusu olarak kullanın.",
-          "Cursor, oturum açmanız için LearnHouse'u açar."
+          "Cursor, oturum açmanız için JAK Consult'u açar."
         ],
         "vscode": [
           "MCP: Add Server komutunu çalıştırın ve HTTP'yi seçin.",
           "{{url}} adresini yapıştırın ve ona bir ad verin.",
-          "Sunucuyu başlatın ve istendiğinde LearnHouse'ta oturum açın."
+          "Sunucuyu başlatın ve istendiğinde JAK Consult'ta oturum açın."
         ],
         "claude_code": [
           "Şunu çalıştırın: claude mcp add --transport http learnhouse {{url}}",
@@ -12972,7 +12972,7 @@
         "atlas": "Atlas",
         "system": "Sistem",
         "scim": "SCIM (kimlik sağlayıcı)",
-        "support": "LearnHouse"
+        "support": "JAK Consult"
       },
       "category": {
         "auth": "Oturum açma",
@@ -12996,7 +12996,7 @@
         "unknown": "Biri",
         "via_token": "{{name}} üzerinden",
         "scim": "Kimlik sağlayıcınız",
-        "support": "LearnHouse"
+        "support": "JAK Consult"
       },
       "target": {
         "fallback": "bir öğe"
@@ -17742,10 +17742,10 @@
       },
       "teach_the_world": {
         "title": "Öğrenin ve büyüyün",
-        "description": "LearnHouse'dan en iyi şekilde yararlanmanıza yardımcı olacak kaynaklar.",
+        "description": "JAK Consult'dan en iyi şekilde yararlanmanıza yardımcı olacak kaynaklar.",
         "classroom": "Sınıf",
         "classroom_desc": "Kurslarınızı nasıl büyüteceğinizi ve yöneteceğinizi öğrenin",
-        "university": "LearnHouse Üniversitesi",
+        "university": "JAK Consult Üniversitesi",
         "university_desc": "Kılavuzlar, ipuçları ve en iyi uygulamalar"
       },
       "add_content": {
@@ -17790,7 +17790,7 @@
       }
     },
     "welcome": {
-      "title": "LearnHouse'a hoş geldiniz",
+      "title": "JAK Consult'a hoş geldiniz",
       "subtitle": "Kurslar oluşturun, öğrencileri davet edin ve bilgiyi dünyayla paylaşın.",
       "get_started": "Başla",
       "features_title": "İhtiyacınız olan her şey",
@@ -17908,7 +17908,7 @@
     "launch_plan": "Lansman planı",
     "subtitle": "Yayındaki bir akademiye altı kısa adım. Her birinin bir videosu var.",
     "watch_tour": "Turu izle",
-    "tour_title": "LearnHouse'a hoş geldiniz",
+    "tour_title": "JAK Consult'a hoş geldiniz",
     "steps_title": "Adımlar",
     "step_number": "Adım {{n}}",
     "progress_count": "{{done}}/{{total}} tamamlandı",
@@ -18737,7 +18737,7 @@
         "title": "Denemek mi istiyorsunuz?",
         "body": "Şuraya gidin:",
         "link": "Geliştiriciler sayfası",
-        "suffix": "ve LearnHouse'u deneyin."
+        "suffix": "ve JAK Consult'u deneyin."
       },
       "validation": {
         "required": "Zorunlu",
@@ -19181,7 +19181,7 @@
       "stripe_title": "Stripe ile kartla ödeme",
       "stripe_body": "Stripe Checkout, abonelikler, deneme süreleri ve promosyon kodlarıyla satış yapmak için bir Stripe hesabı bağlayın.",
       "any_tool_title": "Herhangi bir araçla satış yapın",
-      "any_tool_body": "Zaten Gumroad, Paddle, Lemon Squeezy, Shopify üzerinden veya faturayla mı satıyorsunuz? Öyle devam edin. LearnHouse'un yalnızca kimin ödediğini bilmesi gerekir.",
+      "any_tool_body": "Zaten Gumroad, Paddle, Lemon Squeezy, Shopify üzerinden veya faturayla mı satıyorsunuz? Öyle devam edin. JAK Consult'un yalnızca kimin ödediğini bilmesi gerekir.",
       "step1_title": "Ürün oluşturun",
       "step1_body": "<strong>Kendi ödeme sayfanız</strong> seçeneğini seçip ödeme bağlantınızı yapıştırın veya <strong>Yalnızca davetle</strong> seçeneğini seçin.",
       "step2_title": "Bir API token'ı oluşturun",
@@ -19351,25 +19351,25 @@
       "missing_code": "Bu bağlantıda oturum açma kodu eksik. Aktiviteyi LMS'nizden yeniden açın.",
       "failed": "Oturumunuzu açamadık. Aktiviteyi LMS'nizden yeniden açın.",
       "error_title": "Bu sayfayı açamadık",
-      "new_tab_title": "LearnHouse'ta aç",
-      "new_tab_description": "Çalışmanızın kaydedilmesi için LearnHouse kendi sekmesinde açılır.",
+      "new_tab_title": "JAK Consult'ta aç",
+      "new_tab_description": "Çalışmanızın kaydedilmesi için JAK Consult kendi sekmesinde açılır.",
       "open_course": "Yeni sekmede devam et",
-      "signing_in": "LearnHouse açılıyor…",
-      "please_wait": "LearnHouse'ta oturumunuz açılıyor.",
+      "signing_in": "JAK Consult açılıyor…",
+      "please_wait": "JAK Consult'ta oturumunuz açılıyor.",
       "confirm_title": "{{name}} olarak devam edilsin mi?",
-      "confirm_description": "{{platform}}, sizi LearnHouse'ta {{name}} olarak oturum açtırıyor. Yalnızca bunu az önce kursunuzdan açtıysanız devam edin.",
+      "confirm_description": "{{platform}}, sizi JAK Consult'ta {{name}} olarak oturum açtırıyor. Yalnızca bunu az önce kursunuzdan açtıysanız devam edin.",
       "confirm_button": "{{name}} olarak devam et",
       "confirm_platform_fallback": "LMS'niz"
     },
     "link": {
       "error_title": "Hesabınızı bağlayamadık",
       "loading": "Yükleniyor…",
-      "title": "LearnHouse hesabınızı bağlayın",
-      "description": "{{platform}} sizin {{email}} olduğunuzu söylüyor ve bu e-postayla bir LearnHouse hesabı zaten var. LMS'nize bağlamak için bir kez oturum açın.",
+      "title": "JAK Consult hesabınızı bağlayın",
+      "description": "{{platform}} sizin {{email}} olduğunuzu söylüyor ve bu e-postayla bir JAK Consult hesabı zaten var. LMS'nize bağlamak için bir kez oturum açın.",
       "signed_in_as": "{{email}} olarak oturum açıldı",
       "confirm": "Hesabı bağla ve devam et",
       "sign_in": "Devam etmek için oturum açın",
-      "password_label": "Sizin olduğunuzu doğrulamak için LearnHouse parolanız"
+      "password_label": "Sizin olduğunuzu doğrulamak için JAK Consult parolanız"
     },
     "select": {
       "draft": "Taslak",
@@ -19377,7 +19377,7 @@
       "show_activities": "Aktiviteleri göster",
       "error_title": "Bir şeyler ters gitti",
       "loading": "Kurslar yükleniyor…",
-      "deeplink_title": "LearnHouse içeriği ekle",
+      "deeplink_title": "JAK Consult içeriği ekle",
       "bind_title": "Bu bağlantı için bir kurs seçin",
       "deeplink_subtitle": "Kursları, tek tek etkinlikleri veya ödevleri, toplulukları, podcast'leri, panoları, plays içeriklerini ya da kitaplık klasörlerini seçin. Kurs ve ödev sonuçları not defterinize gönderilir.",
       "single_item": "Bu LMS her seferinde bir öğe ekler. Daha fazla eklemek için tekrar çalıştırın.",
@@ -19421,8 +19421,8 @@
       "connected": "Bağlı",
       "disabled": "Devre dışı",
       "incomplete": "Eksik",
-      "tool_details": "LMS'niz için LearnHouse ayrıntıları",
-      "tool_details_help": "LearnHouse'u harici araç olarak kaydederken bunları LMS'nize girin.",
+      "tool_details": "LMS'niz için JAK Consult ayrıntıları",
+      "tool_details_help": "JAK Consult'u harici araç olarak kaydederken bunları LMS'nize girin.",
       "login_url": "Oturum açmayı başlatma URL'si",
       "launch_url": "Başlatma / yönlendirme URL'si",
       "deep_linking_url": "Derin bağlantı URL'si",
@@ -19439,7 +19439,7 @@
       "enabled": "Etkin",
       "grade_sync_toggle": "İlerlemeyi not defterine gönder",
       "roster_sync_toggle": "Sınıf listelerini günlük senkronize et",
-      "instructor_toggle": "LMS eğitmenleri LearnHouse'ta not verebilir",
+      "instructor_toggle": "LMS eğitmenleri JAK Consult'ta not verebilir",
       "assignment_columns_toggle": "Her ödev için bir not defteri sütunu",
       "cohort_groups_toggle": "Her LMS kursu için bir kullanıcı grubu",
       "revoke_on_drop_toggle": "Biri LMS kursundan ayrıldığında erişimi kaldır",
@@ -19452,9 +19452,9 @@
       "save": "Kaydet",
       "saved": "Kaydedildi",
       "placements": "Yerleşimler",
-      "no_links": "Henüz başlatma yok. LearnHouse'u LMS'nizdeki bir kursa ekleyin ve bir kez açın.",
+      "no_links": "Henüz başlatma yok. JAK Consult'u LMS'nizdeki bir kursa ekleyin ve bir kez açın.",
       "lms_course": "LMS kursu",
-      "learnhouse_course": "LearnHouse içeriği",
+      "learnhouse_course": "JAK Consult içeriği",
       "learners": "Öğrenciler",
       "grade_sync": "Not defteri",
       "not_bound": "Henüz bağlı değil",
@@ -19463,11 +19463,11 @@
       "no_grade_service": "LMS tarafından paylaşılmıyor",
       "changed_in_lms": "{{count}} LMS'de değişti",
       "column_errors": "{{count}} sütun hatalı",
-      "column_errors_hint": "LMS, ödev başına bazı sütunlardaki notu reddetti. LearnHouse'un oluşturduğu sütunlar için puanları kabul ettiğini kontrol edin.",
-      "changed_in_lms_hint": "Bir öğretmen bu notları LMS not defterinde değiştirdi, bu yüzden LearnHouse bunları artık güncellemiyor. LearnHouse notlarıyla üzerine yazmak için tıklayın.",
-      "overwrite_confirm": "Öğretmenlerin LMS'de değiştirdiği notlar LearnHouse notlarıyla değiştirilsin mi?",
-      "kept_by_lms_one": "LMS, {{count}} öğrenci için hâlâ öğretmenin notunu gösteriyor. LearnHouse notlarının görünmesi için LMS not defterindeki not geçersiz kılmayı kaldırın.",
-      "kept_by_lms_other": "LMS, {{count}} öğrenci için hâlâ öğretmenin notunu gösteriyor. LearnHouse notlarının görünmesi için LMS not defterindeki not geçersiz kılmayı kaldırın.",
+      "column_errors_hint": "LMS, ödev başına bazı sütunlardaki notu reddetti. JAK Consult'un oluşturduğu sütunlar için puanları kabul ettiğini kontrol edin.",
+      "changed_in_lms_hint": "Bir öğretmen bu notları LMS not defterinde değiştirdi, bu yüzden JAK Consult bunları artık güncellemiyor. JAK Consult notlarıyla üzerine yazmak için tıklayın.",
+      "overwrite_confirm": "Öğretmenlerin LMS'de değiştirdiği notlar JAK Consult notlarıyla değiştirilsin mi?",
+      "kept_by_lms_one": "LMS, {{count}} öğrenci için hâlâ öğretmenin notunu gösteriyor. JAK Consult notlarının görünmesi için LMS not defterindeki not geçersiz kılmayı kaldırın.",
+      "kept_by_lms_other": "LMS, {{count}} öğrenci için hâlâ öğretmenin notunu gösteriyor. JAK Consult notlarının görünmesi için LMS not defterindeki not geçersiz kılmayı kaldırın.",
       "not_graded": "Notlandırılmadı",
       "sync_roster": "Listeyi senkronize et",
       "sync_grades": "Notları senkronize et",
@@ -19951,7 +19951,7 @@
       "password_placeholder": "Parolanızı girin",
       "signing_in": "Oturum açılıyor...",
       "sign_in": "Oturum aç",
-      "backoffice_only": "Yalnızca LearnHouse platform ekibi için"
+      "backoffice_only": "Yalnızca JAK Consult platform ekibi için"
     },
     "pages": {
       "analytics": "Genel Analitik",
@@ -19999,7 +19999,7 @@
     },
     "ee_error": {
       "required_title": "Enterprise Sürüm lisansı gerekli",
-      "required_desc": "Bu uç nokta LearnHouse Enterprise Sürümü'nün bir parçasıdır ve bu dağıtımda kullanılamaz.",
+      "required_desc": "Bu uç nokta JAK Consult Enterprise Sürümü'nün bir parçasıdır ve bu dağıtımda kullanılamaz.",
       "inactive_title": "Enterprise özellikleri şu anda kullanılamıyor",
       "inactive_desc": "EE lisans kontrolü başarısız oldu (<code>{{reason}}</code>). Her <code>/ee/*</code> uç noktası 503 döndürüyor, bu yüzden bu sayfa verilerini yükleyemiyor.",
       "what_to_check": "Nelere bakmalı",
@@ -20223,7 +20223,7 @@
     },
     "ee_required": {
       "title": "Enterprise Sürüm lisansı gerekli",
-      "description": "Backoffice paneli LearnHouse Enterprise Sürümü'nün bir parçasıdır ve bu dağıtımda kullanılamaz."
+      "description": "Backoffice paneli JAK Consult Enterprise Sürümü'nün bir parçasıdır ve bu dağıtımda kullanılamaz."
     },
     "access_denied": {
       "title": "Erişim Reddedildi",
@@ -20231,7 +20231,7 @@
     },
     "shell": {
       "platform": "Backoffice",
-      "title": "LearnHouse Backoffice",
+      "title": "JAK Consult Backoffice",
       "subtitle": "Backoffice",
       "navigation": "Konsol gezintisi",
       "open_menu": "Menüyü aç",
@@ -21397,7 +21397,7 @@
       "permission": "İzin",
       "allowed": "İzin verilir",
       "not_allowed": "İzin verilmez",
-      "add_desc": "Kişinin mevcut bir LearnHouse hesabı olmalıdır.",
+      "add_desc": "Kişinin mevcut bir JAK Consult hesabı olmalıdır.",
       "identity": "E-posta veya kullanıcı adı",
       "identity_hint": "Mevcut hesap",
       "note": "Not",
@@ -21446,7 +21446,7 @@
     },
     "system": {
       "title": "Sistem",
-      "subtitle": "Bu LearnHouse örneğinin ve dayandığı servislerin durumu.",
+      "subtitle": "Bu JAK Consult örneğinin ve dayandığı servislerin durumu.",
       "unknown": "Bilinmiyor",
       "ok": "Sağlıklı",
       "down": "Çalışmıyor",
@@ -22042,7 +22042,7 @@
       "edited": "{{date}} düzenlendi",
       "edit": "Düzenle",
       "name": "Ad",
-      "name_placeholder": "LearnHouse'a hoş geldiniz",
+      "name_placeholder": "JAK Consult'a hoş geldiniz",
       "category_label": "Kategori",
       "category": {
         "transactional": "İşlemsel",
@@ -23363,7 +23363,7 @@
   "error_catalog": {
     "version_mismatch": {
       "title": "Uygulama az önce güncellendi",
-      "description": "Bu sayfa açıkken LearnHouse'un yeni bir sürümü yayınlandı, bu yüzden senkronizasyon kısa süreliğine bozuldu. Yeniden yüklemek en son sürümü getirir."
+      "description": "Bu sayfa açıkken JAK Consult'un yeni bir sürümü yayınlandı, bu yüzden senkronizasyon kısa süreliğine bozuldu. Yeniden yüklemek en son sürümü getirir."
     },
     "chunk_load": {
       "title": "Sayfanın bir kısmı yüklenmedi",
@@ -23481,7 +23481,7 @@
         "url": "Kayıt bağlantısı",
         "action_items": "Yapılacaklar",
         "transcribed": "Döküm hazır",
-        "empty_description": "Kaydı yükleyin veya bir bağlantı yapıştırın. Döküm eklerseniz LearnHouse özeti yazar.",
+        "empty_description": "Kaydı yükleyin veya bir bağlantı yapıştırın. Döküm eklerseniz JAK Consult özeti yazar.",
         "empty_title": "Henüz kayıt yok",
         "in_course": "Kursta",
         "transcript_optional": "Döküm (isteğe bağlı)",
@@ -23600,7 +23600,7 @@
         "make_default": "Varsayılan yap",
         "use_own_app": "Kendi uygulamanızı kullanın",
         "client_id": "İstemci kimliği",
-        "meet_description": "Yerleşik, LearnHouse tarafından barındırılır",
+        "meet_description": "Yerleşik, JAK Consult tarafından barındırılır",
         "default": "Varsayılan",
         "defaults_title": "Varsayılanlar",
         "reminders_description": "E-postalar, katılım yanıtı verenlere ve toplantı sahibine gider.",
@@ -23780,9 +23780,9 @@
       "where": "Nerede",
       "repeat_monthly": "Her ay",
       "provider": "Toplantı aracı",
-      "provider_connected_hint": "LearnHouse, {{provider}} toplantısını {{account}} hesabıyla oluşturur.",
+      "provider_connected_hint": "JAK Consult, {{provider}} toplantısını {{account}} hesabıyla oluşturur.",
       "attendance_completion_hint": "Öğrenci yeterince uzun kalınca kurs etkinliğini tamamlandı olarak işaretler",
-      "provider_embedded_hint": "LearnHouse içinde çalışır. Kimsenin başka bir hesaba ihtiyacı yok.",
+      "provider_embedded_hint": "JAK Consult içinde çalışır. Kimsenin başka bir hesaba ihtiyacı yok.",
       "waiting_room": "Bekleme odası",
       "no_board": "Pano yok",
       "provider_link_hint": "{{provider}} bağlantınızı yapıştırın. Sohbet, soru-cevap, anketler ve katılım takibi yine burada çalışır.",
@@ -23950,7 +23950,7 @@
       "recording_started": "Kayıt yapılıyor. Görüşmedeki herkes bunu görebilir.",
       "stop_recording": "Kaydı durdur",
       "remove": "Görüşmeden çıkar",
-      "unavailable_body": "Sohbet, soru-cevap ve anketler her zamanki gibi çalışır. Yöneticinizden LearnHouse Meet'i kurmasını isteyin.",
+      "unavailable_body": "Sohbet, soru-cevap ve anketler her zamanki gibi çalışır. Yöneticinizden JAK Consult Meet'i kurmasını isteyin.",
       "view_only_title": "Başka biri olarak görüntülerken aramalar kapalıdır",
       "view_only_body": "Bu odayı salt okunur modda başka bir üye olarak görüntülüyorsunuz, bu yüzden aramaya onun adına katılamazsınız. Kendiniz olarak katılmak için o oturumu sonlandırın.",
       "media_blocked_body": "Tarayıcınız arama sunucusuna ulaştı ancak ses ve görüntü iletilemedi. Bir güvenlik duvarı veya VPN aramaları engelliyor olabilir: başka bir ağ deneyip tekrar deneyin. Sohbet, Soru-Cevap ve anketler çalışmaya devam ediyor.",
@@ -23996,7 +23996,7 @@
       "recordings": "Kayıt",
       "cancelled_body": "Bu oturum toplantı sahibi tarafından iptal edildi.",
       "who": "Kimler katılabilir",
-      "in_learnhouse": "LearnHouse içinde {{provider}}",
+      "in_learnhouse": "JAK Consult içinde {{provider}}",
       "sign_in_to_join": "Katılım yanıtı vermek ve katılmak için oturum açın.",
       "in_the_room": "Odada",
       "waiting_body": "Vakit geldi. Toplantı sahibi henüz başlatmadı; bekleme odasına girin, sıra size geldiğinde içeri alınacaksınız.",
@@ -24042,7 +24042,7 @@
         "submit_series": "{{count}} oturum planla",
         "title": "Canlı oturum planla",
         "submit": "Oturum planla",
-        "description": "LearnHouse içinde canlı olarak bir ders, ofis saati veya etkinlik düzenleyin."
+        "description": "JAK Consult içinde canlı olarak bir ders, ofis saati veya etkinlik düzenleyin."
       }
     },
     "course_modal": {
@@ -24408,7 +24408,7 @@
   },
   "ai_brand": {
     "badge": "YZ",
-    "mark_alt": "LearnHouse AI",
+    "mark_alt": "JAK Consult AI",
     "thinking": "Yapay zeka düşünüyor…"
   },
   "learner": {
@@ -24870,8 +24870,8 @@
     "revoke_hint": "Uygulamanın bağlantısını istediğiniz zaman Hesap > Yapay zeka uygulamaları bölümünden kesebilirsiniz.",
     "signed_in_as": "{{user}} olarak oturum açıldı",
     "the_org": "kuruluş",
-    "title": "{{client}}, LearnHouse'a bağlanmak istiyor",
-    "unverified": "LearnHouse bu uygulamayı doğrulamadı. Yalnızca bu bağlantıyı kendiniz başlattıysanız devam edin."
+    "title": "{{client}}, JAK Consult'a bağlanmak istiyor",
+    "unverified": "JAK Consult bu uygulamayı doğrulamadı. Yalnızca bu bağlantıyı kendiniz başlattıysanız devam edin."
   },
   "public_boards": {
     "empty_description": "Panolar, insanların canlı olarak birlikte planlama, çizim ve çalışma yaptığı paylaşılan beyaz tahtalardır. Herkese açık panolar burada görünür.",
@@ -24977,7 +24977,7 @@
       "cost_per_attempt_other": "Öğrenci denemesi başına ~{{count}} kredi",
       "goal": "Öğrencinin hedefi",
       "goal_hint": "Sohbette neyi başarmalı",
-      "graded_by": "LearnHouse AI tarafından notlandırılır",
+      "graded_by": "JAK Consult AI tarafından notlandırılır",
       "key_point_placeholder": "Öğrencinin değinmesi gereken bir nokta",
       "key_points": "Ana noktalar",
       "key_points_hint": "Açıklamanın kapsaması gerekenler (1-8)",
@@ -25615,7 +25615,7 @@
       "ai_desc": "Yapay zekâ destekli ek yardım. Her kullanım kuruluşunuzun yapay zekâ kredisini harcar.",
       "ai_hints": "Hatamı açıkla",
       "ai_hints_desc": "Yanlış yanıttan sonra öğrenciler yapay zekâya nedenini sorabilir.",
-      "ai_title": "LearnHouse AI",
+      "ai_title": "JAK Consult AI",
       "challenge": "Zamanlı meydan okuma",
       "challenge_desc": "Tüm Play zamana karşı.",
       "combo": "Kombo çarpanı",
@@ -25698,7 +25698,7 @@
       "step_types": "Adım türleri",
       "step_types_count_one": "{{count}} tür",
       "step_types_count_other": "{{count}} tür",
-      "subtitle": "LearnHouse AI, kaydetmeden önce düzenleyebileceğiniz adımlar yazar.",
+      "subtitle": "JAK Consult AI, kaydetmeden önce düzenleyebileceğiniz adımlar yazar.",
       "tab_adjust": "Ayarla",
       "tab_append": "Adım ekle",
       "tab_new": "Yeni Play",
@@ -25838,8 +25838,8 @@
         "explaining": "Açıklanıyor…",
         "feedback_above": "Yukarıdaki yapay zekâ geri bildirimine bakın.",
         "goal": "Hedefiniz",
-        "graded_by": "LearnHouse AI",
-        "graded_note": "LearnHouse AI tarafından notlandırıldı",
+        "graded_by": "JAK Consult AI",
+        "graded_note": "JAK Consult AI tarafından notlandırıldı",
         "grading": "Notlandırılıyor…",
         "key_points": "Ana noktalar",
         "message_placeholder": "Mesajınızı yazın…",
@@ -25850,7 +25850,7 @@
         "open_answer": "Kendi sözlerinizle yanıtlayın",
         "passed": "Geçti",
         "persona": "Karakter",
-        "played_by_ai": "LearnHouse AI tarafından oynanıyor",
+        "played_by_ai": "JAK Consult AI tarafından oynanıyor",
         "point_covered": "Kapsandı",
         "point_missed": "Atlandı",
         "reason_anonymous": "Bu adım için yapay zekâ geri bildirimi almak üzere giriş yapın.",
@@ -26220,8 +26220,8 @@
       "word_bank_source": "Dairenin alanı formülünü yazın."
     },
     "step_groups": {
-      "ai": "LearnHouse AI",
-      "ai_desc": "LearnHouse AI tarafından canlı notlandırılan açık uçlu yanıtlar. Her öğrenci denemesi kuruluşun yapay zekâ kredisini harcar.",
+      "ai": "JAK Consult AI",
+      "ai_desc": "JAK Consult AI tarafından canlı notlandırılan açık uçlu yanıtlar. Her öğrenci denemesi kuruluşun yapay zekâ kredisini harcar.",
       "apply": "Uygula",
       "apply_desc": "Öğrenilenleri gerçekçi durumlarda kullanın.",
       "check": "Anlamayı kontrol et",
@@ -26548,7 +26548,7 @@
   "play_activity": {
     "type_label": "Play",
     "type_description": "Plays'inden, geçilerek tamamlanan adım adım bir play.",
-    "needs_enterprise": "Bu aktivite LearnHouse Enterprise gerektirir",
+    "needs_enterprise": "Bu aktivite JAK Consult Enterprise gerektirir",
     "preview": "Adım adım play (oynamak için aç)",
     "step_count_one": "{{count}} adım",
     "step_count_other": "{{count}} adım",
@@ -27954,7 +27954,7 @@
         },
         "okta": {
           "name": "Okta",
-          "s1": "Okta Admin Console'da LearnHouse uygulamanızı açın (veya bir uygulama entegrasyonu oluşturun) ve General → App Settings altında SCIM provisioning'i etkinleştirin.",
+          "s1": "Okta Admin Console'da JAK Consult uygulamanızı açın (veya bir uygulama entegrasyonu oluşturun) ve General → App Settings altında SCIM provisioning'i etkinleştirin.",
           "s2": "Provisioning → Integration bölümünü açın ve SCIM connector base URL'yi yapıştırın.",
           "s3": "Kullanıcılar için benzersiz tanımlayıcı alanını userName olarak ayarlayın.",
           "s4": "Push New Users, Push Profile Updates ve Push Groups seçeneklerini açın.",
@@ -27981,7 +27981,7 @@
           "name": "JumpCloud · OneLogin",
           "s1": "JumpCloud: SSO Applications altında uygulamanın Identity Management sekmesini açın (veya özel bir SCIM uygulaması ekleyin), temel URL'yi ve tokenı Bearer token olarak yapıştırın, test edin, ardından etkinleştirin.",
           "s2": "OneLogin: SCIM Provisioner with SAML (SCIM v2 Enterprise) uygulamasını ekleyin, SCIM Base URL ve SCIM Bearer Token değerlerini ayarlayın ve provisioning'i etkinleştirin.",
-          "s3": "İkisi de varsayılan olarak e-postayı userName olarak gönderir; gruplar LearnHouse kullanıcı gruplarıyla senkronize edilir.",
+          "s3": "İkisi de varsayılan olarak e-postayı userName olarak gönderir; gruplar JAK Consult kullanıcı gruplarıyla senkronize edilir.",
           "s4": "Her SCIM 2.0 istemcisi çalışır: userName, emails.value ve externalId üzerinde filtreler, PATCH ve PUT desteklenir."
         }
       },
@@ -27991,9 +27991,9 @@
         "default_role_hint": "Aşağıdaki grup kuralları farklı bir rol verebilir.",
         "default_role_default": "Varsayılan (üye)",
         "link_existing": "Mevcut hesapları bağla",
-        "link_existing_hint": "Birinin aynı e-postayla zaten bir LearnHouse hesabı varsa, reddetmek yerine onu organizasyona ekleyin.",
+        "link_existing_hint": "Birinin aynı e-postayla zaten bir JAK Consult hesabı varsa, reddetmek yerine onu organizasyona ekleyin.",
         "deprovision": "Biri devre dışı bırakıldığında veya kaldırıldığında",
-        "deprovision_hint": "LearnHouse hesapları asla silinmez; yalnızca bu organizasyona erişimleri değişir.",
+        "deprovision_hint": "JAK Consult hesapları asla silinmez; yalnızca bu organizasyona erişimleri değişir.",
         "deactivate": "Devre dışı bırak",
         "deactivate_hint": "Erişimi kaldırır, profilini ve eğitim geçmişini saklar. Yeniden etkinleştirme rolünü ve gruplarını geri getirir.",
         "remove": "Kaldır",
@@ -29391,7 +29391,7 @@
         "reason": "Neden",
         "added_on": "Eklenme",
         "global": "Platform",
-        "global_hint": "Kalıcı geri dönme veya şikayet sonrasında tüm LearnHouse organizasyonlarında engellendi. Buradan kaldırılamaz.",
+        "global_hint": "Kalıcı geri dönme veya şikayet sonrasında tüm JAK Consult organizasyonlarında engellendi. Buradan kaldırılamaz.",
         "remove": "Kaldır",
         "remove_title": "Bu engelleme kaldırılsın mı?",
         "remove_message": "{{email}}, abone olduğu takdirde yeniden bülten e-postası alabilir.",
@@ -29719,8 +29719,8 @@
       "provider": {
         "title": "E-posta sağlayıcısı",
         "description": "E-postalarınızı kimin teslim edeceği",
-        "not_allowed": "Planınız, ısınma, geri dönen e-postalar ve şikayetleri sizin yerinize yöneten LearnHouse platformu üzerinden gönderim yapar. Bu platformda kendi sağlayıcınızı kullanamazsınız.",
-        "platform": "LearnHouse",
+        "not_allowed": "Planınız, ısınma, geri dönen e-postalar ve şikayetleri sizin yerinize yöneten JAK Consult platformu üzerinden gönderim yapar. Bu platformda kendi sağlayıcınızı kullanamazsınız.",
+        "platform": "JAK Consult",
         "platform_hint": "Yönetilen teslimat, kurulacak bir şey yok",
         "smtp": "Kendi SMTP sunucunuz",
         "smtp_hint": "SMTP sunan herhangi bir sağlayıcı",
@@ -29759,7 +29759,7 @@
         "recipients_one": "{{formatted}} alıcı",
         "recipients_other": "{{formatted}} alıcı",
         "review_hint": "Bundan büyük kampanyalar hızlı bir insan kontrolünden geçer; bu, bir hatanın itibarınıza zarar vermesini önler.",
-        "footer": "Bu limitler, LearnHouse üzerinden gönderim yapan herkesin itibarını korur. Geri dönme ve şikayet oranlarınız düşük kaldıkça otomatik olarak artar."
+        "footer": "Bu limitler, JAK Consult üzerinden gönderim yapan herkesin itibarını korur. Geri dönme ve şikayet oranlarınız düşük kaldıkça otomatik olarak artar."
       },
       "bimi": {
         "title": "Gelen kutusunda logo (BIMI)",
@@ -30488,12 +30488,12 @@
       }
     },
     "reasons": {
-      "review_threshold": "{{count}} alıcı, yeni bir göndericinin LearnHouse ekibinin incelemesinden önce e-posta gönderebileceği {{threshold}} sınırını aşıyor.",
+      "review_threshold": "{{count}} alıcı, yeni bir göndericinin JAK Consult ekibinin incelemesinden önce e-posta gönderebileceği {{threshold}} sınırını aşıyor.",
       "volume_spike": "İnceleme için bekletiliyor: {{count}} e-posta, olağan hacminize göre ani bir artış.",
       "campaign_bounces": "İlk {{sent}} e-postanın {{bounced}} tanesi geri döndü, liste güncel görünmüyor.",
       "bounce_rate": "Son {{days}} günde geri dönme oranı %{{rate}} (sınır %{{limit}}).",
       "complaint_rate": "Son {{days}} günde spam şikâyet oranı %{{rate}} (sınır %{{limit}}).",
-      "suspended": "LearnHouse ekibi tarafından askıya alındı: {{reason}}"
+      "suspended": "JAK Consult ekibi tarafından askıya alındı: {{reason}}"
     },
     "sender": {
       "custom": "Kendi adınız",
@@ -30979,7 +30979,7 @@
     "history": {
       "empty": "Bu grupta henüz bir şey olmadı",
       "via": {
-        "system": "LearnHouse",
+        "system": "JAK Consult",
         "rules": "Kurallar",
         "schedule": "Bir plan",
         "expiry": "Bir bitiş tarihi",
@@ -31191,7 +31191,7 @@
     "reconnect": "Yeniden bağlan",
     "manage": "Yönet",
     "finish_setup": "Kurulumu tamamla",
-    "footnote": "LearnHouse yalnızca eşlediğiniz alanları gönderir ve bunu ancak neyin paylaşılacağını inceledikten sonra yapar.",
+    "footnote": "JAK Consult yalnızca eşlediğiniz alanları gönderir ve bunu ancak neyin paylaşılacağını inceledikten sonra yapar.",
     "load_error": "Entegrasyonlar yüklenemedi",
     "retry": "Tekrar dene",
     "loading": "Yükleniyor…",
@@ -31212,7 +31212,7 @@
     },
     "environment": {
       "title": "Hangi Salesforce kuruluşu?",
-      "description": "Sonraki adımda Salesforce'ta oturum açıp LearnHouse'a erişim izni vereceksiniz.",
+      "description": "Sonraki adımda Salesforce'ta oturum açıp JAK Consult'a erişim izni vereceksiniz.",
       "production": "Üretim",
       "production_hint": "Canlı kuruluşunuz (login.salesforce.com)",
       "sandbox": "Sandbox",
@@ -31246,15 +31246,15 @@
     "disconnect": {
       "button": "Bağlantıyı kes",
       "title": "{{provider}} bağlantısı kesilsin mi?",
-      "message": "LearnHouse senkronizasyonu durdurur, erişimini iptal eder ve hangi kayıtları oluşturduğunu unutur. {{provider}} içinde zaten bulunan kişiler orada kalır.",
+      "message": "JAK Consult senkronizasyonu durdurur, erişimini iptal eder ve hangi kayıtları oluşturduğunu unutur. {{provider}} içinde zaten bulunan kişiler orada kalır.",
       "confirm": "Bağlantıyı kes"
     },
     "broken": {
       "title": "Bağlantıyla ilgilenilmesi gerekiyor",
-      "description": "LearnHouse artık CRM'inize ulaşamıyor. Entegrasyonlar sayfasından yeniden bağlayın."
+      "description": "JAK Consult artık CRM'inize ulaşamıyor. Entegrasyonlar sayfasından yeniden bağlayın."
     },
     "consent": {
-      "title": "LearnHouse'un {{provider}} ile neleri paylaştığını inceleyin",
+      "title": "JAK Consult'un {{provider}} ile neleri paylaştığını inceleyin",
       "intro": "Henüz hiçbir şey gönderilmedi. Kabul ettiğinizde üye verileri {{account}} hesabına senkronize edilmeye başlar.",
       "fields_title": "Üye alanları",
       "fields_hint": "Yalnızca eşlenen bu alanlar gönderilir. Eşlemeyi istediğiniz zaman değiştirebilirsiniz.",
@@ -31316,7 +31316,7 @@
     },
     "mapping": {
       "title": "Alan eşleme",
-      "description": "Hangi LearnHouse alanlarının {{provider}} hesabına gideceğini ve hangi birkaç alanın geri geleceğini seçin.",
+      "description": "Hangi JAK Consult alanlarının {{provider}} hesabına gideceğini ve hangi birkaç alanın geri geleceğini seçin.",
       "preset": "Eşleme ön ayarı",
       "presets": {
         "recommended": "Önerilen",
@@ -31324,7 +31324,7 @@
         "basic": "Yalnızca temel bilgiler",
         "custom": "Özel"
       },
-      "learnhouse_field": "LearnHouse alanı",
+      "learnhouse_field": "JAK Consult alanı",
       "direction": "Yön",
       "crm_field": "{{provider}} alanı",
       "on": "Açık",
@@ -31337,7 +31337,7 @@
       "remove": "Alanı kaldır",
       "saved": "Eşleme kaydedildi",
       "preset_applied": "Ön ayar uygulandı",
-      "only_mapped": "LearnHouse'tan yalnızca eşlenen alanlar çıkar. CRM'den gelen alanlar bu kuruluşun yalnızca kişi verilerini ve kayıt yanıtlarını doldurabilir.",
+      "only_mapped": "JAK Consult'tan yalnızca eşlenen alanlar çıkar. CRM'den gelen alanlar bu kuruluşun yalnızca kişi verilerini ve kayıt yanıtlarını doldurabilir.",
       "groups": {
         "standard": "Üye",
         "people": "Kişi verileri",
@@ -31346,15 +31346,15 @@
       },
       "create_title_one": "{{count}} önerilen alan henüz CRM'inizde yok",
       "create_title_other": "{{count}} önerilen alan henüz CRM'inizde yok",
-      "create_hint_hubspot": "LearnHouse bunları “LearnHouse” özellik grubuna ekleyebilir.",
-      "create_hint_salesforce": "LearnHouse bunları Contact nesnesine, bağlı kullanıcının görebileceği özel alanlar olarak ekleyebilir.",
+      "create_hint_hubspot": "JAK Consult bunları “JAK Consult” özellik grubuna ekleyebilir.",
+      "create_hint_salesforce": "JAK Consult bunları Contact nesnesine, bağlı kullanıcının görebileceği özel alanlar olarak ekleyebilir.",
       "create_button": "Alanları oluştur",
       "create_confirm_title": "Alanlar {{provider}} hesabına eklensin mi?",
-      "create_confirm_message": "LearnHouse bu alanları {{provider}} içinde oluşturacak. Alanlar yalnızca öğrenme verilerini tutar ve daha sonra {{provider}} içinden silinebilir.",
+      "create_confirm_message": "JAK Consult bu alanları {{provider}} içinde oluşturacak. Alanlar yalnızca öğrenme verilerini tutar ve daha sonra {{provider}} içinden silinebilir.",
       "created": "Alanlar oluşturuldu"
     },
     "sources": {
-      "learnhouse_id": "LearnHouse kimliği",
+      "learnhouse_id": "JAK Consult kimliği",
       "first_name": "Ad",
       "last_name": "Soyad",
       "username": "Kullanıcı adı",
@@ -31411,8 +31411,8 @@
     },
     "companies": {
       "title": "Şirketler",
-      "description_hubspot": "LearnHouse şirketleri, üyeleriyle ilişkilendirilmiş HubSpot şirketlerine dönüşür.",
-      "description_salesforce": "LearnHouse şirketleri Salesforce hesaplarına dönüşür ve üyeleri bu hesaplara kişi olarak eklenir.",
+      "description_hubspot": "JAK Consult şirketleri, üyeleriyle ilişkilendirilmiş HubSpot şirketlerine dönüşür.",
+      "description_salesforce": "JAK Consult şirketleri Salesforce hesaplarına dönüşür ve üyeleri bu hesaplara kişi olarak eklenir.",
       "sync": "Şirketleri senkronize et",
       "sync_hint": "Ad, web sitesi ve üye sayısı. Üyeler şirket kaydına bağlanır."
     },
@@ -31432,8 +31432,8 @@
     },
     "rules": {
       "title": "CRM'den",
-      "description_hubspot": "Bir kişi bir HubSpot listesine katıldığında veya bir yaşam döngüsü aşamasına ulaştığında LearnHouse onu davet edebilir, bir gruba ekleyebilir ve bir kursa kaydedebilir.",
-      "description_salesforce": "Bir kişi bir kampanyaya katıldığında veya bir alan belirli bir değer aldığında LearnHouse onu davet edebilir, bir gruba ekleyebilir ve bir kursa kaydedebilir.",
+      "description_hubspot": "Bir kişi bir HubSpot listesine katıldığında veya bir yaşam döngüsü aşamasına ulaştığında JAK Consult onu davet edebilir, bir gruba ekleyebilir ve bir kursa kaydedebilir.",
+      "description_salesforce": "Bir kişi bir kampanyaya katıldığında veya bir alan belirli bir değer aldığında JAK Consult onu davet edebilir, bir gruba ekleyebilir ve bir kursa kaydedebilir.",
       "new": "Yeni kural",
       "new_title": "Yeni kural",
       "edit_title": "Kuralı düzenle",
@@ -31546,23 +31546,23 @@
     },
     "inbound_url": {
       "title": "Gelen URL",
-      "hubspot": "HubSpot değişiklikleri buraya gönderir. LearnHouse Cloud'da bu sizin için ayarlanır; kendi uygulamanızı kullanıyorsanız bunu uygulamanın webhook URL'si olarak ekleyin ve kişi özelliği değişikliklerine abone olun.",
+      "hubspot": "HubSpot değişiklikleri buraya gönderir. JAK Consult Cloud'da bu sizin için ayarlanır; kendi uygulamanızı kullanıyorsanız bunu uygulamanın webhook URL'si olarak ekleyin ve kişi özelliği değişikliklerine abone olun.",
       "salesforce": "Salesforce'ta bu uç nokta URL'siyle Contact veya Campaign Member üzerinde bir giden mesaj oluşturun ve bunu bir flow'a veya iş akışı kuralına ekleyin. Bu URL'yi gizli tutun."
     },
     "connection": {
       "title": "Bağlantı",
-      "description": "LearnHouse'un senkronize olduğu CRM hesabı.",
+      "description": "JAK Consult'un senkronize olduğu CRM hesabı.",
       "connected_at": "Bağlandı",
       "app": "Uygulama",
       "own_app": "Kendi uygulamanız",
-      "platform_app": "LearnHouse uygulaması",
+      "platform_app": "JAK Consult uygulaması",
       "consent": "Onay verildi"
     },
     "error_generic": "Bir şeyler ters gitti. Tekrar deneyin."
   },
   "demo_instance": {
     "access": {
-      "eyebrow": "LearnHouse demonuz",
+      "eyebrow": "JAK Consult demonuz",
       "welcome": "Hoş geldiniz",
       "welcome_name": "Hoş geldiniz, {{name}}",
       "ready": "Özel demonuz hazır.",
@@ -31572,7 +31572,7 @@
       "open_until_days": "{{date}} tarihine kadar açık · kalan gün: {{count}}",
       "enter": "Demonuza girin",
       "no_password": "Parola gerekmez. Bu bağlantı yalnızca size özel.",
-      "footer": "LearnHouse ile hazırlandı",
+      "footer": "JAK Consult ile hazırlandı",
       "refused_title": "Bu bağlantı kullanılamıyor",
       "ask_owner": "Size gönderen kişiden yenisini isteyin.",
       "refused_invalid": "Bu demo bağlantısı geçerli değil.",
@@ -31586,8 +31586,8 @@
     "ended": {
       "title": "Bu demo sona erdi",
       "still_open": "Bu demo hâlâ açık",
-      "body": "LearnHouse'u denediğiniz için teşekkürler. Demonuz artık kapalı.",
-      "body_company": "{{company}} ile LearnHouse'u denediğiniz için teşekkürler. Demonuz artık kapalı.",
+      "body": "JAK Consult'u denediğiniz için teşekkürler. Demonuz artık kapalı.",
+      "body_company": "{{company}} ile JAK Consult'u denediğiniz için teşekkürler. Demonuz artık kapalı.",
       "next": "Devam etmek ister misiniz? Demoyu uzatabilir veya size özel bir platform kurabiliriz.",
       "back": "Demoya dön",
       "owner": "İletişim kişiniz: {{name}}"
@@ -31744,7 +31744,7 @@
     },
     "push": {
       "title": "Anlık bildirimler",
-      "description": "Bildirimleri telefonunuzdaki LearnHouse mobil uygulamasına gönder."
+      "description": "Bildirimleri telefonunuzdaki JAK Consult mobil uygulamasına gönder."
     },
     "categories": {
       "messages": "Mesajlar",
@@ -32171,7 +32171,7 @@
     "entering": "{{org}} açılıyor…",
     "entry_failed": "Kimliğe bürünme başlatılamadı",
     "no_access_title": "{{org}} organizasyonuna erişiminiz yok",
-    "no_access_desc": "Kimliğe bürünme erişimi için bir LearnHouse yöneticisine başvurun.",
+    "no_access_desc": "Kimliğe bürünme erişimi için bir JAK Consult yöneticisine başvurun.",
     "back_to_console": "Backoffice'e dön",
     "retry": "Tekrar dene",
     "refused_private": "Bir öğrencinin özel mesajları, onun gözünden bakarken bile gizli kalır.",
@@ -32186,13 +32186,13 @@
     "entry_error_org": "Bu kuruluş bulunamadı.",
     "entry_error_no_members": "Bu kuruluşta kimliğine bürünülecek üye yok. Bunun yerine Backoffice'ten bir rolü önizle.",
     "entry_error_staff": "Platform çalışanlarının kimliğine bürünülemez.",
-    "entry_error_link": "Bu sayfa LearnHouse dışından bir bağlantıyla açıldı. Bu kuruluşun kimliğine bürünmek için Tekrar dene'ye tıklayın."
+    "entry_error_link": "Bu sayfa JAK Consult dışından bir bağlantıyla açıldı. Bu kuruluşun kimliğine bürünmek için Tekrar dene'ye tıklayın."
   },
   "mobile_app": {
     "title": "Mobil uygulamayı edinin",
     "heading": "Telefonunuzda öğrenin",
-    "body": "LearnHouse uygulamasını açın ve bu okula bağlanmak için bu kodu tarayın.",
-    "qr_alt": "Bu okulu LearnHouse uygulamasında açmak için QR kod",
+    "body": "JAK Consult uygulamasını açın ve bu okula bağlanmak için bu kodu tarayın.",
+    "qr_alt": "Bu okulu JAK Consult uygulamasında açmak için QR kod",
     "qr_actions": "QR kodu kaydetmek veya kopyalamak için sağ tıklayın",
     "copy_image": "Görseli kopyala",
     "download_png": "PNG indir",
@@ -32205,8 +32205,8 @@
   "license": {
     "locked": {
       "title": "Bu platform kullanılamıyor",
-      "description": "LearnHouse lisansının süresi doldu, bu yüzden platform şimdilik duraklatıldı.",
-      "admin_hint": "Yöneticiler: erişimi geri yüklemek için LearnHouse ile iletişime geçin.",
+      "description": "JAK Consult lisansının süresi doldu, bu yüzden platform şimdilik duraklatıldı.",
+      "admin_hint": "Yöneticiler: erişimi geri yüklemek için JAK Consult ile iletişime geçin.",
       "retry": "Tekrar dene"
     },
     "banner": {
@@ -32890,7 +32890,7 @@
     "watermark_email": "E-posta",
     "watermark_name": "Ad",
     "drm_title": "Korumalı videolar için lisans kontrolü",
-    "drm_description": "Her öğrenci kısa ömürlü bir belirteç alır. {{provider}}, DRM korumalı bir videoyu oynatmadan önce bunu LearnHouse ile doğrular; böylece yalnızca dersi açabilenler lisans alır.",
+    "drm_description": "Her öğrenci kısa ömürlü bir belirteç alır. {{provider}}, DRM korumalı bir videoyu oynatmadan önce bunu JAK Consult ile doğrular; böylece yalnızca dersi açabilenler lisans alır.",
     "drm_url_label": "Yetkilendirme arka ucu URL’si",
     "drm_url_hint": "Bunu {{provider}} yetkilendirme arka ucu ayarlarına yapıştırın. Kontrole ulaşılamazsa hiçbir şey oynatılmaması için orada katı modu açın.",
     "drm_uuid_hint": "Korumalı videoları video kimlikleriyle ({{provider}} içindeki UUID) bağlayın; böylece her belirteç tam olarak bir videoyla eşleşir.",
@@ -32912,7 +32912,7 @@
         "statements": "İfadeler"
       },
       "record_title": "Öğrenme kayıtları",
-      "record_subtitle": "LearnHouse, öğrencilerin yaptıklarını xAPI ifadelerine dönüştürür, yerleşik LRS'nizde saklar ve bağlantılarınıza iletir.",
+      "record_subtitle": "JAK Consult, öğrencilerin yaptıklarını xAPI ifadelerine dönüştürür, yerleşik LRS'nizde saklar ve bağlantılarınıza iletir.",
       "platform_events": "Öğrenme olaylarını xAPI ifadesi olarak kaydet",
       "platform_events_hint": "Kayıtlar, dersler, testler, ödevler, sertifikalar ve daha fazlası. Paket içeriği (Tin Can, cmi5) her zaman raporlar.",
       "actor_format": "Öğrencileri şuna göre tanımla",
@@ -32923,8 +32923,8 @@
       },
       "actor_hint": {
         "mbox": "İfadeler öğrencinin e-postasını taşır, böylece her LRS bunları kişilerle eşleştirebilir.",
-        "mbox_sha1sum": "İfadeler e-postanın SHA-1 değerini taşır: eşleştirilebilir, ama adres LearnHouse'tan asla çıkmaz.",
-        "account": "İfadeler öğrencinin sitenizdeki LearnHouse ID'sini taşır, e-posta yoktur."
+        "mbox_sha1sum": "İfadeler e-postanın SHA-1 değerini taşır: eşleştirilebilir, ama adres JAK Consult'tan asla çıkmaz.",
+        "account": "İfadeler öğrencinin sitenizdeki JAK Consult ID'sini taşır, e-posta yoktur."
       },
       "retention": "İfadeleri sakla",
       "retention_hint": "Yerleşik LRS'nin ifadeleri ne kadar süre sakladığı. Bağlantılarınız kendi kopyasını tutar.",
@@ -32960,7 +32960,7 @@
       },
       "stat": {
         "total": "Saklanan ifadeler",
-        "platform": "LearnHouse olayları (30 gün)",
+        "platform": "JAK Consult olayları (30 gün)",
         "content": "Paketlerden (30 gün)",
         "external": "Diğer sistemlerden (30 gün)"
       },
@@ -32985,7 +32985,7 @@
       "sources": "Gönder",
       "source": {
         "all": "Tümü",
-        "platform": "LearnHouse olayları",
+        "platform": "JAK Consult olayları",
         "content": "Paket içeriği",
         "external": "Diğer sistemlerden"
       },
@@ -33028,7 +33028,7 @@
       "secret_once": "Gizli anahtarı şimdi kopyalayın: yalnızca bir kez gösterilir.",
       "done": "Bitti",
       "no_credentials": "Henüz kimlik bilgisi yok",
-      "no_credentials_hint": "LearnHouse'ta başlatılan paketler kendi kısa ömürlü anahtarlarını kullanır; kimlik bilgileri diğer sistemler içindir.",
+      "no_credentials_hint": "JAK Consult'ta başlatılan paketler kendi kısa ömürlü anahtarlarını kullanır; kimlik bilgileri diğer sistemler içindir.",
       "last_used": "Son kullanım: {{date}}",
       "revoke": "Kimlik bilgisini iptal et",
       "revoke_confirm": "{{name}} iptal edilsin mi? Onu kullanan sistemler erişimi hemen kaybeder.",

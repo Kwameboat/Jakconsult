@@ -1,7 +1,7 @@
 """Apply JAK Consult CPD Academy branding and NMC signup fields to an organization.
 
 Idempotent: run it again after changing anything below and it overwrites the
-same settings. It talks to the LearnHouse HTTP API with an admin account, so it
+same settings. It talks to the JAK Consult HTTP API with an admin account, so it
 works against a local dev instance or a production install alike.
 
     uv run python scripts/jak_cpd_setup.py \

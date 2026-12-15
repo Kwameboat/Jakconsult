@@ -120,7 +120,7 @@ class TestWebhookDispatchHelpers:
                 transport=ANY,
                 timeout=10.0,
                 follow_redirects=False,
-                headers={"User-Agent": "LearnHouse-Webhooks/1.0"},
+                headers={"User-Agent": "JAK Consult-Webhooks/1.0"},
             )
 
             await dispatch.close_webhook_client()

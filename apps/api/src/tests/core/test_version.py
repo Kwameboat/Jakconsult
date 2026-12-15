@@ -1,4 +1,4 @@
-"""The API reports the LearnHouse release version, from one source of truth."""
+"""The API reports the JAK Consult release version, from one source of truth."""
 
 import tomllib
 from pathlib import Path

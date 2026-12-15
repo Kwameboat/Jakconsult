@@ -1,5 +1,5 @@
 /**
- * LearnHouse V2 design tokens: the single source for the look shared by the
+ * JAK Consult V2 design tokens: the single source for the look shared by the
  * dashboard and the learner side.
  *
  * These values were read off the redesigned pages (DashKit, AIBrand, the

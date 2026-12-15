@@ -3,7 +3,7 @@
 Core copy of the shared demo's compiler (the demo itself is EE): the
 onboarding starter course is written in the same compact form.
 
-Activity content in LearnHouse is a ProseMirror document. Writing ~90 of those
+Activity content in JAK Consult is a ProseMirror document. Writing ~90 of those
 by hand as raw JSON would be unreviewable (a reader could not tell good course
 copy from bad through four levels of node nesting), so the bundle authors
 content in a compact form and compiles it here:

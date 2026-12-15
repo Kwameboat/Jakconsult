@@ -1,6 +1,6 @@
-// Onboarding walkthrough videos. Made with the LearnHouse video guide pipeline
+// Onboarding walkthrough videos. Made with the JAK Consult video guide pipeline
 // (real app recordings, narrated) and hosted as unlisted videos on the
-// LearnHouse YouTube channel.
+// JAK Consult YouTube channel.
 export type OnboardingVideo = { youtubeId: string; poster: string; duration: number }
 
 // YouTube ids, and durations in seconds shown before the player loads.

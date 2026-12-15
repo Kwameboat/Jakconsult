@@ -70,7 +70,7 @@ class TestEeModeGates:
             with pytest.raises(HTTPException) as exc:
                 plan_check._check_mode_bypass("Audit Logs")
         assert exc.value.status_code == 403
-        assert "not included in your LearnHouse license" in exc.value.detail
+        assert "not included in your JAK Consult license" in exc.value.detail
 
     def test_plan_dependency_allows_licensed_or_core_features(self):
         with patch.object(plan_check, "get_deployment_mode", return_value="ee"), patch.object(

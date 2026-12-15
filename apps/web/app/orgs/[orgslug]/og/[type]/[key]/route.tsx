@@ -141,7 +141,7 @@ export async function GET(_req: Request, { params }: { params: Promise<{ orgslug
   const theme = orgThemeColors(org)
   const brand = brandColor(theme.brand)
   const onBrand = theme.brandText || readableOn(brand)
-  const title = clampText(card?.title || org.name || 'LearnHouse', 110)
+  const title = clampText(card?.title || org.name || 'JAK Consult', 110)
   const description = clampText(card?.description || (card ? '' : org.description) || '', 160)
   const host = ctx.base.replace(/^https?:\/\//, '')
   const logo = await logoDataUri(ctx.orgRef.logo)

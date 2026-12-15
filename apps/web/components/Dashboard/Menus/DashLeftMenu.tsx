@@ -421,7 +421,7 @@ function DashLeftMenu() {
         >
           {(planMeetsRequirement(plan, 'standard') && hasOrgLogo(org)) || isWhiteLabelPlan(plan) ? (
             <div className="h-7 w-7 rounded-md overflow-hidden bg-white shrink-0">
-              <OrgSquareLogo org={org} wideInsetClassName="p-0.5" fallback={isWhiteLabelPlan(plan) ? <OrgInitial org={org} /> : <img src="/lrn.svg" alt="LearnHouse" className="w-full h-full object-contain p-1" />} />
+              <OrgSquareLogo org={org} wideInsetClassName="p-0.5" fallback={isWhiteLabelPlan(plan) ? <OrgInitial org={org} /> : <img src="/lrn.svg" alt="JAK Consult" className="w-full h-full object-contain p-1" />} />
             </div>
           ) : (
             <img
@@ -1288,7 +1288,7 @@ function DashLeftMenu() {
                 </HoverMenuItem>
                 <HoverMenuItem asChild>
                   <a
-                    href="https://learnhouse.app"
+                    href="https://jakconsultant.com"
                     target="_blank"
                     rel="noopener noreferrer"
                     className={MENU_ITEM_CLASS}
@@ -1419,19 +1419,19 @@ function DashLeftMenu() {
             </HoverMenu>
           )}
         </div>
-        {/* Which LearnHouse this is: quiet, one line, links to the release notes. */}
+        {/* Which JAK Consult this is: quiet, one line, links to the release notes. */}
         {!isCollapsed && (
           <a
             href={lhVersion.releaseUrl}
             target="_blank"
             rel="noopener noreferrer"
-            title={lhVersion.buildFull ? `LearnHouse ${lhVersion.version} (${lhVersion.buildFull})` : `LearnHouse ${lhVersion.version}`}
+            title={lhVersion.buildFull ? `JAK Consult ${lhVersion.version} (${lhVersion.buildFull})` : `JAK Consult ${lhVersion.version}`}
             className={cn(
               "mt-1 flex items-center gap-1.5 rounded-md px-1.5 py-0.5 text-[11px] leading-4 text-white/30 hover:text-white/60 transition-colors tabular-nums",
               FOCUS_RING
             )}
           >
-            <span className="font-medium">LearnHouse</span>
+            <span className="font-medium">JAK Consult</span>
             <span className="truncate">{lhVersion.label}</span>
           </a>
         )}

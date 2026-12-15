@@ -11,7 +11,7 @@ organization's API token OpenAPI spec (tags ``tools/<toolset>``).
 
 Approvals work as on MCP for API tokens: the first call answers 409 with an
 ``approval_id`` and an ``approval_url`` the member who created the token opens
-in LearnHouse; repeating the exact call with the ``X-Approval-Id`` header then
+in JAK Consult; repeating the exact call with the ``X-Approval-Id`` header then
 runs it, once.
 
 Only API tokens use these routes. People signed in use the dashboard, Atlas

@@ -44,10 +44,10 @@ function OrgFooter() {
         <span className="lh-org-footer-name lh-t-heading hidden text-lg font-semibold text-gray-800">{org?.name}</span>
         {footerText && <p className="text-sm text-gray-500">{footerText}</p>}
         {showWatermark && (
-          <Link href="https://learnhouse.app" target="_blank" rel="noopener noreferrer">
+          <Link href="https://jakconsultant.com" target="_blank" rel="noopener noreferrer">
             <Image
               src="/lrn.svg"
-              alt="LearnHouse"
+              alt="JAK Consult"
               width={24}
               height={24}
               style={{ height: 'auto' }}

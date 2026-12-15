@@ -141,7 +141,7 @@ export const OrgMenu = (props: any) => {
                       src={`${getOrgLogoMediaDirectory(org.org_uuid, org?.logo_image)}`}
                       alt={org?.name || 'Logo'}
                       // A logo file that fails to load falls back to the
-                      // LearnHouse logo, not the generic image placeholder.
+                      // JAK Consult logo, not the generic image placeholder.
                       data-no-image-fallback=""
                       onError={() => setLogoBroken(true)}
                       className="h-full w-auto max-w-[150px] lg:max-w-[180px] shrink-0 object-contain rounded-md"
@@ -214,7 +214,7 @@ export const OrgMenu = (props: any) => {
                 </TooltipProvider>
               </div>
             </AuthenticatedClientElement>
-            {/* Mobile app: org details and a QR code the LearnHouse app scans to connect */}
+            {/* Mobile app: org details and a QR code the JAK Consult app scans to connect */}
             <div className="hidden lg:flex">
               <MobileAppButton
                 org={org}
@@ -325,7 +325,7 @@ export const OrgMenu = (props: any) => {
                     </DropdownMenuItem>
                     <DropdownMenuItem asChild>
                       <a
-                        href="https://learnhouse.app"
+                        href="https://jakconsultant.com"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="flex items-center gap-2"
@@ -424,7 +424,7 @@ const LearnHouseLogo = ({ logoFilter }: { logoFilter: string }) => {
   return (
     <Image
       src="/lrn-text.svg"
-      alt="LearnHouse logo"
+      alt="JAK Consult logo"
       width={133}
       height={40}
       style={{ height: 'auto', filter: logoFilter }}

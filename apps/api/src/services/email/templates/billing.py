@@ -1,4 +1,4 @@
-"""Billing mail from LearnHouse to an org's admins: the trial sequence and
+"""Billing mail from JAK Consult to an org's admins: the trial sequence and
 the notice when an org moves to the Free plan."""
 
 from __future__ import annotations
@@ -81,7 +81,7 @@ def plan_changed(v: dict, lang: str, brand: Brand) -> Email:
             Details([("Previous plan", old), ("New plan", chip(new, "amber")), ("Organization", v.get("org_slug") or "")]),
         ],
         icon="credit-card",
-        reason="You're receiving this because you manage billing for this organization on LearnHouse.",
+        reason="You're receiving this because you manage billing for this organization on JAK Consult.",
     )
 
 
@@ -102,7 +102,7 @@ def subscription_canceled(v: dict, lang: str, brand: Brand) -> Email:
                       "comes back as it was."),
         ],
         icon="credit-card",
-        reason="You're receiving this because you manage billing for this organization on LearnHouse.",
+        reason="You're receiving this because you manage billing for this organization on JAK Consult.",
     )
 
 
@@ -125,7 +125,7 @@ def purchase_complete(v: dict, lang: str, brand: Brand) -> Email:
         ],
         icon="check-circle",
         tone="emerald",
-        reason="You're receiving this because you manage billing for this organization on LearnHouse.",
+        reason="You're receiving this because you manage billing for this organization on JAK Consult.",
     )
 
 
@@ -141,7 +141,7 @@ def pack_activated(v: dict, lang: str, brand: Brand) -> Email:
             Details([("Add-on", v.get("pack_id") or "Pack"), ("Organization", v.get("org_slug") or "")]),
         ],
         icon="receipt",
-        reason="You're receiving this because you manage billing for this organization on LearnHouse.",
+        reason="You're receiving this because you manage billing for this organization on JAK Consult.",
     )
 
 
@@ -172,7 +172,7 @@ def payment_failed(v: dict, lang: str, brand: Brand) -> Email:
         ]),
         icon="warning-circle",
         tone="rose",
-        reason="You're receiving this because you manage billing for this organization on LearnHouse.",
+        reason="You're receiving this because you manage billing for this organization on JAK Consult.",
     )
 
 

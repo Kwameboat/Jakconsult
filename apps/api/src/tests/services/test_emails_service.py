@@ -38,9 +38,9 @@ def _user(**overrides):
 
 
 def _platform_free(body: str) -> bool:
-    """Org mail names LearnHouse only in the "Sent by {org} via LearnHouse"
+    """Org mail names JAK Consult only in the "Sent by {org} via JAK Consult"
     line (translated in the email's language)."""
-    return body.count("LearnHouse") == 1
+    return body.count("JAK Consult") == 1
 
 
 def _wordmark(escaped_name: str) -> str:
@@ -93,10 +93,10 @@ class TestEmailsService:
             )
         call = send_email.call_args.kwargs
         assert "https://platform.test/organizations" in call["body"]
-        # Org-less keeps the LearnHouse-branded subject + Academy footer, no org logo.
-        assert "Welcome to LearnHouse" in call["subject"]
-        assert "LearnHouse Academy" in call["body"]
-        assert "learnhouse-wordmark@2x.png" in call["body"]  # the LearnHouse wordmark, no org logo
+        # Org-less keeps the JAK Consult-branded subject + Academy footer, no org logo.
+        assert "Welcome to JAK Consult" in call["subject"]
+        assert "JAK Consult Academy" in call["body"]
+        assert "learnhouse-wordmark@2x.png" in call["body"]  # the JAK Consult wordmark, no org logo
 
     def test_welcome_is_whitelabeled_when_org_supplied(self):
         with patch("src.services.email.pipeline.deliver_message", return_value=True) as send_email:
@@ -108,14 +108,14 @@ class TestEmailsService:
                 logo_url="https://api.test/content/orgs/org_uuid/logos/logo.png",
             )
         call = send_email.call_args.kwargs
-        # Subject/body name the org (html-escaped), not LearnHouse.
+        # Subject/body name the org (html-escaped), not JAK Consult.
         assert "Acme & Co" in call["subject"]
-        assert "Welcome to LearnHouse" not in call["subject"]
+        assert "Welcome to JAK Consult" not in call["subject"]
         assert "Acme &amp; Co" in call["body"]
         # Org logo replaces the mark; Academy link is gone; no platform badge.
         assert '<img src="https://api.test/content/orgs/org_uuid/logos/logo.png"' in call["body"]
-        assert "LearnHouse Academy" not in call["body"]
-        assert "Powered by LearnHouse" not in call["body"]
+        assert "JAK Consult Academy" not in call["body"]
+        assert "Powered by JAK Consult" not in call["body"]
         assert "https://acme.test/home" in call["body"]
 
     def test_whitelabel_without_logo_uses_the_org_name_as_wordmark(self):
@@ -124,7 +124,7 @@ class TestEmailsService:
                 _user(), "user@test.com", org_name="Acme & Co", logo_url=None
             )
         call = send_email.call_args.kwargs
-        # No org logo → the org's own name up top, never the LearnHouse mark.
+        # No org logo → the org's own name up top, never the JAK Consult mark.
         assert 'alt="Acme' not in call["body"] and "learnhouse-wordmark" not in call["body"]
         assert "<svg" not in call["body"]
         assert _wordmark("Acme &amp; Co") in call["body"]
@@ -170,7 +170,7 @@ class TestEmailsService:
                 logo_url="https://api.test/content/orgs/org_uuid/logos/logo.png",
             ) is True
         call = send_email.call_args.kwargs
-        # Named after the org, with the org's own logo, not the LearnHouse mark.
+        # Named after the org, with the org's own logo, not the JAK Consult mark.
         assert "Acme & Co" in call["subject"]
         assert '<img src="https://api.test/content/orgs/org_uuid/logos/logo.png"' in call["body"]
         # The whole point of the email: a working way back into the org.
@@ -366,7 +366,7 @@ class TestResendTransientRetry:
         monkeypatch.setattr(email_utils.resend.Emails, "send", staticmethod(flaky))
 
         result = email_utils._send_email_resend(
-            "LearnHouse <no-reply@test>", "user@test.com", "hi", "<p>hi</p>",
+            "JAK Consult <no-reply@test>", "user@test.com", "hi", "<p>hi</p>",
             SimpleNamespace(resend_api_key="key"),
         )
 
@@ -389,7 +389,7 @@ class TestResendTransientRetry:
 
         with pytest.raises(HTTPException) as exc_info:
             email_utils._send_email_resend(
-                "LearnHouse <no-reply@test>", "user@test.com", "hi", "<p>hi</p>",
+                "JAK Consult <no-reply@test>", "user@test.com", "hi", "<p>hi</p>",
                 SimpleNamespace(resend_api_key="key"),
             )
 
@@ -486,11 +486,11 @@ class TestSenderNameRouting:
 
 
 class TestWhiteLabel:
-    """Every org-scoped email is the organization's own, not LearnHouse's.
+    """Every org-scoped email is the organization's own, not JAK Consult's.
 
     With the org's watermark off there must be no trace of the platform in
     the rendered mail: no wordmark, no name in the copy, no attribution
-    line. With it on, exactly one "Powered by LearnHouse" line remains.
+    line. With it on, exactly one "Powered by JAK Consult" line remains.
     """
 
     LOGO = "https://api.test/content/orgs/org_uuid/logos/logo.png"
@@ -568,7 +568,7 @@ class TestWhiteLabel:
     def test_no_platform_branding_leaks_when_watermark_is_off(self):
         for call in self._all_org_scoped_sends(**self.BRANDING):
             assert _platform_free(call["body"]), call["subject"]
-            assert "LearnHouse" not in call["subject"]
+            assert "JAK Consult" not in call["subject"]
             assert "<svg" not in call["body"]
             assert f'<img src="{self.LOGO}" alt="Acme &amp; Co"' in call["body"]
             assert call["sender_name"] == "Acme Academy"
@@ -584,7 +584,7 @@ class TestWhiteLabel:
         branding = dict(self.BRANDING, powered_by=True)
         for call in self._all_org_scoped_sends(**branding):
             assert _platform_free(call["body"]), call["subject"]
-            assert "LearnHouse" not in call["subject"]
+            assert "JAK Consult" not in call["subject"]
 
     def test_square_logo_renders_as_a_square_box_and_wide_logo_letterboxed(self):
         square = "https://api.test/content/orgs/org_uuid/square_logos/sq.png"
@@ -664,10 +664,10 @@ class TestWhiteLabel:
         for call in sent.call_args_list:
             body = call.kwargs["body"]
             assert "learnhouse-wordmark@2x.png" in body, call.kwargs["subject"]
-            assert "Powered by LearnHouse" not in body
+            assert "Powered by JAK Consult" not in body
             assert "#ff5500" not in body
         verification_body = sent.call_args_list[1].kwargs["body"]
-        assert "activate your LearnHouse account" in verification_body
+        assert "activate your JAK Consult account" in verification_body
 
     def test_translated_whitelabel_copy_has_no_unfilled_placeholders(self):
         from src.services.auth.magic_login import send_magic_login_email
@@ -694,7 +694,7 @@ class TestWhiteLabel:
                 assert "{username}" not in call["body"], lang
                 assert "Acme" in call["body"], lang
             assert _platform_free(magic["body"]), lang
-            assert "LearnHouse" not in magic["subject"], lang
+            assert "JAK Consult" not in magic["subject"], lang
 
     def test_invitation_with_role_note_and_expiry_in_every_language(self):
         from src.services.email.translations import SUPPORTED_LANGUAGES

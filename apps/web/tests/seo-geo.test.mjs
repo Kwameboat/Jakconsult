@@ -401,7 +401,7 @@ describe("org switches", () => {
 });
 
 describe("manifest", () => {
-  test("org name, colors and icons; never LearnHouse icons", () => {
+  test("org name, colors and icons; never JAK Consult icons", () => {
     const m = buildManifest({ name: "Kitebase Academy", description: "d".repeat(400), lang: "fr", themeColor: "#123456", icons: [{ src: "https://cdn/a.png", purpose: "any" }, { src: "https://cdn/a.png" }, { src: "https://cdn/b.ico" }, { src: "https://cdn/c" }] });
     expect(m).toMatchObject({ name: "Kitebase Academy", short_name: "Kitebase", lang: "fr", theme_color: "#123456", start_url: "/", display: "standalone" });
     expect(m.description).toHaveLength(300);

@@ -5,7 +5,7 @@ import LicenseLockedScreen from '@components/License/LicenseLockedScreen'
 // self-hosted license is locked (see lib/license/lock.ts). Visited directly
 // on an unlocked platform, the path falls into the org catch-all and 404s.
 export const metadata: Metadata = {
-  title: 'LearnHouse',
+  title: 'JAK Consult',
   robots: { index: false, follow: false },
 }
 

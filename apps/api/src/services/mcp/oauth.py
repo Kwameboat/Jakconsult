@@ -181,7 +181,7 @@ def protected_resource_metadata(request: Request) -> dict[str, Any]:
         "authorization_servers": [issuer_url(request)],
         "scopes_supported": list(SUPPORTED_SCOPES),
         "bearer_methods_supported": ["header"],
-        "resource_name": "LearnHouse",
+        "resource_name": "JAK Consult",
         "resource_documentation": "https://docs.learnhouse.app",
     }
 

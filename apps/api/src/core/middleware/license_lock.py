@@ -61,7 +61,7 @@ class LicenseLockMiddleware:
             content={
                 "error": "license_locked",
                 "reason": reason,
-                "detail": "This LearnHouse platform is unavailable because its license has lapsed.",
+                "detail": "This JAK Consult platform is unavailable because its license has lapsed.",
             },
         )
         await response(scope, receive, send)

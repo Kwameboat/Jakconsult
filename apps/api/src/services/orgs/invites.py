@@ -233,7 +233,7 @@ async def send_invite_email(
 
         result = send_invitation_email(
             email=email,
-            org_name=sanitize_display_name(org.name, fallback="A LearnHouse organization"),
+            org_name=sanitize_display_name(org.name, fallback="A JAK Consult organization"),
             inviter_username=sanitize_display_name(user.username),
             # The personal link replaces the code: nothing to type.
             invite_code=None if invite_link_token else invite_code,

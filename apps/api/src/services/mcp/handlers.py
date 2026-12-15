@@ -109,7 +109,7 @@ def _approval_form(spec: ToolSpec, summary: str, state: str) -> types.InputRequi
         input_requests={
             _APPROVE_KEY: types.ElicitRequest(
                 params=types.ElicitRequestFormParams(
-                    message=f"Approve in LearnHouse: {summary}",
+                    message=f"Approve in JAK Consult: {summary}",
                     requested_schema={
                         "type": "object",
                         "properties": {
@@ -335,7 +335,7 @@ class Handlers:
     ) -> types.CallToolResult | types.InputRequiredResult:
         principal = _principal(ctx)
         if principal is None:
-            return srv.error_result("unauthenticated", "Sign in to use LearnHouse tools")
+            return srv.error_result("unauthenticated", "Sign in to use JAK Consult tools")
         if params.name in disc.META_TOOLS and not srv.meta_tools_enabled(getattr(ctx, "request", None)):
             return srv.error_result("unknown_tool", f"{params.name} is not available to this connection")
         if params.name == disc.SEARCH_TOOLS:

@@ -83,7 +83,7 @@ def test_skip_reasons(monkeypatch):
     assert checkin._skip_reason() == "development mode"
 
     _self_hosted(monkeypatch, mode="saas")
-    assert checkin._skip_reason() == "LearnHouse Cloud"
+    assert checkin._skip_reason() == "JAK Consult Cloud"
 
     _self_hosted(monkeypatch, mode="ee")
     assert checkin._skip_reason() is None
@@ -302,7 +302,7 @@ async def test_send_once_sends_the_fields(monkeypatch):
     url = urlsplit(str(request.url))
     assert f"{url.scheme}://{url.netloc}{url.path}" == checkin.DEFAULT_URL
     assert {k: v[0] for k, v in parse_qs(url.query).items()} == {k: str(v) for k, v in FIELDS.items()}
-    assert request.headers["User-Agent"] == "LearnHouse/1.4.5"
+    assert request.headers["User-Agent"] == "JAK Consult/1.4.5"
 
 
 async def test_send_once_honours_the_url_override(monkeypatch):

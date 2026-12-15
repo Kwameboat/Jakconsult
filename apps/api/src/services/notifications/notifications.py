@@ -159,7 +159,7 @@ async def _actors(db: AsyncSession, rows: Iterable[Notification]) -> dict:
 
 def _label_support_session(items: list[NotificationInput]) -> list[NotificationInput]:
     """Mark what an impersonation caused, so whoever
-    receives it sees "LearnHouse on behalf of …", not the member."""
+    receives it sees "JAK Consult on behalf of …", not the member."""
     from src.security.impersonation import SUPPORT_LABEL, current_impersonation
 
     ctx = current_impersonation()

@@ -80,13 +80,13 @@ export default function AuthBrandingPanel({ org, welcomeText, title, subtitle }:
           </div>
         ) : (
           <>
-            {/* LearnHouse mark, never on white-label plans. */}
+            {/* JAK Consult mark, never on white-label plans. */}
             {!isWhiteLabel && (
               <Link
-                href="https://learnhouse.app"
+                href="https://jakconsultant.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="LearnHouse"
+                aria-label="JAK Consult"
                 className="w-fit rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/40"
               >
                 <img
@@ -111,7 +111,7 @@ export default function AuthBrandingPanel({ org, welcomeText, title, subtitle }:
                     initialClassName="text-3xl"
                   />
                 </Link>
-                <h2 className="mt-5 text-2xl font-semibold tracking-tight break-words">{org?.name || 'LearnHouse'}</h2>
+                <h2 className="mt-5 text-2xl font-semibold tracking-tight break-words">{org?.name || 'JAK Consult'}</h2>
                 {displayMessage && (
                   <p className={cn('mt-1.5 text-[15px] leading-relaxed', light ? 'text-white/55' : 'text-neutral-600')}>
                     {displayMessage}

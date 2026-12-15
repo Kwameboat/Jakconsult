@@ -1,4 +1,4 @@
-// LearnHouse Backoffice (the platform console) is Enterprise Edition only. The
+// JAK Consult Backoffice (the platform console) is Enterprise Edition only. The
 // open-source build resolves @ee/* to ee-stub: every Backoffice page 404s,
 // the support auto-entry renders nothing, and every module the OSS routes
 // import from EE has a stub with the same path.

@@ -127,7 +127,7 @@ def send_password_reset_email_platform(
     lang: str = "en",
     next_path: str | None = None,
 ):
-    """Platform-level password reset under the LearnHouse mark. ``next_path``
+    """Platform-level password reset under the JAK Consult mark. ``next_path``
     (already validated) rides on the link so the page lands there after."""
     return send_email(
         "account.password_reset", email,
@@ -302,7 +302,7 @@ def send_plan_email(
     unsubscribe_url: str = "",
     **copy_vars,
 ):
-    """Mail from LearnHouse to an org's admins about its own plan (platform-branded)."""
+    """Mail from JAK Consult to an org's admins about its own plan (platform-branded)."""
     return send_email(
         "billing.plan", email,
         {"stage": stage, "org_name": org_name, "cta_url": cta_url, "unsubscribe_url": unsubscribe_url,

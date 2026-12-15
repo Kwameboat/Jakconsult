@@ -34,7 +34,7 @@ async def play_activity_content(
     """
     module = get_ee_module("ee.services.playgrounds.course_activity")
     if module is None:
-        raise HTTPException(status_code=403, detail="Play activities need LearnHouse Enterprise")
+        raise HTTPException(status_code=403, detail="Play activities need JAK Consult Enterprise")
     uuid = (content or {}).get(PLAY_LINK_KEY)
     if not isinstance(uuid, str) or not uuid.strip():
         raise HTTPException(status_code=400, detail="A play activity needs content.playground_uuid")

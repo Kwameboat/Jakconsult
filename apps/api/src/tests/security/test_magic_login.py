@@ -179,10 +179,10 @@ class TestSendMagicLoginEmail:
                 _fake_user_read(), "learner@example.com", "https://app.test", "tok"
             )
         call = send_mock.call_args.kwargs
-        assert call["subject"] == "Your LearnHouse login link"
-        assert "Sign in to LearnHouse" in call["body"]
+        assert call["subject"] == "Your JAK Consult login link"
+        assert "Sign in to JAK Consult" in call["body"]
         assert "learnhouse-wordmark@2x.png" in call["body"]
-        assert "Powered by LearnHouse" not in call["body"]
+        assert "Powered by JAK Consult" not in call["body"]
         assert call["sender_name"] is None
 
     def test_org_mail_is_the_orgs_own(self):
@@ -205,7 +205,7 @@ class TestSendMagicLoginEmail:
         assert "Connectez-vous à Acme &amp; Co" in call["body"]
         assert '<img src="https://api.test/content/orgs/o/logos/l.png"' in call["body"]
         assert "background-color: #1d4ed8;" in call["body"]
-        assert call["body"].count("LearnHouse") == call["body"].count("via LearnHouse") == 1
+        assert call["body"].count("JAK Consult") == call["body"].count("via JAK Consult") == 1
         assert "learnhouse-wordmark@2x.png" not in call["body"]
         assert call["sender_name"] == "Acme Academy"
         assert "https://academy.example.com/auth/magic?token=tok" in call["body"]

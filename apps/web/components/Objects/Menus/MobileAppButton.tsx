@@ -8,7 +8,7 @@ import { HoverCard, HoverCardContent, HoverCardTrigger } from '@components/ui/ho
 import { getBackendUrl, getUriWithOrg } from '@services/config/config'
 import { getOrgLogoMediaDirectory } from '@services/media/media'
 
-// The link the LearnHouse mobile app understands when it scans a QR code
+// The link the JAK Consult mobile app understands when it scans a QR code
 // (mobile: src/lib/connectLink.ts): which server to talk to and which org.
 export function mobileConnectLink(server: string, orgslug: string): string {
   const base = server.replace(/\/+$/, '')
@@ -37,7 +37,7 @@ function useQrMatrix(text: string, enabled: boolean): QrMatrix | null {
 
 const INK = '#111318'
 
-// The LearnHouse mark, inlined once so a saved or copied PNG keeps it
+// The JAK Consult mark, inlined once so a saved or copied PNG keeps it
 // (an <image> pointing at a URL is dropped when the SVG is drawn to a canvas).
 function useLogoDataUri(enabled: boolean): string {
   const [uri, setUri] = useState('/lrn.svg')
@@ -98,7 +98,7 @@ async function qrToPng(svg: SVGSVGElement, size = 1024): Promise<Blob> {
 }
 
 // A rounder QR code: dots instead of squares, soft finder "eyes" and the
-// LearnHouse mark in the middle. Still a standard QR, scannable by any reader.
+// JAK Consult mark in the middle. Still a standard QR, scannable by any reader.
 function CustomQr({ matrix, label, logo }: { matrix: QrMatrix; label: string; logo: string }) {
   const n = matrix.size
   const margin = 1.5
@@ -336,7 +336,7 @@ export default function MobileAppButton({
                       {/* Front: the QR code, with a holographic sheen that follows the pointer */}
                       <span className={`absolute inset-0 overflow-hidden rounded-[30px] bg-white ring-2 ring-inset ring-neutral-200 p-3 [backface-visibility:hidden] transition-shadow duration-200 ${menu ? 'shadow-2xl' : 'group-hover:shadow-2xl'}`}>
                         {qr ? (
-                          <CustomQr matrix={qr} logo={logo} label={t('mobile_app.qr_alt', 'QR code to open this school in the LearnHouse app')} />
+                          <CustomQr matrix={qr} logo={logo} label={t('mobile_app.qr_alt', 'QR code to open this school in the JAK Consult app')} />
                         ) : (
                           <span className="block w-full h-full rounded-xl bg-neutral-100 animate-pulse" />
                         )}
@@ -373,7 +373,7 @@ export default function MobileAppButton({
                   linear-gradient(160deg, #f4f5f8 0%, #e9ebf1 45%, #f6f7fa 70%, #e4e7ee 100%);
               }
               .lh-qr-pattern {
-                /* The LearnHouse mark repeated diagonally, like printed sticker backing paper */
+                /* The JAK Consult mark repeated diagonally, like printed sticker backing paper */
                 background-image: url('/lrn.svg'), url('/lrn.svg');
                 background-size: 30px 15px, 30px 15px;
                 background-position: 0 0, 27px 24px;
@@ -436,7 +436,7 @@ export default function MobileAppButton({
           </div>
           <p className="mt-4 text-sm font-medium text-neutral-900">{t('mobile_app.heading', 'Learn on your phone')}</p>
           <p className="mt-1 text-xs leading-relaxed text-neutral-500 max-w-[15rem]">
-            {t('mobile_app.body', 'Open the LearnHouse app and scan this code to connect to this school.')}
+            {t('mobile_app.body', 'Open the JAK Consult app and scan this code to connect to this school.')}
           </p>
         </div>
       </HoverCardContent>

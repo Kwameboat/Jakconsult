@@ -36,8 +36,8 @@ class TestUnreadMessagesEmail:
 
     def test_dm_rows_have_no_author_placeholder(self):
         body = _render_unread([{"title": "Grace", "count": 1, "snippet": "hi"}])["body"]
-        assert "LearnHouse user" not in body
-        assert "Powered by LearnHouse" not in body
+        assert "JAK Consult user" not in body
+        assert "Powered by JAK Consult" not in body
 
     def test_group_rows_name_the_author(self):
         body = _render_unread([
@@ -79,7 +79,7 @@ class TestUnreadMessagesEmail:
         )["body"]
         assert "background-color: #ff5500; color: #000000" in body
         assert "https://acme.test/messages?settings=notifications" in body
-        assert body.count("LearnHouse") == body.count("via LearnHouse") == 1
+        assert body.count("JAK Consult") == body.count("via JAK Consult") == 1
 
 
 class TestButtonColors:

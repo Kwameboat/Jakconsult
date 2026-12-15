@@ -185,11 +185,11 @@ function DashMobileMenu() {
             <div className="flex items-center gap-3 px-4">
               {(planMeetsRequirement(plan, 'standard') && hasOrgLogo(org)) || isWhiteLabelPlan(plan) ? (
                 <div className="h-10 w-10 rounded-xl overflow-hidden bg-white shrink-0">
-                  <OrgSquareLogo org={org} wideInsetClassName="p-0.5" fallback={isWhiteLabelPlan(plan) ? <OrgInitial org={org} className="text-sm" /> : <img src="/lrn.svg" alt="LearnHouse" className="w-full h-full object-contain p-1" />} />
+                  <OrgSquareLogo org={org} wideInsetClassName="p-0.5" fallback={isWhiteLabelPlan(plan) ? <OrgInitial org={org} className="text-sm" /> : <img src="/lrn.svg" alt="JAK Consult" className="w-full h-full object-contain p-1" />} />
                 </div>
               ) : (
                 <div className="h-10 w-10 flex items-center justify-center bg-white/[0.06] rounded-xl shrink-0">
-                  <img src="/lrn-dash.svg" alt="LearnHouse" className="h-5 w-5" style={{ filter: 'brightness(0) invert(1)' }} />
+                  <img src="/lrn-dash.svg" alt="JAK Consult" className="h-5 w-5" style={{ filter: 'brightness(0) invert(1)' }} />
                 </div>
               )}
               <div className="flex-1 min-w-0">

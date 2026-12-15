@@ -1,6 +1,6 @@
 """Cross-org Backoffice API tokens: minting helpers and sign-in validation.
 
-Creating, listing, updating and revoking tokens is a LearnHouse Backoffice
+Creating, listing, updating and revoking tokens is a JAK Consult Backoffice
 action and lives in EE (``ee/services/platform/token_store.py``). Core keeps
 what authentication needs, so a token keeps resolving to its principal.
 """

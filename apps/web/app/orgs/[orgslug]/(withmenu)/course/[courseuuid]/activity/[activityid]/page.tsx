@@ -61,7 +61,7 @@ export async function generateMetadata(props: MetadataProps): Promise<Metadata> 
   // course) must not throw: the client renders the sign-in prompt. Missing ones 404.
   if (!course) {
     if (!resolved && courseStatus === 404) notFound()
-    return noindexMetadata(`Activity | ${ctx.org?.name || 'LearnHouse'}`)
+    return noindexMetadata(`Activity | ${ctx.org?.name || 'JAK Consult'}`)
   }
   const key = course.slug || uuid
   if (isCourseEnd) return noindexMetadata(`${course.name} | ${ctx.org?.name || ''}`)

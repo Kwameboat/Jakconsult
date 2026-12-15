@@ -107,7 +107,7 @@ export function InviteLinkInvalid({ org: propOrg }: { org?: any }) {
  * (its branding comes from AuthLayout), the invited address filled in and
  * fixed. Someone new picks a password and is in the org; someone with an
  * account signs in on this page and joins; someone signed in as the invited
- * address joins at once. Never the LearnHouse org picker.
+ * address joins at once. Never the JAK Consult org picker.
  */
 export default function InviteLinkSignup({ token, org: propOrg }: { token: string; org?: any }) {
   const { t } = useTranslation()

@@ -1,6 +1,6 @@
 """Bring the database schema to the version of the code that is starting.
 
-One routine for every way LearnHouse runs: the API calls it on startup (the
+One routine for every way JAK Consult runs: the API calls it on startup (the
 all-in-one image, docker compose, the CLI's installs), ``python cli.py migrate``
 runs it by hand, and the Kubernetes chart runs that command as a pre-deploy
 job, so a release never serves traffic against an older schema.
@@ -48,7 +48,7 @@ from sqlmodel import SQLModel
 logger = logging.getLogger(__name__)
 
 API_DIR = Path(__file__).resolve().parents[2]
-# Arbitrary, fixed: every LearnHouse process agrees on it. ("LHMIGR")
+# Arbitrary, fixed: every JAK Consult process agrees on it. ("LHMIGR")
 ADVISORY_LOCK_KEY = 0x4C484D494752
 
 _MODEL_PACKAGES = (("src/db", "src.db"), ("ee/db", "ee.db"))

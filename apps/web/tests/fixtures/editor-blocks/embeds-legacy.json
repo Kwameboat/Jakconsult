@@ -6,7 +6,7 @@
     { "type": "blockUser", "attrs": { "user_id": 79 } },
     { "type": "blockUser", "attrs": { "user_id": "12" } },
     { "type": "blockUser", "attrs": { "user_id": null } },
-    { "type": "blockWebPreview", "attrs": { "url": "https://www.learnhouse.app", "title": "LearnHouse", "description": "The open source learning platform", "og_image": "https://www.learnhouse.app/og.png", "favicon": "https://www.learnhouse.app/favicon.ico", "og_type": "website", "og_url": "https://www.learnhouse.app", "alignment": "center", "buttonLabel": "Visit Site", "showButton": true, "openInPopup": true } },
+    { "type": "blockWebPreview", "attrs": { "url": "https://www.learnhouse.app", "title": "JAK Consult", "description": "The open source learning platform", "og_image": "https://www.learnhouse.app/og.png", "favicon": "https://www.learnhouse.app/favicon.ico", "og_type": "website", "og_url": "https://www.learnhouse.app", "alignment": "center", "buttonLabel": "Visit Site", "showButton": true, "openInPopup": true } },
     { "type": "blockWebPreview", "attrs": { "url": "https://developer.mozilla.org/en-US/docs/Web/HTML", "title": "https://developer.mozilla.org/en-US/docs/Web/HTML", "description": null, "og_image": null, "favicon": null, "og_type": null, "og_url": null, "alignment": "left", "buttonLabel": "Open link", "showButton": true, "openInPopup": false } },
     { "type": "blockWebPreview", "attrs": { "url": "https://example.com/article", "title": null, "description": null, "alignment": "right", "buttonLabel": "Read it", "showButton": true } },
     { "type": "blockWebPreview" },

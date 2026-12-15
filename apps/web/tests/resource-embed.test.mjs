@@ -79,7 +79,7 @@ describe("in the web app (same site)", () => {
 });
 
 describe("on another site (React package)", () => {
-  test("plays and podcasts frame the embed from the LearnHouse site", () => {
+  test("plays and podcasts frame the embed from the JAK Consult site", () => {
     site = "https://learn.acme.com";
     expect(resourceFrameUrl("playground", "playground_5", "acme")).toBe("https://learn.acme.com/embed/acme/play/playground_5");
     expect(resourceFrameUrl("podcast", "podcast_2", "acme")).toBe("https://learn.acme.com/embed/acme/podcast/2");
@@ -90,7 +90,7 @@ describe("on another site (React package)", () => {
     for (const kind of ["course", "community", "board"]) expect(resourceFrameUrl(kind, `${kind}_1`, "acme")).toBeNull();
   });
 
-  test("links point at the LearnHouse site", () => {
+  test("links point at the JAK Consult site", () => {
     site = "https://learn.acme.com";
     expect(resourceLinkUrl("board", "board_4", "acme")).toBe("https://learn.acme.com/board/4");
     expect(resourceLinkUrl("media", "media_6", "acme")).toBeNull();

@@ -1,6 +1,6 @@
 """The single entry point for sending email.
 
-Every email LearnHouse sends, from a password reset to a Backoffice deletion
+Every email JAK Consult sends, from a password reset to a Backoffice deletion
 warning, goes through :func:`send_email`::
 
     send_email("account.password_reset", to=user.email,
@@ -36,7 +36,7 @@ OrgLike = Union["Brand", Any, str, None]
 def brand_for(org: OrgLike) -> Brand:
     """A :class:`Brand` from what a caller has at hand.
 
-    * ``None``: platform mail under the LearnHouse mark.
+    * ``None``: platform mail under the JAK Consult mark.
     * a :class:`Brand`: used as is.
     * an ``OrgEmailBranding`` (or anything shaped like one): the org's own mail.
     * a plain org name: org-scoped mail without a logo or colour.

@@ -81,7 +81,7 @@ function HomeClient() {
   const hubById = new Map<number, HubOrg>((hub?.orgs ?? []).map((o) => [o.org_id, o]))
   const invites = hub?.invites ?? []
 
-  // The hub is for people who run a LearnHouse (and prospects who only tried
+  // The hub is for people who run a JAK Consult (and prospects who only tried
   // the demo). Someone who only joined schools as a member gets a plain list of
   // them: no demo, and creating an organization is a quiet link.
   // Right after sign-in the session can carry `roles: []` until the full
@@ -127,7 +127,7 @@ function HomeClient() {
               { }
               <img
                 src="/lrn.svg"
-                alt="LearnHouse"
+                alt="JAK Consult"
                 width={44}
                 height={44}
                 className="opacity-90"
@@ -279,12 +279,12 @@ function HomeClient() {
                 className="mt-10 flex items-center gap-1.5 text-[11px] text-black/30 hover:text-black/60 transition-colors"
               >
                 <span>{t('common.powered_by', { defaultValue: 'Powered by' })}</span>
-                <span className="font-semibold tracking-tight text-black/50 group-hover:text-black/70">LearnHouse</span>
+                <span className="font-semibold tracking-tight text-black/50 group-hover:text-black/70">JAK Consult</span>
               </a>
             ) : (
               <div className="mt-10 flex items-center gap-1.5 text-[11px] text-black/30">
                 <span>{t('common.powered_by', { defaultValue: 'Powered by' })}</span>
-                <span className="font-semibold tracking-tight text-black/50">LearnHouse</span>
+                <span className="font-semibold tracking-tight text-black/50">JAK Consult</span>
               </div>
             )}
             <CopyrightFooter year={new Date().getFullYear()} className="mt-4 pt-0" />

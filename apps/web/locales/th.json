@@ -48,11 +48,11 @@
     "help": "ความช่วยเหลือ",
     "help_menu": {
       "documentation": "เอกสาร",
-      "website": "เว็บไซต์ LearnHouse",
+      "website": "เว็บไซต์ JAK Consult",
       "discord": "Discord",
       "report_feedback": "รายงานปัญหาหรือความคิดเห็น",
       "feedback_title": "ส่งความคิดเห็น",
-      "feedback_description": "ช่วยเราปรับปรุง LearnHouse โดยแบ่งปันความคิด รายงานข้อบกพร่อง หรือแนะนำฟีเจอร์ใหม่",
+      "feedback_description": "ช่วยเราปรับปรุง JAK Consult โดยแบ่งปันความคิด รายงานข้อบกพร่อง หรือแนะนำฟีเจอร์ใหม่",
       "feedback_placeholder": "บอกเราว่าคุณคิดอย่างไร...",
       "feedback_success": "ขอบคุณสำหรับความคิดเห็นของคุณ!",
       "send_feedback": "ส่งความคิดเห็น",
@@ -268,7 +268,7 @@
         },
         "custom_domains": {
           "title": "สอนบนโดเมนของคุณเอง",
-          "b1": "learn.yourschool.com แทนที่อยู่ของ LearnHouse",
+          "b1": "learn.yourschool.com แทนที่อยู่ของ JAK Consult",
           "b2": "รวมใบรับรอง SSL และต่ออายุให้อัตโนมัติ",
           "b3": "ผู้เรียนยังคงลงชื่อเข้าใช้บนโดเมนของคุณ"
         },
@@ -474,7 +474,7 @@
     "billing": "การเรียกเก็บเงิน",
     "create_organization": "สร้างองค์กร",
     "start_your_own_organization": "สร้างองค์กรของคุณเอง",
-    "copyright": "© {{year}} LearnHouse, Inc.",
+    "copyright": "© {{year}} JAK Consult",
     "delete_organization_error": "ไม่สามารถลบองค์กรนี้ได้ กรุณาลองอีกครั้ง",
     "org_actions": "การจัดการองค์กร",
     "manage_upgrade": "จัดการ / อัปเกรด",
@@ -644,11 +644,11 @@
     "privacy_policy": "นโยบายความเป็นส่วนตัว",
     "image_title_forgot": "รีเซ็ตรหัสผ่านของคุณ",
     "image_subtitle_forgot": "เราจะช่วยให้คุณกลับเข้าสู่บัญชีได้ในเวลาอันรวดเร็ว",
-    "image_title_login": "ยินดีต้อนรับกลับสู่ LearnHouse",
+    "image_title_login": "ยินดีต้อนรับกลับสู่ JAK Consult",
     "image_subtitle_login": "ทำต่อจากที่ค้างไว้ คอร์ส นักเรียน และเครื่องมือของคุณรอคุณอยู่",
     "image_title_reset": "ใกล้เสร็จแล้ว",
     "image_subtitle_reset": "สร้างรหัสผ่านที่รัดกุมเพื่อรักษาความปลอดภัยของบัญชี",
-    "image_title_signup": "เริ่มต้นการสอนด้วย LearnHouse",
+    "image_title_signup": "เริ่มต้นการสอนด้วย JAK Consult",
     "image_subtitle_signup": "สร้างบัญชีและเปิดตัวคอร์สแรกของคุณได้ในไม่กี่นาที",
     "image_title_verify": "ยืนยันอีเมลของคุณ",
     "image_subtitle_verify": "ขั้นตอนง่าย ๆ เพียงขั้นเดียวเพื่อรักษาความปลอดภัยของบัญชีและเริ่มต้นใช้งาน",
@@ -1021,14 +1021,14 @@
     "import": {
       "scorm_package": "แพ็คเกจ SCORM",
       "scorm_description": "นำเข้าแพ็คเกจ SCORM 1.2 หรือ SCORM 2004",
-      "learnhouse_courses": "คอร์ส LearnHouse",
-      "learnhouse_description": "นำเข้าคอร์สที่ส่งออกจาก LearnHouse",
+      "learnhouse_courses": "คอร์ส JAK Consult",
+      "learnhouse_description": "นำเข้าคอร์สที่ส่งออกจาก JAK Consult",
       "upload_package": "อัปโหลดแพ็คเกจ",
       "configure": "กำหนดค่า",
       "complete": "เสร็จสิ้น",
       "click_to_upload": "คลิกเพื่ออัปโหลดหรือลากและวาง",
-      "learnhouse_format": "ส่งออกคอร์ส LearnHouse (.zip)",
-      "learnhouse_info": "อัปโหลดแพ็คเกจส่งออกคอร์ส LearnHouse (.zip) คุณจะสามารถเลือกคอร์สที่จะนำเข้าและกำหนดค่าตัวเลือกการนำเข้าได้",
+      "learnhouse_format": "ส่งออกคอร์ส JAK Consult (.zip)",
+      "learnhouse_info": "อัปโหลดแพ็คเกจส่งออกคอร์ส JAK Consult (.zip) คุณจะสามารถเลือกคอร์สที่จะนำเข้าและกำหนดค่าตัวเลือกการนำเข้าได้",
       "analyze_package": "วิเคราะห์แพ็คเกจ",
       "ready_to_analyze": "พร้อมวิเคราะห์",
       "invalid_file_format": "กรุณาอัปโหลดไฟล์ .zip",
@@ -1079,7 +1079,7 @@
       "lms_ready_to_convert": "พร้อมแปลง",
       "lms_invalid_file_format": "โปรดอัปโหลดไฟล์ .mbz, .imscc, .zip หรือ .tar.gz",
       "lms_file_too_large": "ไฟล์ส่งออกมีขนาดใหญ่กว่าขีดจำกัดการอัปโหลด {{size}} MB",
-      "lms_info": "ไฟล์ส่งออกจะถูกแปลงเป็นเนื้อหา LearnHouse บนเซิร์ฟเวอร์ คอร์สขนาดใหญ่อาจใช้เวลาสองสามนาที โปรดเปิดหน้าต่างนี้ไว้จนกว่าจะเสร็จ",
+      "lms_info": "ไฟล์ส่งออกจะถูกแปลงเป็นเนื้อหา JAK Consult บนเซิร์ฟเวอร์ คอร์สขนาดใหญ่อาจใช้เวลาสองสามนาที โปรดเปิดหน้าต่างนี้ไว้จนกว่าจะเสร็จ",
       "lms_start": "อัปโหลดและแปลง",
       "lms_uploading": "กำลังอัปโหลด... {{progress}}%",
       "lms_upload_finishing": "กำลังอัปโหลดให้เสร็จสิ้น...",
@@ -4426,7 +4426,7 @@
     "not_supported_title": "กิจกรรมนี้ไม่รองรับ",
     "not_supported_description": "กิจกรรมประเภทนี้ต้องการการยืนยันตัวตนและไม่สามารถฝังได้",
     "visit_activity": "ไปที่หน้ากิจกรรม",
-    "powered_by": "ขับเคลื่อนโดย LearnHouse"
+    "powered_by": "ขับเคลื่อนโดย JAK Consult"
   },
   "assignments": {
     "submit_assignment": "ส่งงาน",
@@ -4902,7 +4902,7 @@
     "stripe_wait": "โปรดรอสักครู่ขณะที่เรากำลังตั้งค่าการเชื่อมต่อ Stripe ของคุณ...",
     "stripe_return": "คุณสามารถกลับไปยังแดชบอร์ดเพื่อเริ่มใช้งานการชำระเงินได้แล้ว",
     "stripe_retry": "โปรดลองอีกครั้งหรือติดต่อฝ่ายสนับสนุนหากปัญหายังคงอยู่",
-    "stripe_login_required": "คุณยังไม่ได้เข้าสู่ระบบ LearnHouse ในเบราว์เซอร์นี้ เข้าสู่ระบบ แล้วเริ่มการเชื่อมต่อใหม่จากการตั้งค่าการชำระเงินของคุณ",
+    "stripe_login_required": "คุณยังไม่ได้เข้าสู่ระบบ JAK Consult ในเบราว์เซอร์นี้ เข้าสู่ระบบ แล้วเริ่มการเชื่อมต่อใหม่จากการตั้งค่าการชำระเงินของคุณ",
     "subscription": "การสมัครสมาชิก",
     "benefits": "สิทธิประโยชน์:",
     "min_price": "ราคาขั้นต่ำ:",
@@ -5330,7 +5330,7 @@
           "rate_limited": "ลองหลายครั้งเกินไป โปรดรอสักครู่แล้วลองอีกครั้ง",
           "status_error": "ไม่สามารถโหลดการตั้งค่าการยืนยันตัวตนสองขั้นตอนของคุณได้",
           "copy_failed": "คัดลอกไม่สำเร็จ โปรดเลือกข้อความแล้วคัดลอกด้วยตนเอง",
-          "codes_file_header": "รหัสสำรองการยืนยันตัวตนสองขั้นตอนของ LearnHouse แต่ละรหัสใช้ได้ครั้งเดียว",
+          "codes_file_header": "รหัสสำรองการยืนยันตัวตนสองขั้นตอนของ JAK Consult แต่ละรหัสใช้ได้ครั้งเดียว",
           "already_enabled": "บัญชีนี้เปิดใช้การยืนยันตัวตนสองขั้นตอนแล้ว",
           "setup_failed": "ไม่สามารถเริ่มการตั้งค่าการยืนยันตัวตนสองขั้นตอนได้ โปรดลองอีกครั้ง",
           "enabled_toast": "เปิดใช้การยืนยันตัวตนสองขั้นตอนแล้ว",
@@ -5549,7 +5549,7 @@
           "description": "กำหนดค่าการตั้งค่าส่วนตัว รหัสผ่าน อีเมล"
         }
       },
-      "learnhouse_university": "มหาวิทยาลัย LearnHouse",
+      "learnhouse_university": "มหาวิทยาลัย JAK Consult",
       "welcome_back": "ยินดีต้อนรับกลับ",
       "plan": "แผน",
       "create_course": "สร้างคอร์สเรียน",
@@ -5604,8 +5604,8 @@
       "import_course": "นำเข้าหลักสูตร",
       "import_scorm": "นำเข้า SCORM",
       "import_scorm_description": "นำเข้าแพ็คเกจ SCORM เพื่อสร้างหลักสูตรใหม่",
-      "import_learnhouse": "นำเข้าคอร์ส LearnHouse",
-      "import_learnhouse_description": "นำเข้าคอร์สที่ส่งออกจาก LearnHouse",
+      "import_learnhouse": "นำเข้าคอร์ส JAK Consult",
+      "import_learnhouse_description": "นำเข้าคอร์สที่ส่งออกจาก JAK Consult",
       "import_select_type": "เลือกประเภทของคอร์สที่จะนำเข้า",
       "import_lms": "นำเข้าจาก LMS อื่น",
       "import_lms_description": "แปลงคอร์สที่ส่งออกจากแพลตฟอร์มการเรียนรู้อื่น",
@@ -7195,8 +7195,8 @@
         "email_sender_name_desc": "ชื่อที่ผู้รับเห็นในอีเมลที่ส่งในนามองค์กรนี้ ได้แก่ ลิงก์เข้าสู่ระบบ การรีเซ็ตรหัสผ่าน คำเชิญ อีเมลยืนยัน และอีเมลต้อนรับ อีเมลเหล่านั้นยังมีโลโก้ สีแบรนด์บนปุ่ม และการตั้งค่าลายน้ำของคุณด้วย การตั้งค่านี้เปลี่ยนเฉพาะชื่อ ส่วนที่อยู่ผู้ส่งยังคงเป็นของแพลตฟอร์ม ซึ่งช่วยให้อีเมลเหล่านี้ผ่านการตรวจสอบ SPF และ DKIM เว้นว่างไว้เพื่อใช้ค่าเริ่มต้นของแพลตฟอร์ม",
         "default_language": "ภาษาเริ่มต้น",
         "default_language_desc": "ภาษาที่ผู้เยี่ยมชมใหม่เห็นโดยค่าเริ่มต้นและภาษาที่ใช้สำหรับอีเมลที่ส่งในนามขององค์กรนี้ สมาชิกยังคงสามารถเปลี่ยนภาษาของอินเทอร์เฟซของตนได้",
-        "watermark_label": "ลายน้ำ \"Made with LearnHouse\"",
-        "watermark_desc": "แสดงลายน้ำแบรนด์ LearnHouse บนหน้าองค์กรของคุณ",
+        "watermark_label": "ลายน้ำ \"Made with JAK Consult\"",
+        "watermark_desc": "แสดงลายน้ำแบรนด์ JAK Consult บนหน้าองค์กรของคุณ",
         "watermark_free_plan": "ลายน้ำจะแสดงตลอดเวลาบนแผนฟรี",
         "watermark_opt_in": "ซ่อนอยู่ในแพ็กเกจของคุณ เปิดเพื่อแสดงตราบนหน้าขององค์กร"
       },
@@ -7348,7 +7348,7 @@
         },
         "previews": {
           "thumbnail_title": "ภาพขนาดย่อ",
-          "thumbnail_desc": "ภาพปกขององค์กรของคุณเมื่อมีการแสดงรายการหรือแชร์: ในหน้าสำรวจของ LearnHouse และในตัวอย่างลิงก์",
+          "thumbnail_desc": "ภาพปกขององค์กรของคุณเมื่อมีการแสดงรายการหรือแชร์: ในหน้าสำรวจของ JAK Consult และในตัวอย่างลิงก์",
           "thumbnail_add": "เพิ่มภาพขนาดย่อ",
           "thumbnail_replace": "แทนที่ภาพขนาดย่อ",
           "gallery_title": "แกลเลอรีตัวอย่าง",
@@ -8154,7 +8154,7 @@
         },
         "beta": "เบต้า",
         "active_zaps_other": "{{count}} Zap ที่ใช้งานอยู่",
-        "zapier_description": "เชื่อมต่อ LearnHouse กับแอปนับพันได้โดยไม่ต้องเขียนโค้ด",
+        "zapier_description": "เชื่อมต่อ JAK Consult กับแอปนับพันได้โดยไม่ต้องเขียนโค้ด",
         "manage_zaps": "จัดการ Zaps",
         "connect": "เชื่อมต่อ",
         "add_endpoint": "เพิ่มเอนด์พอยต์",
@@ -8251,7 +8251,7 @@
           "regenerate_failed": "สร้างโทเคนใหม่ไม่สำเร็จ"
         },
         "docs_subtitle": "สำรวจและทดสอบเอนด์พอยต์ API โดยใช้โทเคน API ของคุณ",
-        "contact_support": "ติดต่อฝ่ายสนับสนุน LearnHouse",
+        "contact_support": "ติดต่อฝ่ายสนับสนุน JAK Consult",
         "name": "ชื่อ",
         "token_prefix": "คำนำหน้าโทเคน",
         "last_used": "ใช้ล่าสุด",
@@ -8589,7 +8589,7 @@
           "footer_title": "ท้ายเว็บ",
           "language_desc": "ภาษาเริ่มต้นและชื่อที่ใช้ในอีเมลที่ส่งในนามองค์กรของคุณ",
           "language_title": "ภาษาและอีเมล",
-          "profile_desc": "ชื่อและคำอธิบายขององค์กรของคุณที่แสดงทั่วทั้ง LearnHouse",
+          "profile_desc": "ชื่อและคำอธิบายขององค์กรของคุณที่แสดงทั่วทั้ง JAK Consult",
           "profile_title": "โปรไฟล์"
         },
         "landing": {
@@ -8606,8 +8606,8 @@
           "preview_empty": "ไม่มีลิงก์ที่มองเห็นได้"
         },
         "other": {
-          "branding_desc": "แสดงเครื่องหมาย LearnHouse บนหน้าสาธารณะของคุณหรือไม่",
-          "branding_title": "แบรนด์ LearnHouse",
+          "branding_desc": "แสดงเครื่องหมาย JAK Consult บนหน้าสาธารณะของคุณหรือไม่",
+          "branding_title": "แบรนด์ JAK Consult",
           "delete_script_title": "ลบสคริปต์นี้หรือไม่",
           "edit_script": "แก้ไขสคริปต์"
         },
@@ -8640,8 +8640,8 @@
           "contract": "เรียกเก็บตามสัญญา",
           "free": "ไม่ต้องชำระเงิน",
           "poc": "ฟรีถึง {{date}} จากนั้นกลับไปใช้ {{plan}}",
-          "trial": "ช่วงทดลองใช้ที่ตั้งค่าร่วมกับทีม LearnHouse",
-          "suspended": "การเข้าถึงถูกจำกัด ติดต่อ LearnHouse เพื่อกู้คืน",
+          "trial": "ช่วงทดลองใช้ที่ตั้งค่าร่วมกับทีม JAK Consult",
+          "suspended": "การเข้าถึงถูกจำกัด ติดต่อ JAK Consult เพื่อกู้คืน",
           "licensed": "โฮสต์เองด้วยใบอนุญาต Enterprise Edition ไม่มีขีดจำกัดของแผน",
           "community": "Community Edition แบบโฮสต์เอง ไม่มีขีดจำกัดของแผน",
           "billing_page": "ใบแจ้งหนี้และรายละเอียดการชำระเงินอยู่ในหน้าการเรียกเก็บเงิน",
@@ -8668,9 +8668,9 @@
           "ended_desc": "กลับมาใช้ {{plan}} ตั้งแต่ {{date}} อัปเกรดเพื่อรับฟีเจอร์ POC กลับคืน",
           "contact": "ผู้ติดต่อของคุณ",
           "trial_title": "ทดลองใช้",
-          "trial_desc": "องค์กรของคุณอยู่ในช่วงทดลองใช้ที่ทีม LearnHouse ตั้งค่าไว้ ฟีเจอร์ตามแผนของคุณใช้ได้จนกว่าจะเปลี่ยนเป็นแผนจริงหรือสิ้นสุด",
+          "trial_desc": "องค์กรของคุณอยู่ในช่วงทดลองใช้ที่ทีม JAK Consult ตั้งค่าไว้ ฟีเจอร์ตามแผนของคุณใช้ได้จนกว่าจะเปลี่ยนเป็นแผนจริงหรือสิ้นสุด",
           "suspended_title": "องค์กรถูกระงับ",
-          "suspended_desc": "ฟีเจอร์บางส่วนถูกหยุดชั่วคราว ติดต่อทีม LearnHouse เพื่อกู้คืนการเข้าถึงทั้งหมด"
+          "suspended_desc": "ฟีเจอร์บางส่วนถูกหยุดชั่วคราว ติดต่อทีม JAK Consult เพื่อกู้คืนการเข้าถึงทั้งหมด"
         },
         "license": {
           "title": "ใบอนุญาต",
@@ -8698,7 +8698,7 @@
         },
         "features": {
           "title": "ฟีเจอร์",
-          "desc": "ทุกอย่างใน LearnHouse และแผนของคุณมีหรือไม่",
+          "desc": "ทุกอย่างใน JAK Consult และแผนของคุณมีหรือไม่",
           "filter_all": "ทั้งหมด",
           "filter_have": "อยู่ในแผนของคุณ",
           "filter_missing": "ไม่อยู่ในแผนของคุณ",
@@ -8714,7 +8714,7 @@
           },
           "on": "เปิด",
           "off": "ปิด",
-          "off_platform": "ปิดโดย LearnHouse",
+          "off_platform": "ปิดโดย JAK Consult",
           "change": "เปลี่ยน",
           "up_to": "สูงสุด {{formatted}}",
           "per_month": "{{formatted}} อีเมลต่อเดือน",
@@ -8759,7 +8759,7 @@
             "scim": "การสร้างบัญชีอัตโนมัติ SCIM",
             "audit_logs": "บันทึกการตรวจสอบ",
             "custom_domain": "โดเมนที่กำหนดเอง",
-            "remove_watermark": "ไม่มีลายน้ำ LearnHouse",
+            "remove_watermark": "ไม่มีลายน้ำ JAK Consult",
             "peer_review": "การประเมินโดยเพื่อน",
             "xapi": "xAPI และ LRS"
           }
@@ -8796,7 +8796,7 @@
         "jump_to": "ไปที่ส่วน",
         "sections": {
           "organization": "องค์กร",
-          "organization_desc": "ชื่อและคำอธิบายขององค์กรคุณใน LearnHouse",
+          "organization_desc": "ชื่อและคำอธิบายขององค์กรคุณใน JAK Consult",
           "contact": "การติดต่อและลิงก์",
           "contact_desc": "อีเมลติดต่อและลิงก์ที่แสดงบนหน้าสาธารณะของคุณ",
           "language": "ภาษาและอีเมล",
@@ -10091,7 +10091,7 @@
         "analytics": {
           "locked_title": "การวิเคราะห์รายผู้เรียน",
           "locked_plan": "เวลาที่ใช้ ประวัติการเชื่อมต่อ คำตอบทั้งหมด และการส่งออกที่ใช้เป็นหลักฐานทางกฎหมายได้สำหรับผู้เรียนแต่ละคน มีในแพ็กเกจ Pro",
-          "locked_edition": "เวลาที่ใช้ ประวัติการเชื่อมต่อ คำตอบทั้งหมด และการส่งออกที่ใช้เป็นหลักฐานทางกฎหมายได้สำหรับผู้เรียนแต่ละคน มีใน LearnHouse Enterprise",
+          "locked_edition": "เวลาที่ใช้ ประวัติการเชื่อมต่อ คำตอบทั้งหมด และการส่งออกที่ใช้เป็นหลักฐานทางกฎหมายได้สำหรับผู้เรียนแต่ละคน มีใน JAK Consult Enterprise",
           "feature_time": "เวลาต่อคอร์ส",
           "feature_connections": "การเชื่อมต่อ",
           "feature_answers": "คำตอบของงานที่มอบหมาย",
@@ -11481,7 +11481,7 @@
         "first_request_returns": "ส่งคืนอาร์เรย์ JSON ของคอร์ส",
         "first_request_title": "ส่งคำขอแรกของคุณ",
         "hero_subtitle": "ใช้ REST API เชื่อมต่อแอป AI ผ่าน MCP และตอบสนองต่อเหตุการณ์ด้วยเว็บฮุก ทุกอย่างที่ต้องใช้เพื่อเริ่มต้นอยู่ในหน้านี้",
-        "hero_title": "สร้างบน LearnHouse",
+        "hero_title": "สร้างบน JAK Consult",
         "mcp_endpoint": "เอ็นด์พอยต์ MCP",
         "org_id": "รหัสองค์กร",
         "org_slug": "สลักขององค์กร",
@@ -11515,7 +11515,7 @@
             "title": "เพิ่มโดเมนที่กำหนดเอง"
           },
           "mcp": {
-            "description": "ใช้ LearnHouse จาก Claude, ChatGPT, Cursor และไคลเอนต์ MCP อื่นๆ",
+            "description": "ใช้ JAK Consult จาก Claude, ChatGPT, Cursor และไคลเอนต์ MCP อื่นๆ",
             "title": "เชื่อมต่อแอป AI ผ่าน MCP"
           },
           "request": {
@@ -11982,8 +11982,8 @@
       "connections_title": "แอปที่เชื่อมต่อ",
       "copied": "คัดลอกแล้ว",
       "copy": "คัดลอก",
-      "description": "ให้สมาชิกใช้ LearnHouse จาก Claude, ChatGPT, Cursor และแอป AI อื่นๆ ที่รองรับ MCP สมาชิกแต่ละคนลงชื่อเข้าใช้ด้วยบัญชีของตนเอง เลือกองค์กรนี้ และเลือกสิทธิ์แบบอ่านอย่างเดียวหรืออ่านและแก้ไข แอปจะทำได้ไม่เกินสิทธิ์ตามบทบาทของสมาชิก",
-      "description_member": "ใช้ LearnHouse จาก Claude, ChatGPT, Cursor และแอป AI อื่นๆ ที่รองรับ MCP คุณลงชื่อเข้าใช้ด้วยบัญชีนี้ เลือกองค์กร และเลือกสิทธิ์แบบอ่านอย่างเดียวหรืออ่านและแก้ไข แอปจะทำได้ไม่เกินสิทธิ์ตามบทบาทของคุณ",
+      "description": "ให้สมาชิกใช้ JAK Consult จาก Claude, ChatGPT, Cursor และแอป AI อื่นๆ ที่รองรับ MCP สมาชิกแต่ละคนลงชื่อเข้าใช้ด้วยบัญชีของตนเอง เลือกองค์กรนี้ และเลือกสิทธิ์แบบอ่านอย่างเดียวหรืออ่านและแก้ไข แอปจะทำได้ไม่เกินสิทธิ์ตามบทบาทของสมาชิก",
+      "description_member": "ใช้ JAK Consult จาก Claude, ChatGPT, Cursor และแอป AI อื่นๆ ที่รองรับ MCP คุณลงชื่อเข้าใช้ด้วยบัญชีนี้ เลือกองค์กร และเลือกสิทธิ์แบบอ่านอย่างเดียวหรืออ่านและแก้ไข แอปจะทำได้ไม่เกินสิทธิ์ตามบทบาทของคุณ",
       "disconnect": "ยกเลิกการเชื่อมต่อ",
       "how_to": "วิธีเชื่อมต่อ",
       "last_used": "ใช้ล่าสุด {{date}}",
@@ -12009,22 +12009,22 @@
         "claude": [
           "เปิด Claude แล้วไปที่ Settings > Connectors",
           "เลือก Add custom connector แล้ววาง {{url}}",
-          "คลิก Connect ลงชื่อเข้าใช้ LearnHouse และเลือกองค์กรนี้"
+          "คลิก Connect ลงชื่อเข้าใช้ JAK Consult และเลือกองค์กรนี้"
         ],
         "chatgpt": [
           "เปิด ChatGPT แล้วไปที่ Settings > Apps and connectors",
           "เพิ่ม custom connector (อาจต้องเปิดโหมดนักพัฒนา) แล้ววาง {{url}}",
-          "ลงชื่อเข้าใช้ LearnHouse เมื่อถูกถาม และเลือกองค์กรนี้"
+          "ลงชื่อเข้าใช้ JAK Consult เมื่อถูกถาม และเลือกองค์กรนี้"
         ],
         "cursor": [
           "เปิด Cursor Settings > MCP แล้วเพิ่มเซิร์ฟเวอร์ใหม่",
           "ใช้ URL {{url}} เป็นเซิร์ฟเวอร์ HTTP แบบ streamable",
-          "Cursor จะเปิด LearnHouse ให้คุณลงชื่อเข้าใช้"
+          "Cursor จะเปิด JAK Consult ให้คุณลงชื่อเข้าใช้"
         ],
         "vscode": [
           "รันคำสั่ง MCP: Add Server แล้วเลือก HTTP",
           "วาง {{url}} และตั้งชื่อ",
-          "เริ่มเซิร์ฟเวอร์และลงชื่อเข้าใช้ LearnHouse เมื่อถูกถาม"
+          "เริ่มเซิร์ฟเวอร์และลงชื่อเข้าใช้ JAK Consult เมื่อถูกถาม"
         ],
         "claude_code": [
           "รัน: claude mcp add --transport http learnhouse {{url}}",
@@ -12937,7 +12937,7 @@
         "atlas": "Atlas",
         "system": "ระบบ",
         "scim": "SCIM (ผู้ให้บริการระบุตัวตน)",
-        "support": "LearnHouse"
+        "support": "JAK Consult"
       },
       "category": {
         "auth": "การเข้าสู่ระบบ",
@@ -12961,7 +12961,7 @@
         "unknown": "ใครบางคน",
         "via_token": "ผ่าน {{name}}",
         "scim": "ผู้ให้บริการระบุตัวตนของคุณ",
-        "support": "LearnHouse"
+        "support": "JAK Consult"
       },
       "target": {
         "fallback": "รายการหนึ่ง"
@@ -17706,10 +17706,10 @@
       },
       "teach_the_world": {
         "title": "เรียนรู้และเติบโต",
-        "description": "แหล่งข้อมูลเพื่อช่วยให้คุณใช้ LearnHouse ได้อย่างเต็มที่",
+        "description": "แหล่งข้อมูลเพื่อช่วยให้คุณใช้ JAK Consult ได้อย่างเต็มที่",
         "classroom": "ห้องเรียน",
         "classroom_desc": "เรียนรู้วิธีเติบโตและจัดการคอร์สของคุณ",
-        "university": "มหาวิทยาลัย LearnHouse",
+        "university": "มหาวิทยาลัย JAK Consult",
         "university_desc": "คู่มือ เคล็ดลับ และแนวปฏิบัติที่ดี"
       },
       "add_content": {
@@ -17754,7 +17754,7 @@
       }
     },
     "welcome": {
-      "title": "ยินดีต้อนรับสู่ LearnHouse",
+      "title": "ยินดีต้อนรับสู่ JAK Consult",
       "subtitle": "สร้างคอร์ส เชิญผู้เรียน และแบ่งปันความรู้กับโลก",
       "get_started": "เริ่มต้น",
       "features_title": "ทุกอย่างที่คุณต้องการ",
@@ -17872,7 +17872,7 @@
     "launch_plan": "แผนเปิดตัว",
     "subtitle": "หกขั้นตอนสั้นๆ สู่อะคาเดมีที่พร้อมใช้งาน ทุกขั้นตอนมีวิดีโอประกอบ",
     "watch_tour": "ดูทัวร์แนะนำ",
-    "tour_title": "ยินดีต้อนรับสู่ LearnHouse",
+    "tour_title": "ยินดีต้อนรับสู่ JAK Consult",
     "steps_title": "ขั้นตอน",
     "step_number": "ขั้นตอนที่ {{n}}",
     "progress_count": "เสร็จแล้ว {{done}} จาก {{total}}",
@@ -18697,7 +18697,7 @@
         "title": "ต้องการทดลองใช้?",
         "body": "ไปที่",
         "link": "หน้านักพัฒนา",
-        "suffix": "เพื่อทดลองใช้ LearnHouse แทน"
+        "suffix": "เพื่อทดลองใช้ JAK Consult แทน"
       },
       "validation": {
         "required": "จำเป็นต้องกรอก",
@@ -19140,7 +19140,7 @@
       "stripe_title": "ชำระด้วยบัตรผ่าน Stripe",
       "stripe_body": "เชื่อมต่อบัญชี Stripe เพื่อขายด้วย Stripe Checkout การสมัครสมาชิก การทดลองใช้ และโค้ดโปรโมชัน",
       "any_tool_title": "ขายด้วยเครื่องมือใดก็ได้",
-      "any_tool_body": "ขายบน Gumroad, Paddle, Lemon Squeezy, Shopify หรือผ่านใบแจ้งหนี้อยู่แล้วใช่ไหม? ใช้ต่อได้เลย LearnHouse แค่ต้องรู้ว่าใครชำระเงินแล้ว",
+      "any_tool_body": "ขายบน Gumroad, Paddle, Lemon Squeezy, Shopify หรือผ่านใบแจ้งหนี้อยู่แล้วใช่ไหม? ใช้ต่อได้เลย JAK Consult แค่ต้องรู้ว่าใครชำระเงินแล้ว",
       "step1_title": "สร้างสินค้า",
       "step1_body": "เลือก <strong>หน้าชำระเงินของคุณเอง</strong> แล้ววางลิงก์ชำระเงินของคุณ หรือเลือก <strong>เฉพาะผู้ได้รับเชิญ</strong>",
       "step2_title": "สร้าง API token",
@@ -19309,25 +19309,25 @@
       "missing_code": "ลิงก์นี้ไม่มีรหัสเข้าสู่ระบบ เปิดกิจกรรมจาก LMS ของคุณอีกครั้ง",
       "failed": "เราไม่สามารถเข้าสู่ระบบให้คุณได้ เปิดกิจกรรมจาก LMS ของคุณอีกครั้ง",
       "error_title": "เราไม่สามารถเปิดหน้านี้ได้",
-      "new_tab_title": "เปิดใน LearnHouse",
-      "new_tab_description": "LearnHouse เปิดในแท็บของตัวเองเพื่อให้งานของคุณถูกบันทึก",
+      "new_tab_title": "เปิดใน JAK Consult",
+      "new_tab_description": "JAK Consult เปิดในแท็บของตัวเองเพื่อให้งานของคุณถูกบันทึก",
       "open_course": "ดำเนินการต่อในแท็บใหม่",
-      "signing_in": "กำลังเปิด LearnHouse…",
-      "please_wait": "กำลังเข้าสู่ระบบ LearnHouse ให้คุณ",
+      "signing_in": "กำลังเปิด JAK Consult…",
+      "please_wait": "กำลังเข้าสู่ระบบ JAK Consult ให้คุณ",
       "confirm_title": "ดำเนินการต่อเป็น {{name}} หรือไม่?",
-      "confirm_description": "{{platform}} กำลังเข้าสู่ระบบ LearnHouse ให้คุณในชื่อ {{name}} ดำเนินการต่อเฉพาะเมื่อคุณเพิ่งเปิดจากคอร์สของคุณ",
+      "confirm_description": "{{platform}} กำลังเข้าสู่ระบบ JAK Consult ให้คุณในชื่อ {{name}} ดำเนินการต่อเฉพาะเมื่อคุณเพิ่งเปิดจากคอร์สของคุณ",
       "confirm_button": "ดำเนินการต่อเป็น {{name}}",
       "confirm_platform_fallback": "LMS ของคุณ"
     },
     "link": {
       "error_title": "เราไม่สามารถเชื่อมโยงบัญชีของคุณได้",
       "loading": "กำลังโหลด…",
-      "title": "เชื่อมโยงบัญชี LearnHouse ของคุณ",
-      "description": "{{platform}} ระบุว่าคุณคือ {{email}} และมีบัญชี LearnHouse ที่ใช้อีเมลนี้อยู่แล้ว เข้าสู่ระบบบัญชีนั้นหนึ่งครั้งเพื่อเชื่อมโยงกับ LMS ของคุณ",
+      "title": "เชื่อมโยงบัญชี JAK Consult ของคุณ",
+      "description": "{{platform}} ระบุว่าคุณคือ {{email}} และมีบัญชี JAK Consult ที่ใช้อีเมลนี้อยู่แล้ว เข้าสู่ระบบบัญชีนั้นหนึ่งครั้งเพื่อเชื่อมโยงกับ LMS ของคุณ",
       "signed_in_as": "เข้าสู่ระบบเป็น {{email}}",
       "confirm": "เชื่อมโยงบัญชีและดำเนินการต่อ",
       "sign_in": "เข้าสู่ระบบเพื่อดำเนินการต่อ",
-      "password_label": "รหัสผ่าน LearnHouse ของคุณ เพื่อยืนยันว่าเป็นคุณ"
+      "password_label": "รหัสผ่าน JAK Consult ของคุณ เพื่อยืนยันว่าเป็นคุณ"
     },
     "select": {
       "draft": "ฉบับร่าง",
@@ -19335,7 +19335,7 @@
       "show_activities": "แสดงกิจกรรม",
       "error_title": "เกิดข้อผิดพลาด",
       "loading": "กำลังโหลดคอร์ส…",
-      "deeplink_title": "เพิ่มเนื้อหา LearnHouse",
+      "deeplink_title": "เพิ่มเนื้อหา JAK Consult",
       "bind_title": "เลือกคอร์สสำหรับลิงก์นี้",
       "deeplink_subtitle": "เลือกคอร์ส กิจกรรมหรืองานที่มอบหมายรายการเดียว ชุมชน พอดแคสต์ บอร์ด plays หรือโฟลเดอร์ไลบรารี ผลของคอร์สและงานที่มอบหมายจะถูกส่งไปยังสมุดคะแนนของคุณ",
       "single_item": "LMS นี้เพิ่มได้ครั้งละหนึ่งรายการ รันอีกครั้งเพื่อเพิ่มเพิ่มเติม",
@@ -19379,8 +19379,8 @@
       "connected": "เชื่อมต่อแล้ว",
       "disabled": "ปิดใช้งาน",
       "incomplete": "ไม่สมบูรณ์",
-      "tool_details": "รายละเอียด LearnHouse สำหรับ LMS ของคุณ",
-      "tool_details_help": "ป้อนข้อมูลเหล่านี้ใน LMS ของคุณเมื่อลงทะเบียน LearnHouse เป็นเครื่องมือภายนอก",
+      "tool_details": "รายละเอียด JAK Consult สำหรับ LMS ของคุณ",
+      "tool_details_help": "ป้อนข้อมูลเหล่านี้ใน LMS ของคุณเมื่อลงทะเบียน JAK Consult เป็นเครื่องมือภายนอก",
       "login_url": "Initiate login URL",
       "launch_url": "Launch / redirect URL",
       "deep_linking_url": "Deep linking URL",
@@ -19397,7 +19397,7 @@
       "enabled": "เปิดใช้งาน",
       "grade_sync_toggle": "ส่งความคืบหน้าไปยังสมุดเกรด",
       "roster_sync_toggle": "ซิงก์รายชื่อชั้นเรียนทุกวัน",
-      "instructor_toggle": "ผู้สอนใน LMS ให้คะแนนใน LearnHouse ได้",
+      "instructor_toggle": "ผู้สอนใน LMS ให้คะแนนใน JAK Consult ได้",
       "assignment_columns_toggle": "คอลัมน์สมุดเกรดสำหรับงานที่มอบหมายแต่ละงาน",
       "cohort_groups_toggle": "กลุ่มผู้ใช้สำหรับแต่ละคอร์ส LMS",
       "revoke_on_drop_toggle": "ยกเลิกสิทธิ์เข้าถึงเมื่อมีคนออกจากคอร์ส LMS",
@@ -19410,9 +19410,9 @@
       "save": "บันทึก",
       "saved": "บันทึกแล้ว",
       "placements": "ตำแหน่งที่วาง",
-      "no_links": "ยังไม่มีการเปิดใช้ เพิ่ม LearnHouse ในคอร์สใน LMS ของคุณแล้วเปิดหนึ่งครั้ง",
+      "no_links": "ยังไม่มีการเปิดใช้ เพิ่ม JAK Consult ในคอร์สใน LMS ของคุณแล้วเปิดหนึ่งครั้ง",
       "lms_course": "คอร์ส LMS",
-      "learnhouse_course": "เนื้อหา LearnHouse",
+      "learnhouse_course": "เนื้อหา JAK Consult",
       "learners": "ผู้เรียน",
       "grade_sync": "สมุดเกรด",
       "not_bound": "ยังไม่ได้เชื่อมต่อ",
@@ -19421,10 +19421,10 @@
       "no_grade_service": "LMS ไม่ได้แชร์",
       "changed_in_lms": "เปลี่ยนใน LMS {{count}}",
       "column_errors": "คอลัมน์ผิดพลาด {{count}}",
-      "column_errors_hint": "LMS ปฏิเสธเกรดในบางคอลัมน์ของแต่ละงานที่มอบหมาย ตรวจสอบว่า LMS รับคะแนนสำหรับคอลัมน์ที่ LearnHouse สร้างขึ้น",
-      "changed_in_lms_hint": "ครูเปลี่ยนเกรดเหล่านี้ในสมุดเกรดของ LMS LearnHouse จึงไม่อัปเดตเกรดเหล่านี้อีก คลิกเพื่อเขียนทับด้วยเกรดของ LearnHouse",
-      "overwrite_confirm": "แทนที่เกรดที่ครูเปลี่ยนใน LMS ด้วยเกรดของ LearnHouse หรือไม่?",
-      "kept_by_lms_other": "LMS ยังแสดงเกรดของครูสำหรับผู้เรียน {{count}} คน ลบการแทนที่เกรดในสมุดเกรดของ LMS เพื่อให้แสดงเกรดของ LearnHouse",
+      "column_errors_hint": "LMS ปฏิเสธเกรดในบางคอลัมน์ของแต่ละงานที่มอบหมาย ตรวจสอบว่า LMS รับคะแนนสำหรับคอลัมน์ที่ JAK Consult สร้างขึ้น",
+      "changed_in_lms_hint": "ครูเปลี่ยนเกรดเหล่านี้ในสมุดเกรดของ LMS JAK Consult จึงไม่อัปเดตเกรดเหล่านี้อีก คลิกเพื่อเขียนทับด้วยเกรดของ JAK Consult",
+      "overwrite_confirm": "แทนที่เกรดที่ครูเปลี่ยนใน LMS ด้วยเกรดของ JAK Consult หรือไม่?",
+      "kept_by_lms_other": "LMS ยังแสดงเกรดของครูสำหรับผู้เรียน {{count}} คน ลบการแทนที่เกรดในสมุดเกรดของ LMS เพื่อให้แสดงเกรดของ JAK Consult",
       "not_graded": "ไม่ได้ให้คะแนน",
       "sync_roster": "ซิงก์รายชื่อ",
       "sync_grades": "ซิงก์เกรด",
@@ -19438,7 +19438,7 @@
       "rotated": "ใช้คีย์ลงลายเซ็นใหม่แล้ว",
       "remove_link": "นำตำแหน่งที่วางออก",
       "remove_link_confirm": "ลืมตำแหน่งที่วางนี้หรือไม่? หาก LMS เปิดอีกครั้งจะปรากฏขึ้นใหม่",
-      "kept_by_lms_one": "LMS ยังแสดงคะแนนที่ครูให้สำหรับผู้เรียน {{count}} คน ลบการแทนที่คะแนนในสมุดคะแนนของ LMS เพื่อให้แสดงคะแนนจาก LearnHouse"
+      "kept_by_lms_one": "LMS ยังแสดงคะแนนที่ครูให้สำหรับผู้เรียน {{count}} คน ลบการแทนที่คะแนนในสมุดคะแนนของ LMS เพื่อให้แสดงคะแนนจาก JAK Consult"
     }
   },
   "paths": {
@@ -19909,7 +19909,7 @@
       "password_placeholder": "ป้อนรหัสผ่านของคุณ",
       "signing_in": "กำลังเข้าสู่ระบบ...",
       "sign_in": "เข้าสู่ระบบ",
-      "backoffice_only": "สำหรับทีมแพลตฟอร์ม LearnHouse เท่านั้น"
+      "backoffice_only": "สำหรับทีมแพลตฟอร์ม JAK Consult เท่านั้น"
     },
     "pages": {
       "analytics": "การวิเคราะห์ส่วนกลาง",
@@ -19957,7 +19957,7 @@
     },
     "ee_error": {
       "required_title": "ต้องมีใบอนุญาต Enterprise Edition",
-      "required_desc": "เอนด์พอยต์นี้เป็นส่วนหนึ่งของ LearnHouse Enterprise Edition และไม่พร้อมใช้งานในการติดตั้งนี้",
+      "required_desc": "เอนด์พอยต์นี้เป็นส่วนหนึ่งของ JAK Consult Enterprise Edition และไม่พร้อมใช้งานในการติดตั้งนี้",
       "inactive_title": "ฟีเจอร์ Enterprise ไม่พร้อมใช้งานในขณะนี้",
       "inactive_desc": "การตรวจสอบใบอนุญาต EE ล้มเหลว (<code>{{reason}}</code>) เอนด์พอยต์ <code>/ee/*</code> ทุกตัวส่งกลับ 503 หน้านี้จึงโหลดข้อมูลไม่ได้",
       "what_to_check": "สิ่งที่ควรตรวจสอบ",
@@ -20181,7 +20181,7 @@
     },
     "ee_required": {
       "title": "ต้องมีใบอนุญาต Enterprise Edition",
-      "description": "แดชบอร์ด Backoffice เป็นส่วนหนึ่งของ LearnHouse Enterprise Edition และไม่พร้อมใช้งานในการติดตั้งนี้"
+      "description": "แดชบอร์ด Backoffice เป็นส่วนหนึ่งของ JAK Consult Enterprise Edition และไม่พร้อมใช้งานในการติดตั้งนี้"
     },
     "access_denied": {
       "title": "ปฏิเสธการเข้าถึง",
@@ -20189,7 +20189,7 @@
     },
     "shell": {
       "platform": "Backoffice",
-      "title": "LearnHouse Backoffice",
+      "title": "JAK Consult Backoffice",
       "subtitle": "Backoffice",
       "navigation": "เมนูคอนโซล",
       "open_menu": "เปิดเมนู",
@@ -21355,7 +21355,7 @@
       "permission": "สิทธิ์",
       "allowed": "อนุญาต",
       "not_allowed": "ไม่อนุญาต",
-      "add_desc": "บุคคลนั้นต้องมีบัญชี LearnHouse อยู่แล้ว",
+      "add_desc": "บุคคลนั้นต้องมีบัญชี JAK Consult อยู่แล้ว",
       "identity": "อีเมลหรือชื่อผู้ใช้",
       "identity_hint": "บัญชีที่มีอยู่",
       "note": "บันทึก",
@@ -21404,7 +21404,7 @@
     },
     "system": {
       "title": "ระบบ",
-      "subtitle": "สุขภาพของอินสแตนซ์ LearnHouse นี้และบริการที่พึ่งพา",
+      "subtitle": "สุขภาพของอินสแตนซ์ JAK Consult นี้และบริการที่พึ่งพา",
       "unknown": "ไม่ทราบ",
       "ok": "ปกติ",
       "down": "ล่ม",
@@ -22000,7 +22000,7 @@
       "edited": "แก้ไขเมื่อ {{date}}",
       "edit": "แก้ไข",
       "name": "ชื่อ",
-      "name_placeholder": "ยินดีต้อนรับสู่ LearnHouse",
+      "name_placeholder": "ยินดีต้อนรับสู่ JAK Consult",
       "category_label": "หมวดหมู่",
       "category": {
         "transactional": "ธุรกรรม",
@@ -23321,7 +23321,7 @@
   "error_catalog": {
     "version_mismatch": {
       "title": "แอปเพิ่งอัปเดต",
-      "description": "LearnHouse ออกเวอร์ชันใหม่ขณะที่หน้านี้เปิดอยู่ ทำให้ไม่ตรงกันชั่วขณะ การโหลดใหม่จะดึงเวอร์ชันล่าสุด"
+      "description": "JAK Consult ออกเวอร์ชันใหม่ขณะที่หน้านี้เปิดอยู่ ทำให้ไม่ตรงกันชั่วขณะ การโหลดใหม่จะดึงเวอร์ชันล่าสุด"
     },
     "chunk_load": {
       "title": "บางส่วนของหน้าไม่โหลด",
@@ -23438,7 +23438,7 @@
         "url": "ลิงก์การบันทึก",
         "action_items": "รายการที่ต้องดำเนินการ",
         "transcribed": "ข้อความถอดเสียงพร้อมแล้ว",
-        "empty_description": "อัปโหลดการบันทึกหรือวางลิงก์ เพิ่มข้อความถอดเสียง แล้ว LearnHouse จะเขียนสรุปให้",
+        "empty_description": "อัปโหลดการบันทึกหรือวางลิงก์ เพิ่มข้อความถอดเสียง แล้ว JAK Consult จะเขียนสรุปให้",
         "empty_title": "ยังไม่มีการบันทึก",
         "in_course": "อยู่ในคอร์ส",
         "transcript_optional": "ข้อความถอดเสียง (ไม่บังคับ)",
@@ -23558,7 +23558,7 @@
         "make_default": "ตั้งเป็นค่าเริ่มต้น",
         "use_own_app": "ใช้แอปของคุณเอง",
         "client_id": "Client ID",
-        "meet_description": "มีในตัว โฮสต์โดย LearnHouse",
+        "meet_description": "มีในตัว โฮสต์โดย JAK Consult",
         "default": "ค่าเริ่มต้น",
         "defaults_title": "ค่าเริ่มต้น",
         "reminders_description": "อีเมลจะส่งถึงผู้ที่ตอบรับและผู้จัด",
@@ -23738,9 +23738,9 @@
       "where": "ที่ไหน",
       "repeat_monthly": "ทุกเดือน",
       "provider": "เครื่องมือประชุม",
-      "provider_connected_hint": "LearnHouse สร้างการประชุม {{provider}} ด้วยบัญชี {{account}}",
+      "provider_connected_hint": "JAK Consult สร้างการประชุม {{provider}} ด้วยบัญชี {{account}}",
       "attendance_completion_hint": "ทำเครื่องหมายว่ากิจกรรมในคอร์สเสร็จสิ้นเมื่อผู้เรียนอยู่ร่วมนานพอ",
-      "provider_embedded_hint": "ทำงานภายใน LearnHouse ไม่ต้องมีบัญชีอื่นเพิ่ม",
+      "provider_embedded_hint": "ทำงานภายใน JAK Consult ไม่ต้องมีบัญชีอื่นเพิ่ม",
       "waiting_room": "ห้องรอ",
       "no_board": "ไม่มีบอร์ด",
       "provider_link_hint": "วางลิงก์ {{provider}} ของคุณ แชต ถาม-ตอบ โพล และการเข้าร่วมยังทำงานที่นี่เหมือนเดิม",
@@ -23908,7 +23908,7 @@
       "recording_started": "กำลังบันทึก ทุกคนในการโทรมองเห็นได้",
       "stop_recording": "หยุดบันทึก",
       "remove": "นำออกจากการโทร",
-      "unavailable_body": "แชต ถาม-ตอบ และโพลใช้งานได้ตามปกติ โปรดขอให้ผู้ดูแลระบบตั้งค่า LearnHouse Meet",
+      "unavailable_body": "แชต ถาม-ตอบ และโพลใช้งานได้ตามปกติ โปรดขอให้ผู้ดูแลระบบตั้งค่า JAK Consult Meet",
       "view_only_title": "การโทรถูกปิดขณะดูในฐานะผู้อื่น",
       "view_only_body": "คุณกำลังดูห้องนี้ในฐานะสมาชิกคนอื่นในโหมดอ่านอย่างเดียว จึงเข้าร่วมการโทรในนามของเขาไม่ได้ จบเซสชันนั้นเพื่อเข้าร่วมในนามของคุณเอง",
       "media_blocked_body": "เบราว์เซอร์ของคุณเชื่อมต่อเซิร์ฟเวอร์การโทรได้ แต่เสียงและวิดีโอส่งผ่านไม่ได้ ไฟร์วอลล์หรือ VPN อาจบล็อกการโทรอยู่ ลองใช้เครือข่ายอื่นแล้วลองอีกครั้ง แชท ถามตอบ และโพลยังใช้งานได้",
@@ -23954,7 +23954,7 @@
       "recordings": "การบันทึก",
       "cancelled_body": "เซสชันนี้ถูกผู้จัดยกเลิก",
       "who": "ใครเข้าร่วมได้",
-      "in_learnhouse": "{{provider}} ภายใน LearnHouse",
+      "in_learnhouse": "{{provider}} ภายใน JAK Consult",
       "sign_in_to_join": "เข้าสู่ระบบเพื่อตอบรับและเข้าร่วม",
       "in_the_room": "ในห้อง",
       "waiting_body": "ถึงเวลาแล้ว ผู้จัดยังไม่ได้เริ่ม เข้าห้องรอไว้แล้วคุณจะได้เข้าห้อง",
@@ -24000,7 +24000,7 @@
         "submit_series": "กำหนดเวลา {{count}} เซสชัน",
         "title": "กำหนดเวลาเซสชันสด",
         "submit": "กำหนดเวลาเซสชัน",
-        "description": "จัดคลาส ชั่วโมงให้คำปรึกษา หรือกิจกรรมแบบสดภายใน LearnHouse"
+        "description": "จัดคลาส ชั่วโมงให้คำปรึกษา หรือกิจกรรมแบบสดภายใน JAK Consult"
       }
     },
     "course_modal": {
@@ -24366,7 +24366,7 @@
   },
   "ai_brand": {
     "badge": "AI",
-    "mark_alt": "LearnHouse AI",
+    "mark_alt": "JAK Consult AI",
     "thinking": "AI กำลังคิด…"
   },
   "learner": {
@@ -24828,8 +24828,8 @@
     "revoke_hint": "คุณยกเลิกการเชื่อมต่อแอปได้ทุกเมื่อจากบัญชี > แอป AI",
     "signed_in_as": "ลงชื่อเข้าใช้ในชื่อ {{user}}",
     "the_org": "องค์กร",
-    "title": "{{client}} ต้องการเชื่อมต่อกับ LearnHouse",
-    "unverified": "LearnHouse ยังไม่ได้ตรวจสอบแอปนี้ ดำเนินการต่อเฉพาะเมื่อคุณเป็นผู้เริ่มการเชื่อมต่อนี้เอง"
+    "title": "{{client}} ต้องการเชื่อมต่อกับ JAK Consult",
+    "unverified": "JAK Consult ยังไม่ได้ตรวจสอบแอปนี้ ดำเนินการต่อเฉพาะเมื่อคุณเป็นผู้เริ่มการเชื่อมต่อนี้เอง"
   },
   "public_boards": {
     "empty_description": "บอร์ดคือไวต์บอร์ดที่ใช้ร่วมกัน ซึ่งผู้คนวางแผน ร่างภาพ และทำงานด้วยกันแบบเรียลไทม์ บอร์ดสาธารณะจะแสดงที่นี่",
@@ -24935,7 +24935,7 @@
       "cost_per_attempt_other": "~{{count}} เครดิตต่อการลองของผู้เรียนหนึ่งครั้ง",
       "goal": "เป้าหมายของผู้เรียน",
       "goal_hint": "สิ่งที่ต้องทำให้สำเร็จในแชต",
-      "graded_by": "ตรวจโดย LearnHouse AI",
+      "graded_by": "ตรวจโดย JAK Consult AI",
       "key_point_placeholder": "ประเด็นที่ผู้เรียนควรกล่าวถึง",
       "key_points": "ประเด็นสำคัญ",
       "key_points_hint": "สิ่งที่คำอธิบายต้องครอบคลุม (1-8)",
@@ -25573,7 +25573,7 @@
       "ai_desc": "ความช่วยเหลือเพิ่มเติมจาก AI การใช้แต่ละครั้งจะหักเครดิต AI ขององค์กร",
       "ai_hints": "อธิบายข้อที่ฉันพลาด",
       "ai_hints_desc": "หลังตอบผิด ผู้เรียนถาม AI ได้ว่าผิดเพราะอะไร",
-      "ai_title": "LearnHouse AI",
+      "ai_title": "JAK Consult AI",
       "challenge": "ความท้าทายจับเวลา",
       "challenge_desc": "เล่นทั้ง play แข่งกับเวลา",
       "combo": "ตัวคูณคอมโบ",
@@ -25656,7 +25656,7 @@
       "step_types": "ประเภทขั้นตอน",
       "step_types_count_one": "{{count}} ประเภท",
       "step_types_count_other": "{{count}} ประเภท",
-      "subtitle": "LearnHouse AI เขียนขั้นตอนให้ และคุณแก้ไขได้ก่อนบันทึก",
+      "subtitle": "JAK Consult AI เขียนขั้นตอนให้ และคุณแก้ไขได้ก่อนบันทึก",
       "tab_adjust": "ปรับ",
       "tab_append": "เพิ่มขั้นตอน",
       "tab_new": "play ใหม่",
@@ -25796,8 +25796,8 @@
         "explaining": "กำลังอธิบาย…",
         "feedback_above": "ดูฟีดแบ็กจาก AI ด้านบน",
         "goal": "เป้าหมายของคุณ",
-        "graded_by": "LearnHouse AI",
-        "graded_note": "ตรวจโดย LearnHouse AI",
+        "graded_by": "JAK Consult AI",
+        "graded_note": "ตรวจโดย JAK Consult AI",
         "grading": "กำลังตรวจ…",
         "key_points": "ประเด็นสำคัญ",
         "message_placeholder": "พิมพ์ข้อความของคุณ…",
@@ -25808,7 +25808,7 @@
         "open_answer": "ตอบด้วยคำพูดของคุณเอง",
         "passed": "ผ่าน",
         "persona": "ตัวละคร",
-        "played_by_ai": "เล่นโดย LearnHouse AI",
+        "played_by_ai": "เล่นโดย JAK Consult AI",
         "point_covered": "กล่าวถึงแล้ว",
         "point_missed": "ขาดไป",
         "reason_anonymous": "ลงชื่อเข้าใช้เพื่อรับฟีดแบ็กจาก AI ในขั้นตอนนี้",
@@ -26178,8 +26178,8 @@
       "word_bank_source": "เขียนสูตรหาพื้นที่วงกลม"
     },
     "step_groups": {
-      "ai": "LearnHouse AI",
-      "ai_desc": "คำตอบปลายเปิดที่ LearnHouse AI ตรวจแบบสด ผู้เรียนแต่ละครั้งใช้เครดิต AI ขององค์กร",
+      "ai": "JAK Consult AI",
+      "ai_desc": "คำตอบปลายเปิดที่ JAK Consult AI ตรวจแบบสด ผู้เรียนแต่ละครั้งใช้เครดิต AI ขององค์กร",
       "apply": "นำไปใช้",
       "apply_desc": "ใช้สิ่งที่เรียนในสถานการณ์จริง",
       "check": "ตรวจความเข้าใจ",
@@ -26506,7 +26506,7 @@
   "play_activity": {
     "type_label": "Play",
     "type_description": "Play แบบทีละขั้นตอนจาก Plays ของคุณ ผ่านแล้วถือว่าเรียนจบ",
-    "needs_enterprise": "กิจกรรมนี้ต้องใช้ LearnHouse Enterprise",
+    "needs_enterprise": "กิจกรรมนี้ต้องใช้ JAK Consult Enterprise",
     "preview": "Play แบบทีละขั้นตอน (เปิดเพื่อเล่น)",
     "step_count_one": "{{count}} ขั้นตอน",
     "step_count_other": "{{count}} ขั้นตอน",
@@ -27912,7 +27912,7 @@
         },
         "okta": {
           "name": "Okta",
-          "s1": "ใน Okta Admin Console ให้เปิดแอป LearnHouse ของคุณ (หรือสร้าง app integration) และเปิดใช้ SCIM provisioning ที่ General → App Settings",
+          "s1": "ใน Okta Admin Console ให้เปิดแอป JAK Consult ของคุณ (หรือสร้าง app integration) และเปิดใช้ SCIM provisioning ที่ General → App Settings",
           "s2": "เปิด Provisioning → Integration แล้ววาง SCIM connector base URL",
           "s3": "ตั้งค่าฟิลด์ unique identifier สำหรับผู้ใช้เป็น userName",
           "s4": "เปิด Push New Users, Push Profile Updates และ Push Groups",
@@ -27939,7 +27939,7 @@
           "name": "JumpCloud · OneLogin",
           "s1": "JumpCloud: ใน SSO Applications ให้เปิดแท็บ Identity Management ของแอป (หรือเพิ่มแอป SCIM แบบกำหนดเอง) วาง base URL และโทเค็นเป็นโทเค็น Bearer ทดสอบ แล้วเปิดใช้งาน",
           "s2": "OneLogin: เพิ่มแอป SCIM Provisioner with SAML (SCIM v2 Enterprise) ตั้งค่า SCIM Base URL และ SCIM Bearer Token แล้วเปิดใช้ provisioning",
-          "s3": "ทั้งสองระบบส่งอีเมลเป็น userName โดยค่าเริ่มต้น กลุ่มจะซิงก์ไปยังกลุ่มผู้ใช้ของ LearnHouse",
+          "s3": "ทั้งสองระบบส่งอีเมลเป็น userName โดยค่าเริ่มต้น กลุ่มจะซิงก์ไปยังกลุ่มผู้ใช้ของ JAK Consult",
           "s4": "ไคลเอนต์ SCIM 2.0 ใดก็ใช้ได้: รองรับ filter บน userName, emails.value และ externalId รวมถึง PATCH และ PUT"
         }
       },
@@ -27949,9 +27949,9 @@
         "default_role_hint": "กฎของกลุ่มด้านล่างสามารถกำหนดบทบาทที่ต่างออกไปได้",
         "default_role_default": "ค่าเริ่มต้น (สมาชิก)",
         "link_existing": "เชื่อมโยงบัญชีที่มีอยู่",
-        "link_existing_hint": "เมื่อมีคนที่มีบัญชี LearnHouse อีเมลเดียวกันอยู่แล้ว ให้เพิ่มเข้าองค์กรแทนการปฏิเสธ",
+        "link_existing_hint": "เมื่อมีคนที่มีบัญชี JAK Consult อีเมลเดียวกันอยู่แล้ว ให้เพิ่มเข้าองค์กรแทนการปฏิเสธ",
         "deprovision": "เมื่อมีคนถูกปิดใช้งานหรือนำออก",
-        "deprovision_hint": "บัญชี LearnHouse ของพวกเขาจะไม่ถูกลบ มีเพียงสิทธิ์เข้าถึงองค์กรนี้เท่านั้นที่เปลี่ยน",
+        "deprovision_hint": "บัญชี JAK Consult ของพวกเขาจะไม่ถูกลบ มีเพียงสิทธิ์เข้าถึงองค์กรนี้เท่านั้นที่เปลี่ยน",
         "deactivate": "ปิดใช้งาน",
         "deactivate_hint": "เพิกถอนสิทธิ์ แต่เก็บโปรไฟล์และประวัติการอบรมไว้ การเปิดใช้งานอีกครั้งจะคืนบทบาทและกลุ่มของพวกเขา",
         "remove": "นำออก",
@@ -29349,7 +29349,7 @@
         "reason": "เหตุผล",
         "added_on": "เพิ่มเมื่อ",
         "global": "แพลตฟอร์ม",
-        "global_hint": "ถูกบล็อกในทุกองค์กรบน LearnHouse หลังอีเมลตีกลับถาวรหรือการร้องเรียน ไม่สามารถนำออกได้ที่นี่",
+        "global_hint": "ถูกบล็อกในทุกองค์กรบน JAK Consult หลังอีเมลตีกลับถาวรหรือการร้องเรียน ไม่สามารถนำออกได้ที่นี่",
         "remove": "นำออก",
         "remove_title": "นำออกจากรายชื่อระงับส่งหรือไม่",
         "remove_message": "{{email}} จะได้รับจดหมายข่าวอีกครั้งหากยังติดตามอยู่",
@@ -29677,8 +29677,8 @@
       "provider": {
         "title": "ผู้ให้บริการอีเมล",
         "description": "ผู้ที่ส่งอีเมลของคุณ",
-        "not_allowed": "แพ็กเกจของคุณส่งผ่านแพลตฟอร์ม LearnHouse ซึ่งจัดการการวอร์มอัป อีเมลตีกลับ และการร้องเรียนให้คุณ การใช้ผู้ให้บริการของคุณเองไม่พร้อมใช้งานบนแพลตฟอร์มนี้",
-        "platform": "LearnHouse",
+        "not_allowed": "แพ็กเกจของคุณส่งผ่านแพลตฟอร์ม JAK Consult ซึ่งจัดการการวอร์มอัป อีเมลตีกลับ และการร้องเรียนให้คุณ การใช้ผู้ให้บริการของคุณเองไม่พร้อมใช้งานบนแพลตฟอร์มนี้",
+        "platform": "JAK Consult",
         "platform_hint": "จัดการการส่งให้ ไม่ต้องตั้งค่าใดๆ",
         "smtp": "เซิร์ฟเวอร์ SMTP ของคุณ",
         "smtp_hint": "ผู้ให้บริการใดก็ได้ที่รองรับ SMTP",
@@ -29717,7 +29717,7 @@
         "recipients_one": "ผู้รับ {{formatted}} คน",
         "recipients_other": "ผู้รับ {{formatted}} คน",
         "review_hint": "แคมเปญที่ใหญ่กว่านี้จะได้รับการตรวจสอบสั้นๆ โดยเจ้าหน้าที่ ซึ่งช่วยป้องกันไม่ให้ความผิดพลาดทำลายชื่อเสียงของคุณ",
-        "footer": "ขีดจำกัดเหล่านี้ปกป้องชื่อเสียงของทุกคนที่ส่งผ่าน LearnHouse และจะเพิ่มขึ้นโดยอัตโนมัติเมื่ออัตราตีกลับและอัตราร้องเรียนของคุณยังคงต่ำ"
+        "footer": "ขีดจำกัดเหล่านี้ปกป้องชื่อเสียงของทุกคนที่ส่งผ่าน JAK Consult และจะเพิ่มขึ้นโดยอัตโนมัติเมื่ออัตราตีกลับและอัตราร้องเรียนของคุณยังคงต่ำ"
       },
       "bimi": {
         "title": "โลโก้ในกล่องจดหมาย (BIMI)",
@@ -30446,12 +30446,12 @@
       }
     },
     "reasons": {
-      "review_threshold": "ผู้รับ {{count}} คนเกินจำนวน {{threshold}} คนที่ผู้ส่งรายใหม่ส่งได้ก่อนทีม LearnHouse ตรวจสอบ",
+      "review_threshold": "ผู้รับ {{count}} คนเกินจำนวน {{threshold}} คนที่ผู้ส่งรายใหม่ส่งได้ก่อนทีม JAK Consult ตรวจสอบ",
       "volume_spike": "ระงับไว้เพื่อตรวจสอบ: {{count}} อีเมลเพิ่มขึ้นอย่างกะทันหันจากปริมาณปกติของคุณ",
       "campaign_bounces": "{{bounced}} จาก {{sent}} อีเมลแรกตีกลับ รายชื่อจึงดูเหมือนล้าสมัย",
       "bounce_rate": "อัตราตีกลับ {{rate}}% ใน {{days}} วันที่ผ่านมา (ขีดจำกัด {{limit}}%)",
       "complaint_rate": "อัตราร้องเรียนสแปม {{rate}}% ใน {{days}} วันที่ผ่านมา (ขีดจำกัด {{limit}}%)",
-      "suspended": "ถูกระงับโดยทีม LearnHouse: {{reason}}"
+      "suspended": "ถูกระงับโดยทีม JAK Consult: {{reason}}"
     },
     "sender": {
       "custom": "ชื่อของคุณเอง",
@@ -30937,7 +30937,7 @@
     "history": {
       "empty": "ยังไม่มีอะไรเกิดขึ้นในกลุ่มนี้",
       "via": {
-        "system": "LearnHouse",
+        "system": "JAK Consult",
         "rules": "กฎ",
         "schedule": "การกำหนดเวลา",
         "expiry": "วันสิ้นสุด",
@@ -31149,7 +31149,7 @@
     "reconnect": "เชื่อมต่อใหม่",
     "manage": "จัดการ",
     "finish_setup": "ตั้งค่าให้เสร็จ",
-    "footnote": "LearnHouse ส่งเฉพาะฟิลด์ที่คุณจับคู่ไว้ และจะส่งหลังจากคุณตรวจสอบข้อมูลที่จะแชร์แล้วเท่านั้น",
+    "footnote": "JAK Consult ส่งเฉพาะฟิลด์ที่คุณจับคู่ไว้ และจะส่งหลังจากคุณตรวจสอบข้อมูลที่จะแชร์แล้วเท่านั้น",
     "load_error": "โหลดการเชื่อมต่อไม่ได้",
     "retry": "ลองอีกครั้ง",
     "loading": "กำลังโหลด…",
@@ -31170,7 +31170,7 @@
     },
     "environment": {
       "title": "Salesforce org ไหน",
-      "description": "ขั้นต่อไปคุณจะเข้าสู่ระบบ Salesforce และอนุมัติสิทธิ์เข้าถึงให้ LearnHouse",
+      "description": "ขั้นต่อไปคุณจะเข้าสู่ระบบ Salesforce และอนุมัติสิทธิ์เข้าถึงให้ JAK Consult",
       "production": "ใช้งานจริง",
       "production_hint": "org ที่ใช้งานจริงของคุณ (login.salesforce.com)",
       "sandbox": "Sandbox",
@@ -31204,15 +31204,15 @@
     "disconnect": {
       "button": "ยกเลิกการเชื่อมต่อ",
       "title": "ยกเลิกการเชื่อมต่อ {{provider}} หรือไม่",
-      "message": "LearnHouse จะหยุดซิงก์ เพิกถอนสิทธิ์เข้าถึงของตัวเอง และลืมว่าสร้างระเบียนใดไว้บ้าง ผู้ติดต่อที่อยู่ใน {{provider}} แล้วจะยังคงอยู่ที่นั่น",
+      "message": "JAK Consult จะหยุดซิงก์ เพิกถอนสิทธิ์เข้าถึงของตัวเอง และลืมว่าสร้างระเบียนใดไว้บ้าง ผู้ติดต่อที่อยู่ใน {{provider}} แล้วจะยังคงอยู่ที่นั่น",
       "confirm": "ยกเลิกการเชื่อมต่อ"
     },
     "broken": {
       "title": "การเชื่อมต่อต้องได้รับการตรวจสอบ",
-      "description": "LearnHouse เข้าถึง CRM ของคุณไม่ได้อีกต่อไป โปรดเชื่อมต่อใหม่จากหน้าการเชื่อมต่อ"
+      "description": "JAK Consult เข้าถึง CRM ของคุณไม่ได้อีกต่อไป โปรดเชื่อมต่อใหม่จากหน้าการเชื่อมต่อ"
     },
     "consent": {
-      "title": "ตรวจสอบข้อมูลที่ LearnHouse แชร์กับ {{provider}}",
+      "title": "ตรวจสอบข้อมูลที่ JAK Consult แชร์กับ {{provider}}",
       "intro": "ยังไม่มีการส่งข้อมูลใด ๆ เมื่อคุณยอมรับ ข้อมูลสมาชิกจะเริ่มซิงก์ไปยัง {{account}}",
       "fields_title": "ฟิลด์ของสมาชิก",
       "fields_hint": "ส่งเฉพาะฟิลด์ที่จับคู่ไว้เหล่านี้ คุณเปลี่ยนการจับคู่ได้ทุกเมื่อ",
@@ -31274,7 +31274,7 @@
     },
     "mapping": {
       "title": "การจับคู่ฟิลด์",
-      "description": "เลือกว่าฟิลด์ใดของ LearnHouse จะส่งไปยัง {{provider}} และฟิลด์ใดบ้างที่จะส่งกลับมา",
+      "description": "เลือกว่าฟิลด์ใดของ JAK Consult จะส่งไปยัง {{provider}} และฟิลด์ใดบ้างที่จะส่งกลับมา",
       "preset": "พรีเซ็ตการจับคู่",
       "presets": {
         "recommended": "แนะนำ",
@@ -31282,7 +31282,7 @@
         "basic": "พื้นฐานเท่านั้น",
         "custom": "กำหนดเอง"
       },
-      "learnhouse_field": "ฟิลด์ LearnHouse",
+      "learnhouse_field": "ฟิลด์ JAK Consult",
       "direction": "ทิศทาง",
       "crm_field": "ฟิลด์ {{provider}}",
       "on": "เปิด",
@@ -31295,7 +31295,7 @@
       "remove": "ลบฟิลด์",
       "saved": "บันทึกการจับคู่แล้ว",
       "preset_applied": "ใช้พรีเซ็ตแล้ว",
-      "only_mapped": "เฉพาะฟิลด์ที่จับคู่ไว้เท่านั้นที่ออกจาก LearnHouse ฟิลด์ที่มาจาก CRM ใช้กรอกได้เฉพาะข้อมูลบุคลากรและคำตอบการสมัครขององค์กรนี้",
+      "only_mapped": "เฉพาะฟิลด์ที่จับคู่ไว้เท่านั้นที่ออกจาก JAK Consult ฟิลด์ที่มาจาก CRM ใช้กรอกได้เฉพาะข้อมูลบุคลากรและคำตอบการสมัครขององค์กรนี้",
       "groups": {
         "standard": "สมาชิก",
         "people": "ข้อมูลบุคลากร",
@@ -31304,15 +31304,15 @@
       },
       "create_title_one": "ฟิลด์ที่แนะนำ {{count}} ฟิลด์ยังไม่มีใน CRM ของคุณ",
       "create_title_other": "ฟิลด์ที่แนะนำ {{count}} ฟิลด์ยังไม่มีใน CRM ของคุณ",
-      "create_hint_hubspot": "LearnHouse เพิ่มฟิลด์เหล่านี้ลงในกลุ่มพร็อพเพอร์ตี้ \"LearnHouse\" ได้",
-      "create_hint_salesforce": "LearnHouse เพิ่มฟิลด์เหล่านี้เป็นฟิลด์กำหนดเองบน Contact ได้ โดยผู้ใช้ที่เชื่อมต่อจะมองเห็น",
+      "create_hint_hubspot": "JAK Consult เพิ่มฟิลด์เหล่านี้ลงในกลุ่มพร็อพเพอร์ตี้ \"JAK Consult\" ได้",
+      "create_hint_salesforce": "JAK Consult เพิ่มฟิลด์เหล่านี้เป็นฟิลด์กำหนดเองบน Contact ได้ โดยผู้ใช้ที่เชื่อมต่อจะมองเห็น",
       "create_button": "สร้างฟิลด์",
       "create_confirm_title": "เพิ่มฟิลด์ลงใน {{provider}} หรือไม่",
-      "create_confirm_message": "LearnHouse จะสร้างฟิลด์เหล่านี้ใน {{provider}} ฟิลด์เหล่านี้เก็บเฉพาะข้อมูลการเรียนรู้ และลบออกจาก {{provider}} ภายหลังได้",
+      "create_confirm_message": "JAK Consult จะสร้างฟิลด์เหล่านี้ใน {{provider}} ฟิลด์เหล่านี้เก็บเฉพาะข้อมูลการเรียนรู้ และลบออกจาก {{provider}} ภายหลังได้",
       "created": "สร้างฟิลด์แล้ว"
     },
     "sources": {
-      "learnhouse_id": "LearnHouse ID",
+      "learnhouse_id": "JAK Consult ID",
       "first_name": "ชื่อ",
       "last_name": "นามสกุล",
       "username": "ชื่อผู้ใช้",
@@ -31369,8 +31369,8 @@
     },
     "companies": {
       "title": "บริษัท",
-      "description_hubspot": "บริษัทใน LearnHouse จะกลายเป็นบริษัทใน HubSpot พร้อมเชื่อมโยงสมาชิกของบริษัท",
-      "description_salesforce": "บริษัทใน LearnHouse จะกลายเป็นบัญชีใน Salesforce พร้อมแนบสมาชิกเป็นผู้ติดต่อ",
+      "description_hubspot": "บริษัทใน JAK Consult จะกลายเป็นบริษัทใน HubSpot พร้อมเชื่อมโยงสมาชิกของบริษัท",
+      "description_salesforce": "บริษัทใน JAK Consult จะกลายเป็นบัญชีใน Salesforce พร้อมแนบสมาชิกเป็นผู้ติดต่อ",
       "sync": "ซิงก์บริษัท",
       "sync_hint": "ชื่อ เว็บไซต์ และจำนวนสมาชิก สมาชิกจะเชื่อมโยงกับระเบียนบริษัท"
     },
@@ -31390,8 +31390,8 @@
     },
     "rules": {
       "title": "จาก CRM",
-      "description_hubspot": "เมื่อผู้ติดต่อเข้าร่วมรายการใน HubSpot หรือถึงขั้นตอนวงจรชีวิตหนึ่ง LearnHouse สามารถเชิญ เพิ่มเข้ากลุ่ม และลงทะเบียนเรียนให้ได้",
-      "description_salesforce": "เมื่อผู้ติดต่อเข้าร่วมแคมเปญหรือฟิลด์มีค่าที่กำหนด LearnHouse สามารถเชิญ เพิ่มเข้ากลุ่ม และลงทะเบียนเรียนให้ได้",
+      "description_hubspot": "เมื่อผู้ติดต่อเข้าร่วมรายการใน HubSpot หรือถึงขั้นตอนวงจรชีวิตหนึ่ง JAK Consult สามารถเชิญ เพิ่มเข้ากลุ่ม และลงทะเบียนเรียนให้ได้",
+      "description_salesforce": "เมื่อผู้ติดต่อเข้าร่วมแคมเปญหรือฟิลด์มีค่าที่กำหนด JAK Consult สามารถเชิญ เพิ่มเข้ากลุ่ม และลงทะเบียนเรียนให้ได้",
       "new": "กฎใหม่",
       "new_title": "กฎใหม่",
       "edit_title": "แก้ไขกฎ",
@@ -31504,23 +31504,23 @@
     },
     "inbound_url": {
       "title": "URL ขาเข้า",
-      "hubspot": "HubSpot ส่งการเปลี่ยนแปลงมาที่นี่ บน LearnHouse Cloud ระบบตั้งค่าไว้ให้แล้ว หากใช้แอปของคุณเอง ให้เพิ่ม URL นี้เป็น webhook URL ของแอป และสมัครรับการเปลี่ยนแปลงพร็อพเพอร์ตี้ของผู้ติดต่อ",
+      "hubspot": "HubSpot ส่งการเปลี่ยนแปลงมาที่นี่ บน JAK Consult Cloud ระบบตั้งค่าไว้ให้แล้ว หากใช้แอปของคุณเอง ให้เพิ่ม URL นี้เป็น webhook URL ของแอป และสมัครรับการเปลี่ยนแปลงพร็อพเพอร์ตี้ของผู้ติดต่อ",
       "salesforce": "ใน Salesforce ให้สร้าง outbound message บน Contact หรือ Campaign Member โดยใช้ URL ปลายทางนี้ แล้วเพิ่มลงใน flow หรือ workflow rule เก็บ URL นี้เป็นความลับ"
     },
     "connection": {
       "title": "การเชื่อมต่อ",
-      "description": "บัญชี CRM ที่ LearnHouse ซิงก์ด้วย",
+      "description": "บัญชี CRM ที่ JAK Consult ซิงก์ด้วย",
       "connected_at": "เชื่อมต่อเมื่อ",
       "app": "แอป",
       "own_app": "แอปของคุณเอง",
-      "platform_app": "แอป LearnHouse",
+      "platform_app": "แอป JAK Consult",
       "consent": "ให้ความยินยอมเมื่อ"
     },
     "error_generic": "เกิดข้อผิดพลาด โปรดลองอีกครั้ง"
   },
   "demo_instance": {
     "access": {
-      "eyebrow": "เดโม LearnHouse ของคุณ",
+      "eyebrow": "เดโม JAK Consult ของคุณ",
       "welcome": "ยินดีต้อนรับ",
       "welcome_name": "ยินดีต้อนรับ {{name}}",
       "ready": "เดโมส่วนตัวของคุณพร้อมแล้ว",
@@ -31530,7 +31530,7 @@
       "open_until_days": "เปิดถึง {{date}} · เหลืออีก (วัน): {{count}}",
       "enter": "เข้าสู่เดโมของคุณ",
       "no_password": "ไม่ต้องใช้รหัสผ่าน ลิงก์นี้สำหรับคุณเท่านั้น",
-      "footer": "ขับเคลื่อนโดย LearnHouse",
+      "footer": "ขับเคลื่อนโดย JAK Consult",
       "refused_title": "ไม่สามารถใช้ลิงก์นี้ได้",
       "ask_owner": "ขอลิงก์ใหม่จากผู้ที่ส่งให้คุณ",
       "refused_invalid": "ลิงก์เดโมนี้ไม่ถูกต้อง",
@@ -31544,8 +31544,8 @@
     "ended": {
       "title": "เดโมนี้สิ้นสุดแล้ว",
       "still_open": "เดโมนี้ยังเปิดอยู่",
-      "body": "ขอบคุณที่ลองใช้ LearnHouse ตอนนี้เดโมของคุณปิดแล้ว",
-      "body_company": "ขอบคุณที่ลองใช้ LearnHouse กับ {{company}} ตอนนี้เดโมของคุณปิดแล้ว",
+      "body": "ขอบคุณที่ลองใช้ JAK Consult ตอนนี้เดโมของคุณปิดแล้ว",
+      "body_company": "ขอบคุณที่ลองใช้ JAK Consult กับ {{company}} ตอนนี้เดโมของคุณปิดแล้ว",
       "next": "อยากใช้ต่อไหม เราขยายเวลาให้ได้ หรือตั้งค่าแพลตฟอร์มของคุณเอง",
       "back": "กลับไปที่เดโม",
       "owner": "ผู้ติดต่อของคุณ: {{name}}"
@@ -31700,7 +31700,7 @@
     },
     "push": {
       "title": "การแจ้งเตือนแบบพุช",
-      "description": "ส่งการแจ้งเตือนไปยังแอป LearnHouse บนโทรศัพท์ของคุณ"
+      "description": "ส่งการแจ้งเตือนไปยังแอป JAK Consult บนโทรศัพท์ของคุณ"
     },
     "categories": {
       "messages": "ข้อความ",
@@ -32126,7 +32126,7 @@
     "entering": "กำลังเปิด {{org}}…",
     "entry_failed": "เริ่มการสวมสิทธิ์ไม่สำเร็จ",
     "no_access_title": "คุณไม่มีสิทธิ์เข้าถึง {{org}}",
-    "no_access_desc": "ขอสิทธิ์การสวมสิทธิ์จากผู้ดูแล LearnHouse",
+    "no_access_desc": "ขอสิทธิ์การสวมสิทธิ์จากผู้ดูแล JAK Consult",
     "back_to_console": "กลับไปที่ Backoffice",
     "retry": "ลองอีกครั้ง",
     "refused_private": "ข้อความส่วนตัวของผู้เรียนยังคงเป็นส่วนตัว แม้คุณจะดูในฐานะผู้เรียน",
@@ -32141,13 +32141,13 @@
     "entry_error_org": "ไม่พบองค์กรนี้",
     "entry_error_no_members": "องค์กรนี้ไม่มีสมาชิกให้สวมบทบาท ให้ดูตัวอย่างบทบาทจาก Backoffice แทน",
     "entry_error_staff": "ไม่สามารถสวมบทบาทเป็นเจ้าหน้าที่แพลตฟอร์มได้",
-    "entry_error_link": "หน้านี้ถูกเปิดจากลิงก์ภายนอก LearnHouse คลิกลองอีกครั้งเพื่อสวมบทบาทในองค์กรนี้"
+    "entry_error_link": "หน้านี้ถูกเปิดจากลิงก์ภายนอก JAK Consult คลิกลองอีกครั้งเพื่อสวมบทบาทในองค์กรนี้"
   },
   "mobile_app": {
     "title": "ดาวน์โหลดแอปมือถือ",
     "heading": "เรียนบนโทรศัพท์ของคุณ",
-    "body": "เปิดแอป LearnHouse แล้วสแกนโค้ดนี้เพื่อเชื่อมต่อกับโรงเรียนนี้",
-    "qr_alt": "คิวอาร์โค้ดสำหรับเปิดโรงเรียนนี้ในแอป LearnHouse",
+    "body": "เปิดแอป JAK Consult แล้วสแกนโค้ดนี้เพื่อเชื่อมต่อกับโรงเรียนนี้",
+    "qr_alt": "คิวอาร์โค้ดสำหรับเปิดโรงเรียนนี้ในแอป JAK Consult",
     "qr_actions": "คลิกขวาเพื่อบันทึกหรือคัดลอกคิวอาร์โค้ด",
     "copy_image": "คัดลอกรูปภาพ",
     "download_png": "ดาวน์โหลด PNG",
@@ -32160,8 +32160,8 @@
   "license": {
     "locked": {
       "title": "แพลตฟอร์มนี้ไม่พร้อมใช้งาน",
-      "description": "ใบอนุญาต LearnHouse ของแพลตฟอร์มหมดอายุแล้ว แพลตฟอร์มจึงหยุดชั่วคราว",
-      "admin_hint": "ผู้ดูแลระบบ: โปรดติดต่อ LearnHouse เพื่อกู้คืนการเข้าถึง",
+      "description": "ใบอนุญาต JAK Consult ของแพลตฟอร์มหมดอายุแล้ว แพลตฟอร์มจึงหยุดชั่วคราว",
+      "admin_hint": "ผู้ดูแลระบบ: โปรดติดต่อ JAK Consult เพื่อกู้คืนการเข้าถึง",
       "retry": "ลองอีกครั้ง"
     },
     "banner": {
@@ -32845,7 +32845,7 @@
     "watermark_email": "อีเมล",
     "watermark_name": "ชื่อ",
     "drm_title": "ตรวจสอบสิทธิ์การใช้งานสำหรับวิดีโอที่มีการป้องกัน",
-    "drm_description": "ผู้เรียนแต่ละคนจะได้รับโทเค็นอายุสั้น {{provider}} จะตรวจสอบกับ LearnHouse ก่อนเล่นวิดีโอที่ป้องกันด้วย DRM จึงมีเพียงผู้ที่เปิดบทเรียนได้เท่านั้นที่ได้รับสิทธิ์",
+    "drm_description": "ผู้เรียนแต่ละคนจะได้รับโทเค็นอายุสั้น {{provider}} จะตรวจสอบกับ JAK Consult ก่อนเล่นวิดีโอที่ป้องกันด้วย DRM จึงมีเพียงผู้ที่เปิดบทเรียนได้เท่านั้นที่ได้รับสิทธิ์",
     "drm_url_label": "URL ของแบ็กเอนด์การอนุญาต",
     "drm_url_hint": "นำไปวางในการตั้งค่าแบ็กเอนด์การอนุญาตของ {{provider}} และเปิดโหมดเข้มงวดไว้ที่นั่น เพื่อไม่ให้เล่นได้หากติดต่อการตรวจสอบไม่ได้",
     "drm_uuid_hint": "ลิงก์วิดีโอที่มีการป้องกันด้วย ID ของวิดีโอ (UUID ใน {{provider}}) เพื่อให้โทเค็นแต่ละอันตรงกับวิดีโอเพียงรายการเดียว",
@@ -32867,7 +32867,7 @@
         "statements": "สเตตเมนต์"
       },
       "record_title": "บันทึกการเรียนรู้",
-      "record_subtitle": "LearnHouse แปลงสิ่งที่ผู้เรียนทำเป็นสเตตเมนต์ xAPI เก็บไว้ใน LRS ในตัวของคุณ และส่งต่อไปยังการเชื่อมต่อของคุณ",
+      "record_subtitle": "JAK Consult แปลงสิ่งที่ผู้เรียนทำเป็นสเตตเมนต์ xAPI เก็บไว้ใน LRS ในตัวของคุณ และส่งต่อไปยังการเชื่อมต่อของคุณ",
       "platform_events": "บันทึกเหตุการณ์การเรียนรู้เป็นสเตตเมนต์ xAPI",
       "platform_events_hint": "การลงทะเบียน บทเรียน แบบทดสอบ งานที่มอบหมาย ใบรับรอง และอื่นๆ เนื้อหาแพ็กเกจ (Tin Can, cmi5) จะรายงานเสมอ",
       "actor_format": "ระบุตัวผู้เรียนด้วย",
@@ -32878,8 +32878,8 @@
       },
       "actor_hint": {
         "mbox": "สเตตเมนต์มีอีเมลของผู้เรียน ดังนั้น LRS ใดก็จับคู่กับตัวบุคคลได้",
-        "mbox_sha1sum": "สเตตเมนต์มี SHA-1 ของอีเมล: จับคู่ได้ แต่ที่อยู่อีเมลไม่เคยออกจาก LearnHouse",
-        "account": "สเตตเมนต์มี LearnHouse ID ของผู้เรียนบนเว็บไซต์ของคุณ โดยไม่มีอีเมล"
+        "mbox_sha1sum": "สเตตเมนต์มี SHA-1 ของอีเมล: จับคู่ได้ แต่ที่อยู่อีเมลไม่เคยออกจาก JAK Consult",
+        "account": "สเตตเมนต์มี JAK Consult ID ของผู้เรียนบนเว็บไซต์ของคุณ โดยไม่มีอีเมล"
       },
       "retention": "เก็บสเตตเมนต์",
       "retention_hint": "LRS ในตัวเก็บสเตตเมนต์นานเท่าใด การเชื่อมต่อของคุณเก็บสำเนาของตัวเอง",
@@ -32915,7 +32915,7 @@
       },
       "stat": {
         "total": "สเตตเมนต์ที่จัดเก็บ",
-        "platform": "เหตุการณ์ LearnHouse (30 วัน)",
+        "platform": "เหตุการณ์ JAK Consult (30 วัน)",
         "content": "จากแพ็กเกจ (30 วัน)",
         "external": "จากระบบอื่น (30 วัน)"
       },
@@ -32940,7 +32940,7 @@
       "sources": "ส่ง",
       "source": {
         "all": "ทั้งหมด",
-        "platform": "เหตุการณ์ LearnHouse",
+        "platform": "เหตุการณ์ JAK Consult",
         "content": "เนื้อหาแพ็กเกจ",
         "external": "จากระบบอื่น"
       },
@@ -32983,7 +32983,7 @@
       "secret_once": "คัดลอกซีเคร็ตตอนนี้: จะแสดงเพียงครั้งเดียว",
       "done": "เสร็จสิ้น",
       "no_credentials": "ยังไม่มีข้อมูลรับรอง",
-      "no_credentials_hint": "แพ็กเกจที่เปิดใน LearnHouse ใช้คีย์อายุสั้นของตัวเอง ข้อมูลรับรองมีไว้สำหรับระบบอื่น",
+      "no_credentials_hint": "แพ็กเกจที่เปิดใน JAK Consult ใช้คีย์อายุสั้นของตัวเอง ข้อมูลรับรองมีไว้สำหรับระบบอื่น",
       "last_used": "ใช้ล่าสุด: {{date}}",
       "revoke": "เพิกถอนข้อมูลรับรอง",
       "revoke_confirm": "เพิกถอน {{name}} หรือไม่ ระบบที่ใช้งานอยู่จะสูญเสียสิทธิ์เข้าถึงทันที",

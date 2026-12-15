@@ -23,8 +23,8 @@ def _require_backoffice(current_user: PublicUser):
 
 @router.get(
     "/config",
-    summary="Get LearnHouse runtime config",
-    description="Returns the current LearnHouse configuration with sensitive values redacted. Restricted to backoffice users.",
+    summary="Get JAK Consult runtime config",
+    description="Returns the current JAK Consult configuration with sensitive values redacted. Restricted to backoffice users.",
     responses={
         200: {"description": "Configuration dictionary with secrets redacted"},
         401: {"description": "Authentication required"},

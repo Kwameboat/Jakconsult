@@ -1,6 +1,6 @@
 """Attendance register and certificate issuing for in-person CPD programmes.
 
-LearnHouse issues a certificate when a learner finishes every online activity.
+JAK Consult issues a certificate when a learner finishes every online activity.
 A CPD workshop happens in a room instead, so staff need to see who registered,
 mark who attended each day, and issue the certificates (and with them the CPD
 points) themselves. Course editors only (``AccessAction.UPDATE`` on the course).

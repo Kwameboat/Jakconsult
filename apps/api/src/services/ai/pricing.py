@@ -32,7 +32,7 @@ from typing import Any, Iterable, Optional
 #
 # The LOWEST money value of one credit across everything we sell, so the margin
 # rule holds for every customer:
-#   - "LearnHouse 500 AI Credits" pack, Stripe price price_1T9CMND4mnPUYnAGe0nQPv7r,
+#   - "JAK Consult 500 AI Credits" pack, Stripe price price_1T9CMND4mnPUYnAGe0nQPv7r,
 #     $5.00 / month for 500 credits                               -> $0.0100
 #   - Family plan, annual: $360 / 12 / 3,000 included credits     -> $0.0100
 #   - Personal annual $108/12/500 = $0.018; Standard annual $468/12/1,000 = $0.039;

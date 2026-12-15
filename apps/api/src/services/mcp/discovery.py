@@ -70,7 +70,7 @@ def paginate(items: list, cursor: str | None, size: int) -> tuple[list, str | No
 _NULLABLE_STRING = {"type": ["string", "null"]}
 _REF = {
     "type": "object",
-    "description": "A pointer to something in LearnHouse: kind, uuid, name and url.",
+    "description": "A pointer to something in JAK Consult: kind, uuid, name and url.",
     "properties": {"kind": {"type": "string"}, "uuid": {"type": "string"}, "name": _NULLABLE_STRING, "url": _NULLABLE_STRING},
 }
 _ERROR = {"type": "object", "description": "Present only on errors (isError is then true)."}
@@ -181,7 +181,7 @@ def meta_tool_definitions() -> list[types.Tool]:
             name=SEARCH_TOOLS,
             title="Search tools",
             description=(
-                "Find any LearnHouse tool this connection can use, including ones not in the current tool "
+                "Find any JAK Consult tool this connection can use, including ones not in the current tool "
                 "list (paths, communities, people, org settings, ...). Search by words (query) and/or "
                 "toolset; returns each tool's name, purpose and input schema. Call the tool directly, or, if "
                 "your app only allows listed tools, through invoke_read_tool (read_only tools) or invoke_tool "
@@ -206,14 +206,14 @@ def meta_tool_definitions() -> list[types.Tool]:
         _invoke_definition(
             INVOKE_READ_TOOL,
             "Call a read-only tool by name",
-            "Call a read-only LearnHouse tool (read_only: true in search_tools) that is not in your tool "
+            "Call a read-only JAK Consult tool (read_only: true in search_tools) that is not in your tool "
             "list. Same checks as calling it directly. Tools that change data go through invoke_tool.",
             read_only=True,
         ),
         _invoke_definition(
             INVOKE_TOOL,
             "Call a tool that changes data by name",
-            "Call a LearnHouse tool that changes data (read_only: false in search_tools) and is not in your "
+            "Call a JAK Consult tool that changes data (read_only: false in search_tools) and is not in your "
             "tool list. Same checks and approvals as calling it directly; for an approval, call invoke_tool "
             "again with the same name and arguments plus approval_id inside arguments. Read-only tools go "
             "through invoke_read_tool.",

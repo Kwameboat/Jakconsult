@@ -143,7 +143,7 @@ def enforce_embed_scope(request: Request, org_id: Optional[int]) -> None:
             status_code=status.HTTP_403_FORBIDDEN,
             detail={
                 "code": "EMBED_SESSION_ROUTE_NOT_ALLOWED",
-                "message": "Embed sessions can only be used by the LearnHouse embed components.",
+                "message": "Embed sessions can only be used by the JAK Consult embed components.",
             },
         )
     requested_org = _org_param(request)

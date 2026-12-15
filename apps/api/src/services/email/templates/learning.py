@@ -167,7 +167,7 @@ def digest(v: dict, lang: str, brand: Brand) -> Email:
             url=base + (i.get("path") or "/notifications"), avatar=_initial(i.get("title") or ""))
         for i in items
     ]
-    org = brand.name if brand.org_scoped and brand.name else "LearnHouse"
+    org = brand.name if brand.org_scoped and brand.name else "JAK Consult"
     return Email(
         subject=_digest_copy(lang, "subject", count=len(items)),
         blocks=[

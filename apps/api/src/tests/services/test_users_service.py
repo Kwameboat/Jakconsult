@@ -1163,7 +1163,7 @@ class TestSecurityHelpers:
 
         email = f"support-org-1@{SHADOW_EMAIL_DOMAIN}"
         db.add(User(
-            username="lh-support-org-1", first_name="LearnHouse", last_name="", email=email,
+            username="lh-support-org-1", first_name="JAK Consult", last_name="", email=email,
             password="", user_uuid="user_support_org_1", creation_date="x", update_date="x",
         ))
         await db.commit()

@@ -1,4 +1,4 @@
-"""The JAK Consult CPD home page, built from LearnHouse's landing-page recipes.
+"""The JAK Consult CPD home page, built from JAK Consult's landing-page recipes.
 
 Used by ``jak_cpd_setup.py``. The "Register your interest" form is a landing
 page form block: its messages show up in the dashboard under the landing page

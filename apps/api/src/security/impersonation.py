@@ -72,7 +72,7 @@ SCOPE_ORG = "org"
 SCOPES = (SCOPE_PLATFORM, SCOPE_ORG)
 
 # How impersonated activity is attributed wherever the org can see it.
-SUPPORT_LABEL = "LearnHouse"
+SUPPORT_LABEL = "JAK Consult"
 
 # Role-mode sessions act through a shadow member (see the EE service), which
 # no normal session ever resolves to (``security_get_user``). Its address sits on a reserved example.com subdomain (RFC 2606, no

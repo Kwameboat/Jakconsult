@@ -3,7 +3,7 @@
 Distinct from the admin/integration magic link (``purpose: "magic_link"`` in
 :mod:`src.services.admin.admin`), which an API-token integration mints for a
 specific user and is delivered out-of-band. This one is requested by the end user
-from the login page ("email me a login link"), is emailed by LearnHouse, and
+from the login page ("email me a login link"), is emailed by JAK Consult, and
 carries ``purpose: "magic_login"``.
 
 Security posture mirrors the admin link:

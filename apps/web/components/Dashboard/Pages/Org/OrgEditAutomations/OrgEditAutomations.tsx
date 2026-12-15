@@ -336,7 +336,7 @@ const OrgEditAutomations: React.FC = () => {
     return new Intl.DateTimeFormat(i18n.language, { dateStyle: 'medium', timeStyle: 'short' }).format(d)
   }
 
-  // Zapier hero card stays hidden until the LearnHouse Zapier app is live
+  // Zapier hero card stays hidden until the JAK Consult Zapier app is live
   const showZapierHeroCard = false
 
   const createdSecret = editor?.mode === 'create' && secret?.kind === 'created' ? secret : null
@@ -344,7 +344,7 @@ const OrgEditAutomations: React.FC = () => {
   return (
     <FeatureGate feature="webhooks">
       <div className="flex flex-col gap-5">
-        {/* ── Zapier hero card (hidden until the LearnHouse Zapier app is live) ────────────────────── */}
+        {/* ── Zapier hero card (hidden until the JAK Consult Zapier app is live) ────────────────────── */}
         {showZapierHeroCard && (
           <section className="bg-white rounded-2xl nice-shadow overflow-hidden">
             <div className="px-5 py-4 flex items-center gap-4">
@@ -1031,7 +1031,7 @@ const EventSelector: React.FC<{
 }
 
 // Compact row used inside the Zapier hero card.
-// Zapier-managed webhooks are read-only from LearnHouse's side; the Zap itself
+// Zapier-managed webhooks are read-only from JAK Consult's side; the Zap itself
 // must be edited inside Zapier. We only expose enable/disable, view logs, and
 // a delete escape hatch for admins who want to force-disconnect a Zap.
 const ZapierRow: React.FC<{

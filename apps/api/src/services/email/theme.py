@@ -1,4 +1,4 @@
-"""Design tokens for every email LearnHouse sends: the V2 kit, in email form.
+"""Design tokens for every email JAK Consult sends: the V2 kit, in email form.
 
 Mapped one to one from ``apps/web/design/tokens.ts`` and the DashKit parts
 the dashboard is built from (Panel, SectionCard, StatCard, Chip, Button):

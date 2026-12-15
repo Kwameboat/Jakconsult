@@ -16,7 +16,7 @@ export function renderTokensCss(): string {
   const plain = list.filter((t) => t.cssVar.startsWith('--lh-'))
   const lines = [
     TOKENS_CSS_START,
-    '/* LearnHouse V2 design tokens. Generated from design/tokens.ts by',
+    '/* JAK Consult V2 design tokens. Generated from design/tokens.ts by',
     '   `bun scripts/design-tokens.mjs`; edit the TS file, not this block.',
     '   `inline`: utilities carry the value itself, so the org accent',
     '   (var(--lh-accent, ...)) resolves on the element inside .lh-theme',

@@ -1,20 +1,20 @@
 """The one email layout, built from the V2 kit.
 
-Every message LearnHouse sends is an :class:`Email` (subject, blocks, footer
+Every message JAK Consult sends is an :class:`Email` (subject, blocks, footer
 facts) rendered here into the same frame, the email form of a dashboard
 SectionCard:
 
 * the ``#f8f8f8`` canvas and a centred 560px white card, radius 16, with the
   kit's ``nice-shadow`` relief and a 1px border for clients that drop
   box-shadow (Gmail);
-* inside the card, the sender's mark (the LearnHouse wordmark PNG, the org's
+* inside the card, the sender's mark (the JAK Consult wordmark PNG, the org's
   logo, or the org's name) over a hairline;
 * the hero: the email's first heading and paragraph become a SectionCard
   header with a 40px icon tile in the email's tone;
 * the body blocks (Panel rows, StatCards, chips, info panels, the button);
 * a footer outside the card on the canvas: why the reader got it, manage /
-  unsubscribe links, then the grey LearnHouse wordmark, or "Sent by {org}
-  via LearnHouse" on org mail.
+  unsubscribe links, then the grey JAK Consult wordmark, or "Sent by {org}
+  via JAK Consult" on org mail.
 
 Tables and inline styles throughout, VML for Outlook's rounded button, and an
 explicit light scheme.
@@ -40,7 +40,7 @@ from src.services.email.blocks import (
 )
 from src.services.email.theme import CARD_SHADOW, FONT_CSS_URL, INK, RTL_LANGUAGES, category
 
-LEARNHOUSE_NAME = "LearnHouse"
+LEARNHOUSE_NAME = "JAK Consult"
 LOGO_FILE = "learnhouse-wordmark@2x.png"
 FOOTER_LOGO_FILE = "learnhouse-wordmark-grey@2x.png"
 
@@ -54,8 +54,8 @@ class Brand:
 
     ``org_scoped`` mail is the organization's own: its logo or name in the
     card header, its colour on the button, its name as the From display name,
-    and "Sent by {org} via LearnHouse" under the card. Platform mail carries
-    the LearnHouse wordmark. ``powered_by`` is kept for callers; the footer
+    and "Sent by {org} via JAK Consult" under the card. Platform mail carries
+    the JAK Consult wordmark. ``powered_by`` is kept for callers; the footer
     line no longer depends on it.
     """
 
@@ -116,9 +116,9 @@ ALT_STYLE = f"{font(16, INK['text'], 600, '1.3')}"
 
 
 def learnhouse_mark() -> str:
-    """The LearnHouse wordmark, 22px tall; its ``alt`` reads "LearnHouse" when images are off."""
+    """The JAK Consult wordmark, 22px tall; its ``alt`` reads "JAK Consult" when images are off."""
     return (
-        f'<img src="{esc(learnhouse_logo_url())}" alt="LearnHouse" width="150" height="22" '
+        f'<img src="{esc(learnhouse_logo_url())}" alt="JAK Consult" width="150" height="22" '
         f'style="display: block; width: 150px; height: 22px; border: 0; {ALT_STYLE}">'
     )
 
@@ -141,7 +141,7 @@ def org_logo_img(logo_url: str, alt: str) -> str:
 
 
 def org_name_mark(name: str) -> str:
-    """An org without a logo: its name in text. Never the LearnHouse mark."""
+    """An org without a logo: its name in text. Never the JAK Consult mark."""
     return f'<span style="{ALT_STYLE}">{esc(name)}</span>'
 
 
@@ -240,7 +240,7 @@ def _button_colors(brand: Brand) -> tuple[str, str]:
 
 
 def sent_by(lang: str, org_name: str) -> str:
-    """"Sent by {org} via LearnHouse" in the email's language."""
+    """"Sent by {org} via JAK Consult" in the email's language."""
     from src.services.email.translations import t
 
     return t(lang, "common.sent_by", org=org_name)
@@ -263,7 +263,7 @@ def footer_html(email: Email, brand: Brand, lang: str = "en") -> str:
     else:
         parts.append(
             '<table role="presentation" align="center" cellpadding="0" cellspacing="0" border="0" style="margin: 14px auto 0 auto;">'
-            f'<tr><td><img src="{esc(asset_url(FOOTER_LOGO_FILE))}" alt="LearnHouse" width="109" height="16" '
+            f'<tr><td><img src="{esc(asset_url(FOOTER_LOGO_FILE))}" alt="JAK Consult" width="109" height="16" '
             f'style="display: block; width: 109px; height: 16px; border: 0; {font(12, INK["faint"], 600)}"></td></tr></table>'
         )
     return "".join(parts)
@@ -328,6 +328,6 @@ def render_text(email: Email, brand: Brand, lang: str = "en") -> str:
         footer.append(f"{email.manage_label}: {email.manage_url}")
     if email.unsubscribe_url:
         footer.append(f"{email.unsubscribe_label}: {email.unsubscribe_url}")
-    footer.append(sent_by(lang, brand.name) if brand.org_scoped else "LearnHouse")
+    footer.append(sent_by(lang, brand.name) if brand.org_scoped else "JAK Consult")
     parts.append("--\n" + "\n".join(footer))
     return "\n\n".join(parts).strip() + "\n"

@@ -48,11 +48,11 @@
     "help": "帮助",
     "help_menu": {
       "documentation": "文档",
-      "website": "LearnHouse 网站",
+      "website": "JAK Consult 网站",
       "discord": "Discord",
       "report_feedback": "报告问题或反馈",
       "feedback_title": "发送反馈",
-      "feedback_description": "通过分享您的想法、报告错误或建议新功能来帮助我们改进 LearnHouse。",
+      "feedback_description": "通过分享您的想法、报告错误或建议新功能来帮助我们改进 JAK Consult。",
       "feedback_placeholder": "告诉我们您的想法...",
       "feedback_success": "感谢您的反馈！",
       "send_feedback": "发送反馈",
@@ -268,7 +268,7 @@
         },
         "custom_domains": {
           "title": "在你自己的域名上授课",
-          "b1": "使用 learn.yourschool.com，而不是 LearnHouse 地址",
+          "b1": "使用 learn.yourschool.com，而不是 JAK Consult 地址",
           "b2": "包含 SSL 证书并自动续期",
           "b3": "学员在你的域名上保持登录"
         },
@@ -474,7 +474,7 @@
     "billing": "账单",
     "create_organization": "创建组织",
     "start_your_own_organization": "创建您自己的组织",
-    "copyright": "© {{year}} LearnHouse, Inc.",
+    "copyright": "© {{year}} JAK Consult",
     "delete_organization_error": "无法删除此组织。请重试。",
     "org_actions": "组织操作",
     "manage_upgrade": "管理 / 升级",
@@ -638,17 +638,17 @@
     "invite_required_desc": "加入{{org}}需要邀请码",
     "invite_code": "邀请码",
     "validate_invite": "验证邀请",
-    "terms_text": "继续即表示你同意 LearnHouse 的",
+    "terms_text": "继续即表示你同意 JAK Consult 的",
     "terms_of_service": "服务条款",
     "and": "和",
     "privacy_policy": "隐私政策",
     "image_title_forgot": "重置你的密码。",
     "image_subtitle_forgot": "我们会帮你快速重新登录账户。",
-    "image_title_login": "欢迎回到 LearnHouse。",
+    "image_title_login": "欢迎回到 JAK Consult。",
     "image_subtitle_login": "从上次离开的地方继续，你的课程、学员和工具都在等你。",
     "image_title_reset": "马上就好。",
     "image_subtitle_reset": "设置一个强密码以保护你的账户安全。",
-    "image_title_signup": "用 LearnHouse 开始教学。",
+    "image_title_signup": "用 JAK Consult 开始教学。",
     "image_subtitle_signup": "创建你的账户，几分钟内发布你的第一门课程。",
     "image_title_verify": "验证你的邮箱。",
     "image_subtitle_verify": "一步即可保护账户安全并开始使用。",
@@ -1021,14 +1021,14 @@
     "import": {
       "scorm_package": "SCORM 包",
       "scorm_description": "导入 SCORM 1.2 或 SCORM 2004 包",
-      "learnhouse_courses": "LearnHouse 课程",
-      "learnhouse_description": "导入从 LearnHouse 导出的课程",
+      "learnhouse_courses": "JAK Consult 课程",
+      "learnhouse_description": "导入从 JAK Consult 导出的课程",
       "upload_package": "上传包",
       "configure": "配置",
       "complete": "完成",
       "click_to_upload": "点击上传或拖放",
-      "learnhouse_format": "LearnHouse 课程导出 (.zip)",
-      "learnhouse_info": "上传 LearnHouse 课程导出包 (.zip)。您可以选择要导入的课程并配置导入选项。",
+      "learnhouse_format": "JAK Consult 课程导出 (.zip)",
+      "learnhouse_info": "上传 JAK Consult 课程导出包 (.zip)。您可以选择要导入的课程并配置导入选项。",
       "analyze_package": "分析包",
       "ready_to_analyze": "准备分析",
       "invalid_file_format": "请上传 .zip 文件",
@@ -1079,7 +1079,7 @@
       "lms_ready_to_convert": "准备转换",
       "lms_invalid_file_format": "请上传 .mbz、.imscc、.zip 或 .tar.gz 文件",
       "lms_file_too_large": "导出文件超过 {{size}} MB 的上传限制",
-      "lms_info": "导出内容会在服务器上转换为 LearnHouse 内容。大型课程可能需要几分钟，请保持此窗口打开，直到完成。",
+      "lms_info": "导出内容会在服务器上转换为 JAK Consult 内容。大型课程可能需要几分钟，请保持此窗口打开，直到完成。",
       "lms_start": "上传并转换",
       "lms_uploading": "正在上传... {{progress}}%",
       "lms_upload_finishing": "即将完成上传...",
@@ -4429,7 +4429,7 @@
     "not_supported_title": "不支持此活动",
     "not_supported_description": "此类活动需要认证，无法嵌入。",
     "visit_activity": "访问活动页面",
-    "powered_by": "由 LearnHouse 提供支持"
+    "powered_by": "由 JAK Consult 提供支持"
   },
   "assignments": {
     "submit_assignment": "提交作业",
@@ -4905,7 +4905,7 @@
     "stripe_wait": "请稍候，我们正在完成 Stripe 集成设置...",
     "stripe_return": "您现在可以返回仪表板开始使用支付功能。",
     "stripe_retry": "请重试，如果问题仍然存在，请联系支持人员。",
-    "stripe_login_required": "您在此浏览器中尚未登录 LearnHouse。请先登录，然后在支付设置中重新开始连接。",
+    "stripe_login_required": "您在此浏览器中尚未登录 JAK Consult。请先登录，然后在支付设置中重新开始连接。",
     "subscription": "订阅",
     "benefits": "权益：",
     "min_price": "最低价格：",
@@ -5333,7 +5333,7 @@
           "rate_limited": "尝试次数过多。请稍等片刻后重试。",
           "status_error": "无法加载您的两步验证设置。",
           "copy_failed": "无法复制。请选中文本并手动复制。",
-          "codes_file_header": "LearnHouse 两步验证备用码。每个验证码只能使用一次。",
+          "codes_file_header": "JAK Consult 两步验证备用码。每个验证码只能使用一次。",
           "already_enabled": "此账户已启用两步验证。",
           "setup_failed": "无法开始两步验证设置。请重试。",
           "enabled_toast": "两步验证已启用。",
@@ -5552,7 +5552,7 @@
           "description": "配置您的个人设置、密码和电子邮件"
         }
       },
-      "learnhouse_university": "LearnHouse 大学",
+      "learnhouse_university": "JAK Consult 大学",
       "welcome_back": "欢迎回来",
       "plan": "方案",
       "create_course": "创建课程",
@@ -5607,8 +5607,8 @@
       "import_course": "导入课程",
       "import_scorm": "导入 SCORM",
       "import_scorm_description": "导入 SCORM 包以创建新课程",
-      "import_learnhouse": "导入 LearnHouse 课程",
-      "import_learnhouse_description": "导入从 LearnHouse 导出的课程",
+      "import_learnhouse": "导入 JAK Consult 课程",
+      "import_learnhouse_description": "导入从 JAK Consult 导出的课程",
       "import_select_type": "选择要导入的课程类型",
       "import_lms": "从其他 LMS 导入",
       "import_lms_description": "转换从其他学习平台导出的课程",
@@ -7198,8 +7198,8 @@
         "email_sender_name_desc": "收件人在此组织发出的邮件中看到的名称，包括登录链接、密码重置、邀请、验证和欢迎邮件。这些邮件还会带有您的徽标、按钮上的品牌色和水印设置。此处只更改名称；发件地址仍使用平台的地址，这样才能确保邮件通过 SPF 和 DKIM 检查。留空则使用平台默认值。",
         "default_language": "默认语言",
         "default_language_desc": "新访客默认看到的语言，也是代表此组织发出的邮件所使用的语言。成员仍可切换自己的界面语言。",
-        "watermark_label": "\"Made with LearnHouse\" 水印",
-        "watermark_desc": "在您的组织页面上显示 LearnHouse 品牌水印",
+        "watermark_label": "\"Made with JAK Consult\" 水印",
+        "watermark_desc": "在您的组织页面上显示 JAK Consult 品牌水印",
         "watermark_free_plan": "免费方案始终显示水印",
         "watermark_opt_in": "你的套餐默认隐藏。开启后会在组织页面显示徽章。"
       },
@@ -7351,7 +7351,7 @@
         },
         "previews": {
           "thumbnail_title": "缩略图",
-          "thumbnail_desc": "您的组织在列表或分享时使用的封面图片：用于 LearnHouse 探索页面和链接预览。",
+          "thumbnail_desc": "您的组织在列表或分享时使用的封面图片：用于 JAK Consult 探索页面和链接预览。",
           "thumbnail_add": "添加缩略图",
           "thumbnail_replace": "替换缩略图",
           "gallery_title": "预览图库",
@@ -8157,7 +8157,7 @@
         },
         "beta": "测试版",
         "active_zaps_other": "{{count}} 个活跃的 Zap",
-        "zapier_description": "无需编写代码，即可将 LearnHouse 连接到数千个应用。",
+        "zapier_description": "无需编写代码，即可将 JAK Consult 连接到数千个应用。",
         "manage_zaps": "管理 Zap",
         "connect": "连接",
         "add_endpoint": "添加端点",
@@ -8254,7 +8254,7 @@
           "regenerate_failed": "重新生成令牌失败"
         },
         "docs_subtitle": "使用您的 API 令牌浏览并测试 API 端点",
-        "contact_support": "联系 LearnHouse 支持",
+        "contact_support": "联系 JAK Consult 支持",
         "name": "名称",
         "token_prefix": "令牌前缀",
         "last_used": "上次使用",
@@ -8592,7 +8592,7 @@
           "footer_title": "页脚",
           "language_desc": "组织的默认语言，以及组织发送邮件时显示的名称。",
           "language_title": "语言和邮件",
-          "profile_desc": "您的组织在 LearnHouse 中的名称和描述。",
+          "profile_desc": "您的组织在 JAK Consult 中的名称和描述。",
           "profile_title": "资料"
         },
         "landing": {
@@ -8609,8 +8609,8 @@
           "preview_empty": "没有可见的链接"
         },
         "other": {
-          "branding_desc": "设置公开页面上是否显示 LearnHouse 标识。",
-          "branding_title": "LearnHouse 品牌标识",
+          "branding_desc": "设置公开页面上是否显示 JAK Consult 标识。",
+          "branding_title": "JAK Consult 品牌标识",
           "delete_script_title": "删除此脚本？",
           "edit_script": "编辑脚本"
         },
@@ -8643,8 +8643,8 @@
           "contract": "按合同计费",
           "free": "无需付款",
           "poc": "免费至 {{date}}，之后恢复为 {{plan}}",
-          "trial": "与 LearnHouse 团队共同设置的试用",
-          "suspended": "访问受限。请联系 LearnHouse 恢复访问。",
+          "trial": "与 JAK Consult 团队共同设置的试用",
+          "suspended": "访问受限。请联系 JAK Consult 恢复访问。",
           "licensed": "使用企业版许可证自托管，无方案限制",
           "community": "自托管社区版，无方案限制",
           "billing_page": "发票和付款信息位于账单页面",
@@ -8671,9 +8671,9 @@
           "ended_desc": "自 {{date}} 起已回到 {{plan}}。升级即可恢复 POC 功能。",
           "contact": "你的联系人",
           "trial_title": "试用",
-          "trial_desc": "你的组织正在使用 LearnHouse 团队设置的试用。在试用转正或结束前，你的方案功能均适用。",
+          "trial_desc": "你的组织正在使用 JAK Consult 团队设置的试用。在试用转正或结束前，你的方案功能均适用。",
           "suspended_title": "组织已暂停",
-          "suspended_desc": "部分功能已暂停。请联系 LearnHouse 团队恢复完整访问。"
+          "suspended_desc": "部分功能已暂停。请联系 JAK Consult 团队恢复完整访问。"
         },
         "license": {
           "title": "许可证",
@@ -8701,7 +8701,7 @@
         },
         "features": {
           "title": "功能",
-          "desc": "LearnHouse 的全部功能，以及你的方案是否包含。",
+          "desc": "JAK Consult 的全部功能，以及你的方案是否包含。",
           "filter_all": "全部",
           "filter_have": "方案内",
           "filter_missing": "方案外",
@@ -8717,7 +8717,7 @@
           },
           "on": "开启",
           "off": "关闭",
-          "off_platform": "已被 LearnHouse 关闭",
+          "off_platform": "已被 JAK Consult 关闭",
           "change": "更改",
           "up_to": "最多 {{formatted}}",
           "per_month": "每月 {{formatted}} 封邮件",
@@ -8762,7 +8762,7 @@
             "scim": "SCIM 同步",
             "audit_logs": "审计日志",
             "custom_domain": "自定义域名",
-            "remove_watermark": "无 LearnHouse 水印",
+            "remove_watermark": "无 JAK Consult 水印",
             "peer_review": "同伴互评",
             "xapi": "xAPI 与 LRS"
           }
@@ -8799,7 +8799,7 @@
         "jump_to": "跳转到部分",
         "sections": {
           "organization": "组织",
-          "organization_desc": "你的组织在 LearnHouse 中的名称和描述。",
+          "organization_desc": "你的组织在 JAK Consult 中的名称和描述。",
           "contact": "联系方式与链接",
           "contact_desc": "联系邮箱以及公开页面上显示的链接。",
           "language": "语言与邮件",
@@ -10094,7 +10094,7 @@
         "analytics": {
           "locked_title": "学员分析",
           "locked_plan": "每位学员的学习时长、连接记录、全部答案及具备法律效力的导出功能包含在 Pro 套餐中。",
-          "locked_edition": "每位学员的学习时长、连接记录、全部答案及具备法律效力的导出功能包含在 LearnHouse Enterprise 中。",
+          "locked_edition": "每位学员的学习时长、连接记录、全部答案及具备法律效力的导出功能包含在 JAK Consult Enterprise 中。",
           "feature_time": "各课程用时",
           "feature_connections": "连接记录",
           "feature_answers": "作业答案",
@@ -11484,7 +11484,7 @@
         "first_request_returns": "返回课程的 JSON 数组。",
         "first_request_title": "发出您的第一个请求",
         "hero_subtitle": "使用 REST API，通过 MCP 连接 AI 应用，并用 Webhook 响应事件。入门所需的一切都在这个页面上。",
-        "hero_title": "基于 LearnHouse 构建",
+        "hero_title": "基于 JAK Consult 构建",
         "mcp_endpoint": "MCP 端点",
         "org_id": "组织 ID",
         "org_slug": "组织标识",
@@ -11518,7 +11518,7 @@
             "title": "添加自定义域名"
           },
           "mcp": {
-            "description": "在 Claude、ChatGPT、Cursor 等 MCP 客户端中使用 LearnHouse。",
+            "description": "在 Claude、ChatGPT、Cursor 等 MCP 客户端中使用 JAK Consult。",
             "title": "通过 MCP 连接 AI 应用"
           },
           "request": {
@@ -11985,8 +11985,8 @@
       "connections_title": "已连接的应用",
       "copied": "已复制",
       "copy": "复制",
-      "description": "让成员在 Claude、ChatGPT、Cursor 以及其他支持 MCP 的 AI 应用中使用 LearnHouse。每位成员使用自己的账号登录，选择此组织，并选择只读或读取和编辑权限。应用的权限永远不会超出成员角色所允许的范围。",
-      "description_member": "在 Claude、ChatGPT、Cursor 以及其他支持 MCP 的 AI 应用中使用 LearnHouse。使用此账号登录，选择组织，并选择只读或读取和编辑权限。应用的权限永远不会超出您的角色所允许的范围。",
+      "description": "让成员在 Claude、ChatGPT、Cursor 以及其他支持 MCP 的 AI 应用中使用 JAK Consult。每位成员使用自己的账号登录，选择此组织，并选择只读或读取和编辑权限。应用的权限永远不会超出成员角色所允许的范围。",
+      "description_member": "在 Claude、ChatGPT、Cursor 以及其他支持 MCP 的 AI 应用中使用 JAK Consult。使用此账号登录，选择组织，并选择只读或读取和编辑权限。应用的权限永远不会超出您的角色所允许的范围。",
       "disconnect": "断开连接",
       "how_to": "连接方法",
       "last_used": "最近使用：{{date}}",
@@ -12012,22 +12012,22 @@
         "claude": [
           "打开 Claude，前往“设置”>“连接器”。",
           "选择“添加自定义连接器”并粘贴 {{url}}。",
-          "点击“连接”，登录 LearnHouse 并选择此组织。"
+          "点击“连接”，登录 JAK Consult 并选择此组织。"
         ],
         "chatgpt": [
           "打开 ChatGPT，前往“设置”>“应用和连接器”。",
           "添加自定义连接器（可能需要开启开发者模式）并粘贴 {{url}}。",
-          "按提示登录 LearnHouse 并选择此组织。"
+          "按提示登录 JAK Consult 并选择此组织。"
         ],
         "cursor": [
           "打开 Cursor“设置”>“MCP”并添加新服务器。",
           "将 URL {{url}} 用作可流式传输的 HTTP 服务器。",
-          "Cursor 会打开 LearnHouse 让您登录。"
+          "Cursor 会打开 JAK Consult 让您登录。"
         ],
         "vscode": [
           "运行命令 MCP: Add Server 并选择 HTTP。",
           "粘贴 {{url}} 并为其命名。",
-          "启动服务器，并在提示时登录 LearnHouse。"
+          "启动服务器，并在提示时登录 JAK Consult。"
         ],
         "claude_code": [
           "运行：claude mcp add --transport http learnhouse {{url}}",
@@ -12940,7 +12940,7 @@
         "atlas": "Atlas",
         "system": "系统",
         "scim": "SCIM(身份提供商)",
-        "support": "LearnHouse"
+        "support": "JAK Consult"
       },
       "category": {
         "auth": "登录",
@@ -12964,7 +12964,7 @@
         "unknown": "某人",
         "via_token": "通过 {{name}}",
         "scim": "你的身份提供商",
-        "support": "LearnHouse"
+        "support": "JAK Consult"
       },
       "target": {
         "fallback": "某个项目"
@@ -17709,10 +17709,10 @@
       },
       "teach_the_world": {
         "title": "学习与成长",
-        "description": "帮助您充分利用 LearnHouse 的资源。",
+        "description": "帮助您充分利用 JAK Consult 的资源。",
         "classroom": "课堂",
         "classroom_desc": "了解如何扩展和管理您的课程",
-        "university": "LearnHouse 大学",
+        "university": "JAK Consult 大学",
         "university_desc": "指南、技巧和最佳实践"
       },
       "add_content": {
@@ -17757,7 +17757,7 @@
       }
     },
     "welcome": {
-      "title": "欢迎来到 LearnHouse",
+      "title": "欢迎来到 JAK Consult",
       "subtitle": "创建课程、邀请学员，与世界分享知识。",
       "get_started": "开始",
       "features_title": "您需要的一切",
@@ -17875,7 +17875,7 @@
     "launch_plan": "上线计划",
     "subtitle": "六个简短步骤，让学院上线。每一步都配有视频。",
     "watch_tour": "观看导览",
-    "tour_title": "欢迎来到 LearnHouse",
+    "tour_title": "欢迎来到 JAK Consult",
     "steps_title": "步骤",
     "step_number": "第 {{n}} 步",
     "progress_count": "已完成 {{done}}/{{total}}",
@@ -18700,7 +18700,7 @@
         "title": "想先试用一下？",
         "body": "前往",
         "link": "开发者页面",
-        "suffix": "来体验 LearnHouse。"
+        "suffix": "来体验 JAK Consult。"
       },
       "validation": {
         "required": "必填",
@@ -19143,7 +19143,7 @@
       "stripe_title": "使用 Stripe 进行银行卡支付",
       "stripe_body": "连接 Stripe 账户，即可通过 Stripe Checkout、订阅、试用和优惠码进行销售。",
       "any_tool_title": "使用任意工具销售",
-      "any_tool_body": "已经在 Gumroad、Paddle、Lemon Squeezy、Shopify 或通过发票销售？继续使用即可。LearnHouse 只需要知道谁付了款。",
+      "any_tool_body": "已经在 Gumroad、Paddle、Lemon Squeezy、Shopify 或通过发票销售？继续使用即可。JAK Consult 只需要知道谁付了款。",
       "step1_title": "创建产品",
       "step1_body": "选择<strong>自有结账页</strong>并粘贴你的结账链接，或选择<strong>仅限邀请</strong>。",
       "step2_title": "创建 API 令牌",
@@ -19312,25 +19312,25 @@
       "missing_code": "此链接缺少登录码。请从您的 LMS 重新打开该活动。",
       "failed": "我们无法为您登录。请从您的 LMS 重新打开该活动。",
       "error_title": "我们无法打开此页面",
-      "new_tab_title": "在 LearnHouse 中打开",
-      "new_tab_description": "LearnHouse 会在独立的标签页中打开，以便保存您的学习成果。",
+      "new_tab_title": "在 JAK Consult 中打开",
+      "new_tab_description": "JAK Consult 会在独立的标签页中打开，以便保存您的学习成果。",
       "open_course": "在新标签页中继续",
-      "signing_in": "正在打开 LearnHouse…",
-      "please_wait": "正在为您登录 LearnHouse。",
+      "signing_in": "正在打开 JAK Consult…",
+      "please_wait": "正在为您登录 JAK Consult。",
       "confirm_title": "以 {{name}} 的身份继续？",
-      "confirm_description": "{{platform}} 正在以 {{name}} 的身份将您登录到 LearnHouse。仅当您刚刚从课程中打开此页面时才继续。",
+      "confirm_description": "{{platform}} 正在以 {{name}} 的身份将您登录到 JAK Consult。仅当您刚刚从课程中打开此页面时才继续。",
       "confirm_button": "以 {{name}} 的身份继续",
       "confirm_platform_fallback": "您的 LMS"
     },
     "link": {
       "error_title": "我们无法关联您的账户",
       "loading": "加载中…",
-      "title": "关联您的 LearnHouse 账户",
-      "description": "{{platform}} 显示您的邮箱是 {{email}}，而使用该邮箱的 LearnHouse 账户已存在。请登录一次以将其与您的 LMS 关联。",
+      "title": "关联您的 JAK Consult 账户",
+      "description": "{{platform}} 显示您的邮箱是 {{email}}，而使用该邮箱的 JAK Consult 账户已存在。请登录一次以将其与您的 LMS 关联。",
       "signed_in_as": "已登录为 {{email}}",
       "confirm": "关联账户并继续",
       "sign_in": "登录以继续",
-      "password_label": "您的 LearnHouse 密码，用于确认是您本人"
+      "password_label": "您的 JAK Consult 密码，用于确认是您本人"
     },
     "select": {
       "draft": "草稿",
@@ -19338,7 +19338,7 @@
       "show_activities": "显示活动",
       "error_title": "出了点问题",
       "loading": "正在加载课程…",
-      "deeplink_title": "添加 LearnHouse 内容",
+      "deeplink_title": "添加 JAK Consult 内容",
       "bind_title": "为此链接选择课程",
       "deeplink_subtitle": "选择课程、单个活动或作业、社区、播客、看板、Plays 或资源库文件夹。课程和作业的结果会发送到您的成绩册。",
       "single_item": "此 LMS 一次只能添加一项。请再次运行以添加更多。",
@@ -19382,8 +19382,8 @@
       "connected": "已连接",
       "disabled": "已禁用",
       "incomplete": "未完成",
-      "tool_details": "供您的 LMS 使用的 LearnHouse 详情",
-      "tool_details_help": "将 LearnHouse 注册为外部工具时，请在您的 LMS 中输入这些信息。",
+      "tool_details": "供您的 LMS 使用的 JAK Consult 详情",
+      "tool_details_help": "将 JAK Consult 注册为外部工具时，请在您的 LMS 中输入这些信息。",
       "login_url": "发起登录 URL",
       "launch_url": "启动 / 重定向 URL",
       "deep_linking_url": "深度链接 URL",
@@ -19400,7 +19400,7 @@
       "enabled": "已启用",
       "grade_sync_toggle": "将学习进度发送到成绩册",
       "roster_sync_toggle": "每天同步班级名单",
-      "instructor_toggle": "LMS 教师可以在 LearnHouse 中评分",
+      "instructor_toggle": "LMS 教师可以在 JAK Consult 中评分",
       "assignment_columns_toggle": "为每个作业创建一个成绩册列",
       "cohort_groups_toggle": "为每个 LMS 课程创建一个用户组",
       "revoke_on_drop_toggle": "有人退出 LMS 课程时移除其访问权限",
@@ -19413,9 +19413,9 @@
       "save": "保存",
       "saved": "已保存",
       "placements": "放置位置",
-      "no_links": "还没有启动记录。请在 LMS 的课程中添加 LearnHouse 并打开一次。",
+      "no_links": "还没有启动记录。请在 LMS 的课程中添加 JAK Consult 并打开一次。",
       "lms_course": "LMS 课程",
-      "learnhouse_course": "LearnHouse 内容",
+      "learnhouse_course": "JAK Consult 内容",
       "learners": "学习者",
       "grade_sync": "成绩册",
       "not_bound": "尚未连接",
@@ -19424,10 +19424,10 @@
       "no_grade_service": "LMS 未共享",
       "changed_in_lms": "{{count}} 个在 LMS 中被更改",
       "column_errors": "{{count}} 个列出错",
-      "column_errors_hint": "LMS 拒绝了部分按作业划分的列中的成绩。请检查它是否接受 LearnHouse 所创建列的分数。",
-      "changed_in_lms_hint": "教师在 LMS 成绩册中更改了这些成绩，因此 LearnHouse 不再更新它们。点击即可用 LearnHouse 的成绩覆盖。",
-      "overwrite_confirm": "用 LearnHouse 的成绩替换教师在 LMS 中更改过的成绩？",
-      "kept_by_lms_other": "LMS 仍在为 {{count}} 位学习者显示教师的评分。请在 LMS 成绩册中移除评分覆盖，以显示 LearnHouse 的成绩。",
+      "column_errors_hint": "LMS 拒绝了部分按作业划分的列中的成绩。请检查它是否接受 JAK Consult 所创建列的分数。",
+      "changed_in_lms_hint": "教师在 LMS 成绩册中更改了这些成绩，因此 JAK Consult 不再更新它们。点击即可用 JAK Consult 的成绩覆盖。",
+      "overwrite_confirm": "用 JAK Consult 的成绩替换教师在 LMS 中更改过的成绩？",
+      "kept_by_lms_other": "LMS 仍在为 {{count}} 位学习者显示教师的评分。请在 LMS 成绩册中移除评分覆盖，以显示 JAK Consult 的成绩。",
       "not_graded": "未评分",
       "sync_roster": "同步名单",
       "sync_grades": "同步成绩",
@@ -19441,7 +19441,7 @@
       "rotated": "正在使用新的签名密钥",
       "remove_link": "移除放置位置",
       "remove_link_confirm": "忘记此放置位置？如果 LMS 再次打开它，它会重新出现。",
-      "kept_by_lms_one": "LMS 仍显示 {{count}} 位学习者的教师评分。如需显示 LearnHouse 成绩，请在 LMS 成绩册中移除成绩覆盖。"
+      "kept_by_lms_one": "LMS 仍显示 {{count}} 位学习者的教师评分。如需显示 JAK Consult 成绩，请在 LMS 成绩册中移除成绩覆盖。"
     }
   },
   "paths": {
@@ -19912,7 +19912,7 @@
       "password_placeholder": "输入您的密码",
       "signing_in": "正在登录...",
       "sign_in": "登录",
-      "backoffice_only": "仅限 LearnHouse 平台团队使用"
+      "backoffice_only": "仅限 JAK Consult 平台团队使用"
     },
     "pages": {
       "analytics": "全局分析",
@@ -19960,7 +19960,7 @@
     },
     "ee_error": {
       "required_title": "需要企业版许可证",
-      "required_desc": "此端点属于 LearnHouse 企业版，在当前部署中不可用。",
+      "required_desc": "此端点属于 JAK Consult 企业版，在当前部署中不可用。",
       "inactive_title": "企业版功能目前不可用",
       "inactive_desc": "EE 许可证检查失败（<code>{{reason}}</code>）。所有 <code>/ee/*</code> 端点都返回 503，因此此页面无法加载其数据。",
       "what_to_check": "需要检查的内容",
@@ -20184,7 +20184,7 @@
     },
     "ee_required": {
       "title": "需要企业版许可证",
-      "description": " Backoffice 仪表板属于 LearnHouse 企业版，在当前部署中不可用。"
+      "description": " Backoffice 仪表板属于 JAK Consult 企业版，在当前部署中不可用。"
     },
     "access_denied": {
       "title": "拒绝访问",
@@ -20192,7 +20192,7 @@
     },
     "shell": {
       "platform": "Backoffice",
-      "title": "LearnHouse Backoffice",
+      "title": "JAK Consult Backoffice",
       "subtitle": "Backoffice",
       "navigation": "控制台导航",
       "open_menu": "打开菜单",
@@ -21358,7 +21358,7 @@
       "permission": "权限",
       "allowed": "允许",
       "not_allowed": "不允许",
-      "add_desc": "对方需要已有 LearnHouse 账户。",
+      "add_desc": "对方需要已有 JAK Consult 账户。",
       "identity": "邮箱或用户名",
       "identity_hint": "现有账户",
       "note": "备注",
@@ -21407,7 +21407,7 @@
     },
     "system": {
       "title": "系统",
-      "subtitle": "此 LearnHouse 实例及其所依赖服务的运行状况。",
+      "subtitle": "此 JAK Consult 实例及其所依赖服务的运行状况。",
       "unknown": "未知",
       "ok": "正常",
       "down": "宕机",
@@ -22003,7 +22003,7 @@
       "edited": "编辑于 {{date}}",
       "edit": "编辑",
       "name": "名称",
-      "name_placeholder": "欢迎使用 LearnHouse",
+      "name_placeholder": "欢迎使用 JAK Consult",
       "category_label": "类别",
       "category": {
         "transactional": "事务邮件",
@@ -23324,7 +23324,7 @@
   "error_catalog": {
     "version_mismatch": {
       "title": "应用刚刚更新",
-      "description": "此页面打开期间发布了新版本的 LearnHouse，因此暂时不同步。重新加载即可获取最新版本。"
+      "description": "此页面打开期间发布了新版本的 JAK Consult，因此暂时不同步。重新加载即可获取最新版本。"
     },
     "chunk_load": {
       "title": "页面的一部分未能加载",
@@ -23441,7 +23441,7 @@
         "url": "录制链接",
         "action_items": "待办事项",
         "transcribed": "转录文本已就绪",
-        "empty_description": "上传录制文件或粘贴链接。添加转录文本后，LearnHouse 会为您撰写摘要。",
+        "empty_description": "上传录制文件或粘贴链接。添加转录文本后，JAK Consult 会为您撰写摘要。",
         "empty_title": "暂无录制",
         "in_course": "所在课程",
         "transcript_optional": "转录文本（可选）",
@@ -23561,7 +23561,7 @@
         "make_default": "设为默认",
         "use_own_app": "使用您自己的应用",
         "client_id": "客户端 ID",
-        "meet_description": "内置功能，由 LearnHouse 托管",
+        "meet_description": "内置功能，由 JAK Consult 托管",
         "default": "默认",
         "defaults_title": "默认设置",
         "reminders_description": "邮件将发送给已报名的用户和主持人。",
@@ -23741,9 +23741,9 @@
       "where": "地点",
       "repeat_monthly": "每月",
       "provider": "会议工具",
-      "provider_connected_hint": "LearnHouse 会使用 {{account}} 创建 {{provider}} 会议。",
+      "provider_connected_hint": "JAK Consult 会使用 {{account}} 创建 {{provider}} 会议。",
       "attendance_completion_hint": "学员停留足够长的时间后，将课程活动标记为完成",
-      "provider_embedded_hint": "在 LearnHouse 内运行。无需其他账户。",
+      "provider_embedded_hint": "在 JAK Consult 内运行。无需其他账户。",
       "waiting_room": "等候室",
       "no_board": "无面板",
       "provider_link_hint": "粘贴您的 {{provider}} 链接。聊天、问答、投票和出勤记录仍在此处运行。",
@@ -23911,7 +23911,7 @@
       "recording_started": "正在录制。通话中的所有人都能看到。",
       "stop_recording": "停止录制",
       "remove": "移出通话",
-      "unavailable_body": "聊天、问答和投票照常可用。请联系管理员设置 LearnHouse Meet。",
+      "unavailable_body": "聊天、问答和投票照常可用。请联系管理员设置 JAK Consult Meet。",
       "view_only_title": "以他人身份查看时无法使用通话",
       "view_only_body": "你正在以只读模式用其他成员的身份查看此房间，因此无法以对方身份加入通话。结束该会话后即可用自己的身份加入。",
       "media_blocked_body": "浏览器已连接到通话服务器，但音频和视频无法传输。防火墙或 VPN 可能拦截了通话：请换一个网络后重试。聊天、问答和投票仍可使用。",
@@ -23957,7 +23957,7 @@
       "recordings": "录制",
       "cancelled_body": "此场次已被主持人取消。",
       "who": "谁可以加入",
-      "in_learnhouse": "{{provider}}，在 LearnHouse 内",
+      "in_learnhouse": "{{provider}}，在 JAK Consult 内",
       "sign_in_to_join": "登录后即可报名并加入。",
       "in_the_room": "会议室内",
       "waiting_body": "时间到了。主持人尚未开始；请进入等候室，开始后会放您进入。",
@@ -24003,7 +24003,7 @@
         "submit_series": "安排 {{count}} 个场次",
         "title": "安排直播课堂",
         "submit": "安排场次",
-        "description": "在 LearnHouse 内直接开展课程、答疑时间或活动。"
+        "description": "在 JAK Consult 内直接开展课程、答疑时间或活动。"
       }
     },
     "course_modal": {
@@ -24369,7 +24369,7 @@
   },
   "ai_brand": {
     "badge": "AI",
-    "mark_alt": "LearnHouse AI",
+    "mark_alt": "JAK Consult AI",
     "thinking": "AI 正在思考…"
   },
   "learner": {
@@ -24831,8 +24831,8 @@
     "revoke_hint": "您可以随时在“账户 > AI 应用”中断开该应用。",
     "signed_in_as": "已登录为 {{user}}",
     "the_org": "该组织",
-    "title": "{{client}} 想要连接到 LearnHouse",
-    "unverified": "LearnHouse 尚未验证此应用。仅当这是您本人发起的连接时才继续。"
+    "title": "{{client}} 想要连接到 JAK Consult",
+    "unverified": "JAK Consult 尚未验证此应用。仅当这是您本人发起的连接时才继续。"
   },
   "public_boards": {
     "empty_description": "看板是供大家实时规划、绘制和协作的共享白板。公开看板会显示在这里。",
@@ -24938,7 +24938,7 @@
       "cost_per_attempt_other": "学员每次尝试约 {{count}} 积分",
       "goal": "学员的目标",
       "goal_hint": "学员需要在对话中达成的目标",
-      "graded_by": "由 LearnHouse AI 评分",
+      "graded_by": "由 JAK Consult AI 评分",
       "key_point_placeholder": "学员应该提到的一个要点",
       "key_points": "要点",
       "key_points_hint": "讲解必须涵盖的内容（1-8 条）",
@@ -25576,7 +25576,7 @@
       "ai_desc": "由 AI 提供的额外帮助。每次使用都会消耗组织的 AI 积分。",
       "ai_hints": "解释我的错误",
       "ai_hints_desc": "答错后，学员可以问 AI 为什么错了。",
-      "ai_title": "LearnHouse AI",
+      "ai_title": "JAK Consult AI",
       "challenge": "限时挑战",
       "challenge_desc": "整个 Play 与时间赛跑。",
       "combo": "连击倍率",
@@ -25659,7 +25659,7 @@
       "step_types": "步骤类型",
       "step_types_count_one": "{{count}} 种类型",
       "step_types_count_other": "{{count}} 种类型",
-      "subtitle": "LearnHouse AI 撰写的步骤，保存前可自由编辑。",
+      "subtitle": "JAK Consult AI 撰写的步骤，保存前可自由编辑。",
       "tab_adjust": "调整",
       "tab_append": "添加步骤",
       "tab_new": "新建 Play",
@@ -25799,8 +25799,8 @@
         "explaining": "讲解中…",
         "feedback_above": "请查看上方的 AI 反馈。",
         "goal": "你的目标",
-        "graded_by": "LearnHouse AI",
-        "graded_note": "由 LearnHouse AI 评分",
+        "graded_by": "JAK Consult AI",
+        "graded_note": "由 JAK Consult AI 评分",
         "grading": "评分中…",
         "key_points": "要点",
         "message_placeholder": "输入你的消息…",
@@ -25811,7 +25811,7 @@
         "open_answer": "用自己的话作答",
         "passed": "通过",
         "persona": "角色",
-        "played_by_ai": "由 LearnHouse AI 扮演",
+        "played_by_ai": "由 JAK Consult AI 扮演",
         "point_covered": "已涵盖",
         "point_missed": "遗漏",
         "reason_anonymous": "登录后即可获得此步骤的 AI 反馈。",
@@ -26181,8 +26181,8 @@
       "word_bank_source": "写出圆的面积公式。"
     },
     "step_groups": {
-      "ai": "LearnHouse AI",
-      "ai_desc": "开放式回答由 LearnHouse AI 实时评分。学员每次尝试都会消耗组织的 AI 积分。",
+      "ai": "JAK Consult AI",
+      "ai_desc": "开放式回答由 JAK Consult AI 实时评分。学员每次尝试都会消耗组织的 AI 积分。",
       "apply": "应用",
       "apply_desc": "在真实情境中运用所学内容。",
       "check": "检查理解",
@@ -26509,7 +26509,7 @@
   "play_activity": {
     "type_label": "Play",
     "type_description": "来自 Plays 的分步 Play，通过它即可完成。",
-    "needs_enterprise": "此活动需要 LearnHouse Enterprise",
+    "needs_enterprise": "此活动需要 JAK Consult Enterprise",
     "preview": "分步 Play（打开即可体验）",
     "step_count_one": "{{count}} 个步骤",
     "step_count_other": "{{count}} 个步骤",
@@ -27915,7 +27915,7 @@
         },
         "okta": {
           "name": "Okta",
-          "s1": "在 Okta Admin Console 中打开你的 LearnHouse 应用(或创建应用集成),并在 General → App Settings 下启用 SCIM 同步。",
+          "s1": "在 Okta Admin Console 中打开你的 JAK Consult 应用(或创建应用集成),并在 General → App Settings 下启用 SCIM 同步。",
           "s2": "打开 Provisioning → Integration,粘贴 SCIM connector base URL。",
           "s3": "将用户的唯一标识字段设置为 userName。",
           "s4": "开启 Push New Users、Push Profile Updates 和 Push Groups。",
@@ -27942,7 +27942,7 @@
           "name": "JumpCloud · OneLogin",
           "s1": "JumpCloud:在 SSO Applications 中打开应用的 Identity Management 选项卡(或添加自定义 SCIM 应用),粘贴 Base URL 和作为 Bearer 令牌的令牌,测试后激活。",
           "s2": "OneLogin:添加 SCIM Provisioner with SAML (SCIM v2 Enterprise) 应用,设置 SCIM Base URL 和 SCIM Bearer Token,并启用同步。",
-          "s3": "两者默认都以邮箱作为 userName 发送;组会同步到 LearnHouse 用户组。",
+          "s3": "两者默认都以邮箱作为 userName 发送;组会同步到 JAK Consult 用户组。",
           "s4": "任何 SCIM 2.0 客户端都可使用:支持对 userName、emails.value 和 externalId 的筛选,以及 PATCH 和 PUT。"
         }
       },
@@ -27952,9 +27952,9 @@
         "default_role_hint": "下方的组规则可以指定不同的角色。",
         "default_role_default": "默认(成员)",
         "link_existing": "关联现有账号",
-        "link_existing_hint": "当某人已有使用相同邮箱的 LearnHouse 账号时,将其加入组织,而不是拒绝。",
+        "link_existing_hint": "当某人已有使用相同邮箱的 JAK Consult 账号时,将其加入组织,而不是拒绝。",
         "deprovision": "当某人被停用或移除时",
-        "deprovision_hint": "其 LearnHouse 账号不会被删除;只会更改其对本组织的访问权限。",
+        "deprovision_hint": "其 JAK Consult 账号不会被删除;只会更改其对本组织的访问权限。",
         "deactivate": "停用",
         "deactivate_hint": "撤销访问权限,保留其资料和培训历史。重新启用后会恢复其角色和组。",
         "remove": "移除",
@@ -29352,7 +29352,7 @@
         "reason": "原因",
         "added_on": "添加时间",
         "global": "平台",
-        "global_hint": "因硬退信或投诉，已在所有 LearnHouse 组织中屏蔽。无法在此处移除。",
+        "global_hint": "因硬退信或投诉，已在所有 JAK Consult 组织中屏蔽。无法在此处移除。",
         "remove": "移除",
         "remove_title": "移除此屏蔽？",
         "remove_message": "如果 {{email}} 已订阅，将可以再次收到新闻通讯邮件。",
@@ -29680,8 +29680,8 @@
       "provider": {
         "title": "邮件服务商",
         "description": "负责投递您邮件的服务",
-        "not_allowed": "您的方案通过 LearnHouse 平台发送，平台会为您处理预热、退信和投诉。此平台不支持使用自己的服务商。",
-        "platform": "LearnHouse",
+        "not_allowed": "您的方案通过 JAK Consult 平台发送，平台会为您处理预热、退信和投诉。此平台不支持使用自己的服务商。",
+        "platform": "JAK Consult",
         "platform_hint": "托管投递，无需任何设置",
         "smtp": "您的 SMTP 服务器",
         "smtp_hint": "任何提供 SMTP 的服务商",
@@ -29720,7 +29720,7 @@
         "recipients_one": "{{formatted}} 位收件人",
         "recipients_other": "{{formatted}} 位收件人",
         "review_hint": "超过此规模的营销活动会经过快速人工检查，避免失误损害您的信誉。",
-        "footer": "这些限制保护所有通过 LearnHouse 发送邮件的用户的信誉。只要您的退信率和投诉率保持在较低水平，限制就会自动放宽。"
+        "footer": "这些限制保护所有通过 JAK Consult 发送邮件的用户的信誉。只要您的退信率和投诉率保持在较低水平，限制就会自动放宽。"
       },
       "bimi": {
         "title": "收件箱中的徽标（BIMI）",
@@ -30449,12 +30449,12 @@
       }
     },
     "reasons": {
-      "review_threshold": "{{count}} 位收件人超过了新发件人在 LearnHouse 团队审核前可发送的 {{threshold}} 位上限。",
+      "review_threshold": "{{count}} 位收件人超过了新发件人在 JAK Consult 团队审核前可发送的 {{threshold}} 位上限。",
       "volume_spike": "待审核：{{count}} 封邮件相比你平时的发送量出现骤增。",
       "campaign_bounces": "前 {{sent}} 封邮件中有 {{bounced}} 封退信，列表似乎已过时。",
       "bounce_rate": "过去 {{days}} 天退信率 {{rate}}%（上限 {{limit}}%）。",
       "complaint_rate": "过去 {{days}} 天垃圾邮件投诉率 {{rate}}%（上限 {{limit}}%）。",
-      "suspended": "已被 LearnHouse 团队停用：{{reason}}"
+      "suspended": "已被 JAK Consult 团队停用：{{reason}}"
     },
     "sender": {
       "custom": "自定义名称",
@@ -30940,7 +30940,7 @@
     "history": {
       "empty": "该组还没有任何动态",
       "via": {
-        "system": "LearnHouse",
+        "system": "JAK Consult",
         "rules": "规则",
         "schedule": "日程安排",
         "expiry": "结束日期",
@@ -31152,7 +31152,7 @@
     "reconnect": "重新连接",
     "manage": "管理",
     "finish_setup": "完成设置",
-    "footnote": "LearnHouse 只发送您映射的字段，并且只在您确认共享内容之后发送。",
+    "footnote": "JAK Consult 只发送您映射的字段，并且只在您确认共享内容之后发送。",
     "load_error": "无法加载集成",
     "retry": "重试",
     "loading": "正在加载…",
@@ -31173,7 +31173,7 @@
     },
     "environment": {
       "title": "连接哪个 Salesforce 组织？",
-      "description": "接下来您将登录 Salesforce 并授权 LearnHouse 访问。",
+      "description": "接下来您将登录 Salesforce 并授权 JAK Consult 访问。",
       "production": "生产环境",
       "production_hint": "您的正式组织（login.salesforce.com）",
       "sandbox": "沙盒",
@@ -31207,15 +31207,15 @@
     "disconnect": {
       "button": "断开连接",
       "title": "断开 {{provider}}？",
-      "message": "LearnHouse 将停止同步、撤销其访问权限，并忘记它创建过哪些记录。{{provider}} 中已有的联系人会保留。",
+      "message": "JAK Consult 将停止同步、撤销其访问权限，并忘记它创建过哪些记录。{{provider}} 中已有的联系人会保留。",
       "confirm": "断开连接"
     },
     "broken": {
       "title": "连接需要处理",
-      "description": "LearnHouse 已无法访问您的 CRM。请在集成页面重新连接。"
+      "description": "JAK Consult 已无法访问您的 CRM。请在集成页面重新连接。"
     },
     "consent": {
-      "title": "查看 LearnHouse 与 {{provider}} 共享的内容",
+      "title": "查看 JAK Consult 与 {{provider}} 共享的内容",
       "intro": "目前尚未发送任何数据。接受后，成员数据将开始同步到 {{account}}。",
       "fields_title": "成员字段",
       "fields_hint": "只会发送这些已映射的字段。您可以随时更改映射。",
@@ -31277,7 +31277,7 @@
     },
     "mapping": {
       "title": "字段映射",
-      "description": "选择哪些 LearnHouse 字段发送到 {{provider}}，以及哪些少量字段回传。",
+      "description": "选择哪些 JAK Consult 字段发送到 {{provider}}，以及哪些少量字段回传。",
       "preset": "映射预设",
       "presets": {
         "recommended": "推荐",
@@ -31285,7 +31285,7 @@
         "basic": "仅基础字段",
         "custom": "自定义"
       },
-      "learnhouse_field": "LearnHouse 字段",
+      "learnhouse_field": "JAK Consult 字段",
       "direction": "方向",
       "crm_field": "{{provider}} 字段",
       "on": "启用",
@@ -31298,7 +31298,7 @@
       "remove": "移除字段",
       "saved": "映射已保存",
       "preset_applied": "预设已应用",
-      "only_mapped": "只有已映射的字段会离开 LearnHouse。来自 CRM 的字段只能填充此组织的人员数据和注册答案。",
+      "only_mapped": "只有已映射的字段会离开 JAK Consult。来自 CRM 的字段只能填充此组织的人员数据和注册答案。",
       "groups": {
         "standard": "成员",
         "people": "人员数据",
@@ -31307,15 +31307,15 @@
       },
       "create_title_one": "有 {{count}} 个推荐字段尚未在您的 CRM 中",
       "create_title_other": "有 {{count}} 个推荐字段尚未在您的 CRM 中",
-      "create_hint_hubspot": "LearnHouse 可以将它们添加到“LearnHouse”属性组中。",
-      "create_hint_salesforce": "LearnHouse 可以将它们添加为 Contact 上的自定义字段，对已连接的用户可见。",
+      "create_hint_hubspot": "JAK Consult 可以将它们添加到“JAK Consult”属性组中。",
+      "create_hint_salesforce": "JAK Consult 可以将它们添加为 Contact 上的自定义字段，对已连接的用户可见。",
       "create_button": "创建字段",
       "create_confirm_title": "向 {{provider}} 添加字段？",
-      "create_confirm_message": "LearnHouse 将在 {{provider}} 中创建这些字段。它们仅保存学习数据，之后可以从 {{provider}} 中删除。",
+      "create_confirm_message": "JAK Consult 将在 {{provider}} 中创建这些字段。它们仅保存学习数据，之后可以从 {{provider}} 中删除。",
       "created": "字段已创建"
     },
     "sources": {
-      "learnhouse_id": "LearnHouse ID",
+      "learnhouse_id": "JAK Consult ID",
       "first_name": "名",
       "last_name": "姓",
       "username": "用户名",
@@ -31372,8 +31372,8 @@
     },
     "companies": {
       "title": "企业",
-      "description_hubspot": "LearnHouse 企业会成为 HubSpot 公司，并关联其成员。",
-      "description_salesforce": "LearnHouse 企业会成为 Salesforce 客户，其成员作为联系人关联。",
+      "description_hubspot": "JAK Consult 企业会成为 HubSpot 公司，并关联其成员。",
+      "description_salesforce": "JAK Consult 企业会成为 Salesforce 客户，其成员作为联系人关联。",
       "sync": "同步企业",
       "sync_hint": "名称、网站和成员数量。成员会关联到企业记录。"
     },
@@ -31393,8 +31393,8 @@
     },
     "rules": {
       "title": "来自 CRM",
-      "description_hubspot": "当联系人加入 HubSpot 列表或达到某个生命周期阶段时，LearnHouse 可以邀请他们、将其加入用户组并为其报名课程。",
-      "description_salesforce": "当联系人加入营销活动或某个字段取到特定值时，LearnHouse 可以邀请他们、将其加入用户组并为其报名课程。",
+      "description_hubspot": "当联系人加入 HubSpot 列表或达到某个生命周期阶段时，JAK Consult 可以邀请他们、将其加入用户组并为其报名课程。",
+      "description_salesforce": "当联系人加入营销活动或某个字段取到特定值时，JAK Consult 可以邀请他们、将其加入用户组并为其报名课程。",
       "new": "新建规则",
       "new_title": "新建规则",
       "edit_title": "编辑规则",
@@ -31507,23 +31507,23 @@
     },
     "inbound_url": {
       "title": "入站 URL",
-      "hubspot": "HubSpot 会将变更发送到此处。在 LearnHouse Cloud 上已为您自动配置；如果使用您自己的应用，请将其添加为应用的 Webhook URL，并订阅联系人属性变更。",
+      "hubspot": "HubSpot 会将变更发送到此处。在 JAK Consult Cloud 上已为您自动配置；如果使用您自己的应用，请将其添加为应用的 Webhook URL，并订阅联系人属性变更。",
       "salesforce": "在 Salesforce 中，为 Contact 或 Campaign Member 创建一条使用此端点 URL 的出站消息，并将其添加到流程或工作流规则中。请妥善保管此 URL。"
     },
     "connection": {
       "title": "连接",
-      "description": "LearnHouse 同步的 CRM 账户。",
+      "description": "JAK Consult 同步的 CRM 账户。",
       "connected_at": "连接时间",
       "app": "应用",
       "own_app": "您自己的应用",
-      "platform_app": "LearnHouse 应用",
+      "platform_app": "JAK Consult 应用",
       "consent": "同意时间"
     },
     "error_generic": "出了点问题。请重试。"
   },
   "demo_instance": {
     "access": {
-      "eyebrow": "你的 LearnHouse 演示",
+      "eyebrow": "你的 JAK Consult 演示",
       "welcome": "欢迎",
       "welcome_name": "欢迎，{{name}}",
       "ready": "你的专属演示已准备就绪。",
@@ -31533,7 +31533,7 @@
       "open_until_days": "开放至 {{date}} · 剩余天数：{{count}}",
       "enter": "进入演示",
       "no_password": "无需密码，此链接仅供你使用。",
-      "footer": "由 LearnHouse 提供支持",
+      "footer": "由 JAK Consult 提供支持",
       "refused_title": "此链接无法使用",
       "ask_owner": "请向发送者索取新的链接。",
       "refused_invalid": "此演示链接无效。",
@@ -31547,8 +31547,8 @@
     "ended": {
       "title": "此演示已结束",
       "still_open": "此演示仍在开放",
-      "body": "感谢你试用 LearnHouse。你的演示现已关闭。",
-      "body_company": "感谢 {{company}} 试用 LearnHouse。你的演示现已关闭。",
+      "body": "感谢你试用 JAK Consult。你的演示现已关闭。",
+      "body_company": "感谢 {{company}} 试用 JAK Consult。你的演示现已关闭。",
       "next": "想继续使用？我们可以为你延长演示，或搭建你自己的平台。",
       "back": "返回演示",
       "owner": "你的联系人：{{name}}"
@@ -31703,7 +31703,7 @@
     },
     "push": {
       "title": "推送通知",
-      "description": "向你手机上的 LearnHouse 移动应用发送通知。"
+      "description": "向你手机上的 JAK Consult 移动应用发送通知。"
     },
     "categories": {
       "messages": "消息",
@@ -32129,7 +32129,7 @@
     "entering": "正在打开 {{org}}…",
     "entry_failed": "无法开始模拟",
     "no_access_title": "你无权访问 {{org}}",
-    "no_access_desc": "请向 LearnHouse 管理员申请模拟权限。",
+    "no_access_desc": "请向 JAK Consult 管理员申请模拟权限。",
     "back_to_console": "返回 Backoffice",
     "retry": "重试",
     "refused_private": "即使以学员身份查看，学员的私信也保持私密。",
@@ -32144,13 +32144,13 @@
     "entry_error_org": "找不到此组织。",
     "entry_error_no_members": "此组织没有可模拟的成员。请改为在 Backoffice 中预览某个角色。",
     "entry_error_staff": "无法模拟平台工作人员。",
-    "entry_error_link": "此页面是从 LearnHouse 外部链接打开的。点击“重试”以模拟此组织。"
+    "entry_error_link": "此页面是从 JAK Consult 外部链接打开的。点击“重试”以模拟此组织。"
   },
   "mobile_app": {
     "title": "获取移动应用",
     "heading": "在手机上学习",
-    "body": "打开 LearnHouse 应用并扫描此二维码以连接到这所学校。",
-    "qr_alt": "在 LearnHouse 应用中打开这所学校的二维码",
+    "body": "打开 JAK Consult 应用并扫描此二维码以连接到这所学校。",
+    "qr_alt": "在 JAK Consult 应用中打开这所学校的二维码",
     "qr_actions": "右键单击以保存或复制二维码",
     "copy_image": "复制图片",
     "download_png": "下载 PNG",
@@ -32163,8 +32163,8 @@
   "license": {
     "locked": {
       "title": "此平台暂不可用",
-      "description": "该平台的 LearnHouse 许可证已失效，因此平台目前已暂停。",
-      "admin_hint": "管理员：请联系 LearnHouse 恢复访问。",
+      "description": "该平台的 JAK Consult 许可证已失效，因此平台目前已暂停。",
+      "admin_hint": "管理员：请联系 JAK Consult 恢复访问。",
       "retry": "重试"
     },
     "banner": {
@@ -32848,7 +32848,7 @@
     "watermark_email": "邮箱",
     "watermark_name": "姓名",
     "drm_title": "受保护视频的许可证检查",
-    "drm_description": "每位学员都会获得一个短期令牌。{{provider}} 在播放受 DRM 保护的视频前会向 LearnHouse 核验，只有能打开该课程的人才能获得许可证。",
+    "drm_description": "每位学员都会获得一个短期令牌。{{provider}} 在播放受 DRM 保护的视频前会向 JAK Consult 核验，只有能打开该课程的人才能获得许可证。",
     "drm_url_label": "授权后端 URL",
     "drm_url_hint": "将其粘贴到 {{provider}} 的授权后端设置中。并在那里开启严格模式，这样检查无法访问时不会播放任何内容。",
     "drm_uuid_hint": "请用视频 ID（{{provider}} 中的 UUID）链接受保护的视频，使每个令牌只对应一个视频。",
@@ -32870,7 +32870,7 @@
         "statements": "语句"
       },
       "record_title": "学习记录",
-      "record_subtitle": "LearnHouse 会把学习者的行为转换为 xAPI 语句，存储在你的内置 LRS 中，并转发到你的连接。",
+      "record_subtitle": "JAK Consult 会把学习者的行为转换为 xAPI 语句，存储在你的内置 LRS 中，并转发到你的连接。",
       "platform_events": "将学习事件记录为 xAPI 语句",
       "platform_events_hint": "报名、课时、测验、作业、证书等。课件包内容（Tin Can、cmi5）始终会上报。",
       "actor_format": "识别学习者的方式",
@@ -32881,8 +32881,8 @@
       },
       "actor_hint": {
         "mbox": "语句包含学习者的邮箱，因此任何 LRS 都能将其与人对应。",
-        "mbox_sha1sum": "语句包含邮箱的 SHA-1：可以匹配，但地址不会离开 LearnHouse。",
-        "account": "语句包含学习者在你网站上的 LearnHouse ID，不含邮箱。"
+        "mbox_sha1sum": "语句包含邮箱的 SHA-1：可以匹配，但地址不会离开 JAK Consult。",
+        "account": "语句包含学习者在你网站上的 JAK Consult ID，不含邮箱。"
       },
       "retention": "语句保留时长",
       "retention_hint": "内置 LRS 保留语句的时间。你的连接会保留各自的副本。",
@@ -32918,7 +32918,7 @@
       },
       "stat": {
         "total": "已存储语句",
-        "platform": "LearnHouse 事件（30 天）",
+        "platform": "JAK Consult 事件（30 天）",
         "content": "来自课件包（30 天）",
         "external": "来自其他系统（30 天）"
       },
@@ -32943,7 +32943,7 @@
       "sources": "发送内容",
       "source": {
         "all": "全部",
-        "platform": "LearnHouse 事件",
+        "platform": "JAK Consult 事件",
         "content": "课件包内容",
         "external": "来自其他系统"
       },
@@ -32986,7 +32986,7 @@
       "secret_once": "请立即复制密文：它只显示一次。",
       "done": "完成",
       "no_credentials": "暂无凭据",
-      "no_credentials_hint": "在 LearnHouse 中启动的课件包使用各自的短期密钥；凭据供其他系统使用。",
+      "no_credentials_hint": "在 JAK Consult 中启动的课件包使用各自的短期密钥；凭据供其他系统使用。",
       "last_used": "上次使用：{{date}}",
       "revoke": "吊销凭据",
       "revoke_confirm": "吊销 {{name}}？使用它的系统会立即失去访问权限。",

@@ -1,7 +1,7 @@
 import { afterEach, beforeAll, describe, expect, mock, test } from "bun:test";
 import { Window } from "happy-dom";
 
-// In an org only staff belong to, the badge acts as "LearnHouse": unlike a
+// In an org only staff belong to, the badge acts as "JAK Consult": unlike a
 // role preview, it can move between read-only and full access.
 
 const win = new Window({ url: "https://acme.example.com/" });
@@ -57,8 +57,8 @@ async function openBadge(target) {
 
 describe("impersonation badge in an org only staff belong to", () => {
   test("the stand-in shows its role and can change mode", async () => {
-    const { text, readOnlyToggle, adminPill } = await openBadge({ label: "LearnHouse", stand_in: true });
-    expect(text).toContain("LearnHouse");
+    const { text, readOnlyToggle, adminPill } = await openBadge({ label: "JAK Consult", stand_in: true });
+    expect(text).toContain("JAK Consult");
     expect(text).toContain("Admin");
     expect(readOnlyToggle.disabled).toBe(false);
     expect(adminPill.disabled).toBe(false);

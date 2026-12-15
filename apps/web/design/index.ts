@@ -1,5 +1,5 @@
 /**
- * The LearnHouse V2 design system: one import for new UI.
+ * The JAK Consult V2 design system: one import for new UI.
  *
  *   import { DashPage, DashPageHeader, Panel, Button, SubTabs, AIButton, tokens } from '@/design'
  *

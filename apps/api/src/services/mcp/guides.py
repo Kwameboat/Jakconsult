@@ -1,5 +1,5 @@
 """Reference pages the MCP server serves as resources (learnhouse://guide/...):
-how to teach well in LearnHouse and the exact build_course spec, so an
+how to teach well in JAK Consult and the exact build_course spec, so an
 assistant can build a strong course without trial and error."""
 
 from __future__ import annotations
@@ -147,7 +147,7 @@ Example:
         + "\n```\n",
     ),
     "assessments": (
-        "Assessments in LearnHouse",
+        "Assessments in JAK Consult",
         """# Assessments
 
 - **Ungraded checks inside pages**: `quiz` (multiple choice, single or select-all; `true_false`;

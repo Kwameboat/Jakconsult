@@ -1,4 +1,4 @@
-"""Seed a peer review demo into a local LearnHouse database. Local use only.
+"""Seed a peer review demo into a local JAK Consult database. Local use only.
 
     cd apps/api && uv run python scripts/seed_peer_review_demo.py <org_slug> <course_uuid>
 

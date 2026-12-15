@@ -7,7 +7,7 @@ who created it, and also needs its own ``organizations`` right), the Pro
 plan's ``webhooks`` feature, the endpoint cap and the URL safety checks.
 
 Creating an endpoint or pointing one at a new URL sends organization data
-outside LearnHouse, so it needs approval; the signing secret is returned once,
+outside JAK Consult, so it needs approval; the signing secret is returned once,
 on creation.
 """
 

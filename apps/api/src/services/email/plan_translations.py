@@ -1,4 +1,4 @@
-"""Copy for the emails LearnHouse sends an org's admins about their own plan:
+"""Copy for the emails JAK Consult sends an org's admins about their own plan:
 the trial sequence and the notice when the org moves to the Free plan.
 
 Merged into the shared email bundle (same ``t()`` lookup, English fallback per
@@ -12,7 +12,7 @@ from typing import Final
 
 PLAN_EMAIL_TRANSLATIONS: Final[dict[str, dict[str, str]]] = {
     "en": {
-        "plan_email.common.footer": "You're receiving this because you're an admin of {org_name} on LearnHouse.",
+        "plan_email.common.footer": "You're receiving this because you're an admin of {org_name} on JAK Consult.",
 
         "plan_email.trial_welcome.subject": "{org_name} has every {plan_name} feature for {days} days",
         "plan_email.trial_welcome.heading": "Everything is unlocked for {days} days",
@@ -45,7 +45,7 @@ PLAN_EMAIL_TRANSLATIONS: Final[dict[str, dict[str, str]]] = {
         "plan_email.plan_downgraded.cta": "See your plan",
     },
     "fr": {
-        "plan_email.common.footer": "Vous recevez cet e-mail parce que vous êtes administrateur de {org_name} sur LearnHouse.",
+        "plan_email.common.footer": "Vous recevez cet e-mail parce que vous êtes administrateur de {org_name} sur JAK Consult.",
 
         "plan_email.trial_welcome.subject": "{org_name} profite de toutes les fonctionnalités {plan_name} pendant {days} jours",
         "plan_email.trial_welcome.heading": "Tout est débloqué pendant {days} jours",
@@ -78,7 +78,7 @@ PLAN_EMAIL_TRANSLATIONS: Final[dict[str, dict[str, str]]] = {
         "plan_email.plan_downgraded.cta": "Voir votre formule",
     },
     "de": {
-        "plan_email.common.footer": "Du erhältst diese E-Mail, weil du Admin von {org_name} auf LearnHouse bist.",
+        "plan_email.common.footer": "Du erhältst diese E-Mail, weil du Admin von {org_name} auf JAK Consult bist.",
 
         "plan_email.trial_welcome.subject": "{org_name} hat {days} Tage lang alle {plan_name}-Funktionen",
         "plan_email.trial_welcome.heading": "{days} Tage lang ist alles freigeschaltet",
@@ -111,7 +111,7 @@ PLAN_EMAIL_TRANSLATIONS: Final[dict[str, dict[str, str]]] = {
         "plan_email.plan_downgraded.cta": "Deinen Plan ansehen",
     },
     "es": {
-        "plan_email.common.footer": "Recibes este correo porque administras {org_name} en LearnHouse.",
+        "plan_email.common.footer": "Recibes este correo porque administras {org_name} en JAK Consult.",
 
         "plan_email.trial_welcome.subject": "{org_name} tiene todas las funciones de {plan_name} durante {days} días",
         "plan_email.trial_welcome.heading": "Todo desbloqueado durante {days} días",
@@ -144,7 +144,7 @@ PLAN_EMAIL_TRANSLATIONS: Final[dict[str, dict[str, str]]] = {
         "plan_email.plan_downgraded.cta": "Ver tu plan",
     },
     "ar": {
-        "plan_email.common.footer": "تصلك هذه الرسالة لأنك مسؤول في {org_name} على LearnHouse.",
+        "plan_email.common.footer": "تصلك هذه الرسالة لأنك مسؤول في {org_name} على JAK Consult.",
 
         "plan_email.trial_welcome.subject": "كل ميزات {plan_name} متاحة لـ {org_name} لمدة {days} يومًا",
         "plan_email.trial_welcome.heading": "كل شيء مفتوح لمدة {days} يومًا",
@@ -177,7 +177,7 @@ PLAN_EMAIL_TRANSLATIONS: Final[dict[str, dict[str, str]]] = {
         "plan_email.plan_downgraded.cta": "اعرض خطتك",
     },
     "ja": {
-        "plan_email.common.footer": "このメールは、LearnHouse の {org_name} の管理者の方にお送りしています。",
+        "plan_email.common.footer": "このメールは、JAK Consult の {org_name} の管理者の方にお送りしています。",
 
         "plan_email.trial_welcome.subject": "{org_name} で {plan_name} の全機能を {days} 日間ご利用いただけます",
         "plan_email.trial_welcome.heading": "{days} 日間、すべての機能が使えます",
@@ -210,7 +210,7 @@ PLAN_EMAIL_TRANSLATIONS: Final[dict[str, dict[str, str]]] = {
         "plan_email.plan_downgraded.cta": "プランを確認する",
     },
     "pt": {
-        "plan_email.common.footer": "Você está recebendo este e-mail porque é administrador de {org_name} no LearnHouse.",
+        "plan_email.common.footer": "Você está recebendo este e-mail porque é administrador de {org_name} no JAK Consult.",
 
         "plan_email.trial_welcome.subject": "{org_name} tem todos os recursos do {plan_name} por {days} dias",
         "plan_email.trial_welcome.heading": "Tudo liberado por {days} dias",
@@ -243,7 +243,7 @@ PLAN_EMAIL_TRANSLATIONS: Final[dict[str, dict[str, str]]] = {
         "plan_email.plan_downgraded.cta": "Ver seu plano",
     },
     "ru": {
-        "plan_email.common.footer": "Вы получили это письмо, потому что являетесь администратором {org_name} в LearnHouse.",
+        "plan_email.common.footer": "Вы получили это письмо, потому что являетесь администратором {org_name} в JAK Consult.",
 
         "plan_email.trial_welcome.subject": "{org_name}: все возможности {plan_name} на {days} дн.",
         "plan_email.trial_welcome.heading": "Всё открыто на {days} дн.",
@@ -276,7 +276,7 @@ PLAN_EMAIL_TRANSLATIONS: Final[dict[str, dict[str, str]]] = {
         "plan_email.plan_downgraded.cta": "Посмотреть тариф",
     },
     "zh": {
-        "plan_email.common.footer": "你收到这封邮件，是因为你是 LearnHouse 上 {org_name} 的管理员。",
+        "plan_email.common.footer": "你收到这封邮件，是因为你是 JAK Consult 上 {org_name} 的管理员。",
 
         "plan_email.trial_welcome.subject": "{org_name} 可在 {days} 天内使用 {plan_name} 的全部功能",
         "plan_email.trial_welcome.heading": "{days} 天内全部功能开放",
@@ -309,7 +309,7 @@ PLAN_EMAIL_TRANSLATIONS: Final[dict[str, dict[str, str]]] = {
         "plan_email.plan_downgraded.cta": "查看你的套餐",
     },
     "hi": {
-        "plan_email.common.footer": "आपको यह ईमेल इसलिए मिला है क्योंकि आप LearnHouse पर {org_name} के एडमिन हैं।",
+        "plan_email.common.footer": "आपको यह ईमेल इसलिए मिला है क्योंकि आप JAK Consult पर {org_name} के एडमिन हैं।",
 
         "plan_email.trial_welcome.subject": "{org_name} के पास {days} दिनों तक {plan_name} की हर सुविधा है",
         "plan_email.trial_welcome.heading": "{days} दिनों तक सब कुछ खुला है",
@@ -342,7 +342,7 @@ PLAN_EMAIL_TRANSLATIONS: Final[dict[str, dict[str, str]]] = {
         "plan_email.plan_downgraded.cta": "अपना प्लान देखें",
     },
     "ko": {
-        "plan_email.common.footer": "LearnHouse에서 {org_name}의 관리자이기 때문에 이 메일을 받았어요.",
+        "plan_email.common.footer": "JAK Consult에서 {org_name}의 관리자이기 때문에 이 메일을 받았어요.",
 
         "plan_email.trial_welcome.subject": "{org_name}에서 {days}일 동안 {plan_name}의 모든 기능을 쓸 수 있어요",
         "plan_email.trial_welcome.heading": "{days}일 동안 모든 기능이 열려 있어요",
@@ -375,7 +375,7 @@ PLAN_EMAIL_TRANSLATIONS: Final[dict[str, dict[str, str]]] = {
         "plan_email.plan_downgraded.cta": "내 플랜 보기",
     },
     "it": {
-        "plan_email.common.footer": "Ricevi questa email perché sei amministratore di {org_name} su LearnHouse.",
+        "plan_email.common.footer": "Ricevi questa email perché sei amministratore di {org_name} su JAK Consult.",
 
         "plan_email.trial_welcome.subject": "{org_name} ha tutte le funzionalità di {plan_name} per {days} giorni",
         "plan_email.trial_welcome.heading": "Tutto sbloccato per {days} giorni",
@@ -408,7 +408,7 @@ PLAN_EMAIL_TRANSLATIONS: Final[dict[str, dict[str, str]]] = {
         "plan_email.plan_downgraded.cta": "Vedi il tuo piano",
     },
     "tr": {
-        "plan_email.common.footer": "Bu e-postayı LearnHouse'ta {org_name} yöneticisi olduğun için alıyorsun.",
+        "plan_email.common.footer": "Bu e-postayı JAK Consult'ta {org_name} yöneticisi olduğun için alıyorsun.",
 
         "plan_email.trial_welcome.subject": "{org_name}, {days} gün boyunca tüm {plan_name} özelliklerine sahip",
         "plan_email.trial_welcome.heading": "{days} gün boyunca her şey açık",
@@ -441,7 +441,7 @@ PLAN_EMAIL_TRANSLATIONS: Final[dict[str, dict[str, str]]] = {
         "plan_email.plan_downgraded.cta": "Planını gör",
     },
     "vi": {
-        "plan_email.common.footer": "Bạn nhận được email này vì bạn là quản trị viên của {org_name} trên LearnHouse.",
+        "plan_email.common.footer": "Bạn nhận được email này vì bạn là quản trị viên của {org_name} trên JAK Consult.",
 
         "plan_email.trial_welcome.subject": "{org_name} có mọi tính năng của {plan_name} trong {days} ngày",
         "plan_email.trial_welcome.heading": "Mọi thứ đã mở khóa trong {days} ngày",
@@ -474,7 +474,7 @@ PLAN_EMAIL_TRANSLATIONS: Final[dict[str, dict[str, str]]] = {
         "plan_email.plan_downgraded.cta": "Xem gói của bạn",
     },
     "id": {
-        "plan_email.common.footer": "Anda menerima email ini karena Anda admin {org_name} di LearnHouse.",
+        "plan_email.common.footer": "Anda menerima email ini karena Anda admin {org_name} di JAK Consult.",
 
         "plan_email.trial_welcome.subject": "{org_name} mendapat semua fitur {plan_name} selama {days} hari",
         "plan_email.trial_welcome.heading": "Semua fitur terbuka selama {days} hari",
@@ -507,7 +507,7 @@ PLAN_EMAIL_TRANSLATIONS: Final[dict[str, dict[str, str]]] = {
         "plan_email.plan_downgraded.cta": "Lihat paket Anda",
     },
     "pl": {
-        "plan_email.common.footer": "Otrzymujesz tę wiadomość, ponieważ administrujesz {org_name} w LearnHouse.",
+        "plan_email.common.footer": "Otrzymujesz tę wiadomość, ponieważ administrujesz {org_name} w JAK Consult.",
 
         "plan_email.trial_welcome.subject": "{org_name} ma wszystkie funkcje {plan_name} przez {days} dni",
         "plan_email.trial_welcome.heading": "Wszystko odblokowane na {days} dni",
@@ -540,7 +540,7 @@ PLAN_EMAIL_TRANSLATIONS: Final[dict[str, dict[str, str]]] = {
         "plan_email.plan_downgraded.cta": "Zobacz swój plan",
     },
     "uk": {
-        "plan_email.common.footer": "Ви отримали цей лист, тому що є адміністратором {org_name} у LearnHouse.",
+        "plan_email.common.footer": "Ви отримали цей лист, тому що є адміністратором {org_name} у JAK Consult.",
 
         "plan_email.trial_welcome.subject": "{org_name}: усі можливості {plan_name} на {days} дн.",
         "plan_email.trial_welcome.heading": "Усе відкрито на {days} дн.",
@@ -573,7 +573,7 @@ PLAN_EMAIL_TRANSLATIONS: Final[dict[str, dict[str, str]]] = {
         "plan_email.plan_downgraded.cta": "Переглянути тариф",
     },
     "nl": {
-        "plan_email.common.footer": "Je ontvangt deze e-mail omdat je beheerder bent van {org_name} op LearnHouse.",
+        "plan_email.common.footer": "Je ontvangt deze e-mail omdat je beheerder bent van {org_name} op JAK Consult.",
 
         "plan_email.trial_welcome.subject": "{org_name} heeft {days} dagen lang alle functies van {plan_name}",
         "plan_email.trial_welcome.heading": "{days} dagen lang staat alles open",
@@ -606,7 +606,7 @@ PLAN_EMAIL_TRANSLATIONS: Final[dict[str, dict[str, str]]] = {
         "plan_email.plan_downgraded.cta": "Bekijk je abonnement",
     },
     "th": {
-        "plan_email.common.footer": "คุณได้รับอีเมลนี้เพราะคุณเป็นผู้ดูแลของ {org_name} บน LearnHouse",
+        "plan_email.common.footer": "คุณได้รับอีเมลนี้เพราะคุณเป็นผู้ดูแลของ {org_name} บน JAK Consult",
 
         "plan_email.trial_welcome.subject": "{org_name} ใช้ฟีเจอร์ทั้งหมดของ {plan_name} ได้ {days} วัน",
         "plan_email.trial_welcome.heading": "ปลดล็อกทุกอย่างเป็นเวลา {days} วัน",
@@ -639,7 +639,7 @@ PLAN_EMAIL_TRANSLATIONS: Final[dict[str, dict[str, str]]] = {
         "plan_email.plan_downgraded.cta": "ดูแพ็กเกจของคุณ",
     },
     "bn": {
-        "plan_email.common.footer": "আপনি এই ইমেলটি পাচ্ছেন কারণ আপনি LearnHouse-এ {org_name}-এর অ্যাডমিন।",
+        "plan_email.common.footer": "আপনি এই ইমেলটি পাচ্ছেন কারণ আপনি JAK Consult-এ {org_name}-এর অ্যাডমিন।",
 
         "plan_email.trial_welcome.subject": "{days} দিনের জন্য {org_name}-এ {plan_name}-এর সব ফিচার চালু",
         "plan_email.trial_welcome.heading": "{days} দিনের জন্য সবকিছু খোলা",

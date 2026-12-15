@@ -65,7 +65,7 @@ export default function PlayUnavailable({
     reason === 'missing'
       ? t('play_activity.learner.missing_title', 'This play is no longer available')
       : reason === 'enterprise'
-        ? t('play_activity.needs_enterprise', 'This activity needs LearnHouse Enterprise')
+        ? t('play_activity.needs_enterprise', 'This activity needs JAK Consult Enterprise')
         : t('play_activity.learner.unavailable', 'This play is not available')
 
   return (

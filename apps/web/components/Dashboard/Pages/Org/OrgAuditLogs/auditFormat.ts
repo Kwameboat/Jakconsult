@@ -145,7 +145,7 @@ export const UI_STRINGS: Record<string, string> = {
   'via.atlas': 'Atlas',
   'via.system': 'System',
   'via.scim': 'SCIM (identity provider)',
-  'via.support': 'LearnHouse',
+  'via.support': 'JAK Consult',
   'category.auth': 'Sign-in',
   'category.security': 'Security',
   'category.members': 'Members',
@@ -164,7 +164,7 @@ export const UI_STRINGS: Record<string, string> = {
   'actor.system': 'System',
   'actor.unknown': 'Someone',
   'actor.scim': 'Your identity provider',
-  'actor.support': 'LearnHouse',
+  'actor.support': 'JAK Consult',
   'actor.via_token': 'via {{name}}',
   'target.fallback': 'an item',
   'device.desktop': 'Desktop',
@@ -508,7 +508,7 @@ export function actorName(entry: AuditEntry, fallbacks: { system: string; unknow
   if (entry.actor_name) return entry.actor_name
   if (entry.username) return entry.username
   if (!entry.user_id && entry.via === 'scim') return fallbacks.scim ?? fallbacks.system
-  // Platform impersonation shows as "LearnHouse", never a staff name.
+  // Platform impersonation shows as "JAK Consult", never a staff name.
   if (!entry.user_id && entry.via === 'support') return fallbacks.support ?? fallbacks.unknown
   if (!entry.user_id) return entry.via === 'system' || !entry.via ? fallbacks.system : fallbacks.unknown
   return fallbacks.unknown

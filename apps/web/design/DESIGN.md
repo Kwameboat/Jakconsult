@@ -1,4 +1,4 @@
-# LearnHouse V2 design system
+# JAK Consult V2 design system
 
 The dashboard and the learner side were redesigned in one language. This
 folder is where that language lives, so new screens and future updates follow
@@ -221,7 +221,7 @@ const [section, setSection] = useSubTab('general', SECTIONS)
 
 Every AI feature uses `components/Objects/AI/AIBrand.tsx`, nothing hand-made:
 
-- The mark is the LearnHouse AI logo (`public/learnhouse_ai_simple_colored.png`)
+- The mark is the JAK Consult AI logo (`public/learnhouse_ai_simple_colored.png`)
   via `AIMark`; in buttons `AIButton` adds it for you.
 - "Ask AI" / generate actions are `AIButton` (`solid` for the main AI action,
   `soft` or `outline` for secondary ones). Labels use `AIChip`.
@@ -267,7 +267,7 @@ Everything `design/index.ts` exports (the test checks both directions).
 | `Breadcrumbs` | Objects/Breadcrumbs | Breadcrumb trail |
 | `Modal` | StyledElements/Modal | Dialog shell with sizes |
 | `AI_GRADIENT`, `AI_GRADIENT_LINEAR`, `AI_DARK_SURFACE` | AIBrand | AI brand paints |
-| `AIMark`, `AIMarkIcon`, `AIMarkVariant` | AIBrand | The LearnHouse AI logo |
+| `AIMark`, `AIMarkIcon`, `AIMarkVariant` | AIBrand | The JAK Consult AI logo |
 | `AIButton`, `AIButtonMark`, `aiButtonClass`, `AIButtonVariant`, `AIButtonSize` | AIBrand | AI actions |
 | `AIChip` | AIBrand | Small "AI" label |
 | `aiSurface`, `AIAccentLine`, `AISurfaceHeader` | AIBrand | AI panels |

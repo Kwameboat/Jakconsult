@@ -1,7 +1,7 @@
 // Pure helpers behind the course editor's Languages tab and translation mode.
 // No React, no Next, no fetch: unit tested in tests/course-languages-model.test.mjs.
 
-/** The 22 languages the LearnHouse UI ships in; offered first when adding a language. */
+/** The 22 languages the JAK Consult UI ships in; offered first when adding a language. */
 export const UI_LOCALES = [
   'ar', 'bn', 'de', 'en', 'es', 'fa', 'fr', 'hi', 'id', 'it', 'ja',
   'ko', 'nl', 'pl', 'pt', 'ru', 'sk', 'th', 'tr', 'uk', 'vi', 'zh',

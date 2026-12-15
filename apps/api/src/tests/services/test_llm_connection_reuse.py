@@ -26,7 +26,7 @@ def _patch_ai_config(monkeypatch, **overrides):
               "embedding_provider": None, "embedding_model": None, "embedding_dimensions": None}
     fields.update(overrides)
     cfg = SimpleNamespace(**fields)
-    fake = lambda: SimpleNamespace(ai_config=cfg, site_name="LearnHouse")  # noqa: E731
+    fake = lambda: SimpleNamespace(ai_config=cfg, site_name="JAK Consult")  # noqa: E731
     monkeypatch.setattr(provider_mod, "get_learnhouse_config", fake)
     monkeypatch.setattr(embeddings_mod, "get_learnhouse_config", fake)
 

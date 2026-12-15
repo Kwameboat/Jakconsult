@@ -1,4 +1,4 @@
-// The "Made with LearnHouse" badge: always on for free SaaS orgs, the admin's
+// The "Made with JAK Consult" badge: always on for free SaaS orgs, the admin's
 // toggle below Pro, and off on Pro+ / EE unless the admin turns it on.
 
 import { describe, expect, test } from 'bun:test'

@@ -1,6 +1,6 @@
 # Security Module Tests
 
-Unit tests for the security module of the LearnHouse API.
+Unit tests for the security module of the JAK Consult API.
 
 ## Test Structure
 

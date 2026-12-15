@@ -117,7 +117,7 @@ _RAW_HTML = re.compile(r"^\s{0,3}<(?:p|div|img|a|table|h[1-6]|br|details|picture
 def markdown_to_converted(text: str) -> tuple[Converted, str | None]:
     """Markdown as pages. Markdown that carries raw HTML (READMEs often do)
     is rendered to HTML first, so its images and links come through instead
-    of showing as tags; plain Markdown keeps LearnHouse's fences."""
+    of showing as tags; plain Markdown keeps JAK Consult's fences."""
     if not _RAW_HTML.search(text or ""):
         return convert(text[:MAX_CHARS], media=True), None
     from markdown_it import MarkdownIt

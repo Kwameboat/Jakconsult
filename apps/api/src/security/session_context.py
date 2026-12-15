@@ -180,7 +180,7 @@ def refuse_lms_session() -> None:
             status_code=403,
             detail={
                 "code": "LMS_SESSION_NOT_ALLOWED",
-                "message": "Sign in to LearnHouse directly to change your account settings.",
+                "message": "Sign in to JAK Consult directly to change your account settings.",
             },
         )
     # An embed session is the same kind of delegated sign-in (a host app vouched
@@ -191,7 +191,7 @@ def refuse_lms_session() -> None:
             status_code=403,
             detail={
                 "code": "EMBED_SESSION_NOT_ALLOWED",
-                "message": "Sign in to LearnHouse directly to change your account settings.",
+                "message": "Sign in to JAK Consult directly to change your account settings.",
             },
         )
 

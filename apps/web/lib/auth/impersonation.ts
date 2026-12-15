@@ -19,7 +19,7 @@ export interface ImpersonationSession {
     label: string
     role_id: number | null
     role_label: string | null
-    /** Acting as "LearnHouse" in an org only staff belong to: unlike a role preview, it may have full access. */
+    /** Acting as "JAK Consult" in an org only staff belong to: unlike a role preview, it may have full access. */
     stand_in?: boolean
   }
   org: { id: number | null; name: string | null; slug: string | null }

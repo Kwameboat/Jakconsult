@@ -20,7 +20,7 @@ import { cn } from '@/lib/utils'
 import { hexToRgba, isLightHex } from './BrandingShared'
 
 /**
- * Every vignette is a hand-drawn miniature of a real LearnHouse surface,
+ * Every vignette is a hand-drawn miniature of a real JAK Consult surface,
  * rendered with the admin's actual assets. They are not screenshots and
  * not CSS-scaled components: fixed pixel sizes keep them legible and let
  * a logo sit in the exact box it will occupy for real.
@@ -127,7 +127,7 @@ export function PublicHeaderVignette({ wideUrl, name, primaryColor, font, label,
             {wideUrl ? (
               <img src={wideUrl} alt="" className="h-full w-auto max-w-[110px] object-contain rounded-sm" />
             ) : (
-              <span className={cn('font-semibold truncate', ink, large ? 'text-sm' : 'text-[9px]')}>{name || 'LearnHouse'}</span>
+              <span className={cn('font-semibold truncate', ink, large ? 'text-sm' : 'text-[9px]')}>{name || 'JAK Consult'}</span>
             )}
           </span>
           <span className="flex items-center gap-1.5">
@@ -220,7 +220,7 @@ export function LoginPanelVignette({
               className={cn('ring-1 ring-inset ring-white/10', large ? 'h-16 w-16 rounded-2xl' : 'h-9 w-9 rounded-lg')}
               insetClassName={large ? 'p-2' : 'p-1'}
             />
-            <span className={cn('font-black tracking-tight leading-tight', large ? 'text-lg' : 'text-[9px]')}>{name || 'LearnHouse'}</span>
+            <span className={cn('font-black tracking-tight leading-tight', large ? 'text-lg' : 'text-[9px]')}>{name || 'JAK Consult'}</span>
             {welcome && (
               <span className={cn('leading-snug', large ? 'text-xs max-w-[220px]' : 'text-[7px] max-w-[110px] line-clamp-2', light ? 'text-white/70' : 'text-gray-600')}>
                 {welcome}
@@ -395,7 +395,7 @@ interface ExploreCardVignetteProps {
   label: string
 }
 
-/** Your organization's card on the LearnHouse explore listing. */
+/** Your organization's card on the JAK Consult explore listing. */
 export function ExploreCardVignette({ thumbnailUrl, name, description, label }: ExploreCardVignetteProps) {
   const { t } = useTranslation()
   return (

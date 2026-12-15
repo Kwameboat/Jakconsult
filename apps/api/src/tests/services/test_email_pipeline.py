@@ -97,7 +97,7 @@ class TestLayout:
         html = layout.render_html(self._email(), layout.PLATFORM_BRAND, "security", "en")
         assert html.startswith("<!DOCTYPE html>") and 'lang="en" dir="ltr"' in html
         assert "<title>Hello &lt;b&gt;</title>" in html
-        assert "learnhouse-wordmark@2x.png" in html and 'alt="LearnHouse"' in html
+        assert "learnhouse-wordmark@2x.png" in html and 'alt="JAK Consult"' in html
         assert "background-color: #f8f8f8" in html  # the V2 canvas
         assert "max-width: 560px" in html and "border-radius: 16px" in html  # the card
         assert "0 4px 6px -1px rgba(209,213,219,0.25)" in html  # nice-shadow
@@ -106,7 +106,7 @@ class TestLayout:
         assert "<!--[if mso]>" in html
         assert 'content="light"' in html
         assert "First sentence." in html.split("<table", 1)[0]  # preheader
-        assert 'alt="LearnHouse" width="109"' in html  # grey footer wordmark
+        assert 'alt="JAK Consult" width="109"' in html  # grey footer wordmark
 
     def test_logo_url_override(self, monkeypatch):
         monkeypatch.setenv("LEARNHOUSE_EMAIL_LOGO_URL", "https://cdn.test/logo.png")
@@ -116,7 +116,7 @@ class TestLayout:
         brand = Brand(name="Acme & Co", org_scoped=True, color="#ff5500", powered_by=True)
         html = layout.render_html(self._email(), brand, "learning", "en")
         assert "Acme &amp; Co</span>" in html and "learnhouse-wordmark" not in html
-        assert html.count("LearnHouse") == 1 and "Sent by Acme &amp; Co via LearnHouse" in html
+        assert html.count("JAK Consult") == 1 and "Sent by Acme &amp; Co via JAK Consult" in html
         assert layout._button_colors(brand) == ("#ff5500", "#000000")
         square = Brand(name="A", org_scoped=True, logo_url="https://x.test/square_logos/a.png")
         assert 'width="36" height="36"' in layout.render_html(self._email(), square, "x", "en")
@@ -136,8 +136,8 @@ class TestLayout:
         text = layout.render_text(email, Brand(name="Acme", org_scoped=True, powered_by=True))
         assert text.startswith("Acme\n") and "Unsubscribe: https://u.test" in text
         assert "Email preferences: https://m.test" in text and "Powered by" not in text
-        assert layout.render_text(Email(subject="s", blocks=[]), layout.PLATFORM_BRAND).endswith("--\nLearnHouse\n")
-        assert text.endswith("Sent by Acme via LearnHouse\n")
+        assert layout.render_text(Email(subject="s", blocks=[]), layout.PLATFORM_BRAND).endswith("--\nJAK Consult\n")
+        assert text.endswith("Sent by Acme via JAK Consult\n")
 
     def test_preheader(self):
         assert layout.preheader_block("") == ""
@@ -428,7 +428,7 @@ def test_categories_and_human_dates():
 
 def test_org_mail_footer_is_the_sent_by_line():
     brand = Brand(name="Acme", org_scoped=True)
-    assert "Sent by Acme via LearnHouse" in layout.footer_html(Email(subject="s", blocks=[]), brand)
+    assert "Sent by Acme via JAK Consult" in layout.footer_html(Email(subject="s", blocks=[]), brand)
 
 
 def test_kit_blocks():

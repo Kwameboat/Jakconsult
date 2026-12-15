@@ -317,7 +317,7 @@ function CenterIndicator() {
   )
 }
 
-/** Icon-only LearnHouse mark, top-right; fades in and out with the controls. */
+/** Icon-only JAK Consult mark, top-right; fades in and out with the controls. */
 function PlayerLogo() {
   const showBranding = useShowLearnHouseBranding()
   const visible = usePlayer((s) => s.controlsVisible)
@@ -577,7 +577,7 @@ const LearnHousePlayer: React.FC<LearnHousePlayerProps> = ({
       }
     }
     startAppliedRef.current = true
-    // The speed the viewer picked last time, on any LearnHouse video.
+    // The speed the viewer picked last time, on any JAK Consult video.
     const rate = readPlaybackRate()
     if (rate) el.playbackRate = rate
     onReady?.()

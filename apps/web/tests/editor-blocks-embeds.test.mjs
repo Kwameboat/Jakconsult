@@ -87,7 +87,7 @@ describe("web preview helpers", () => {
     expect(W.previewAlignOf("justify")).toBe("left");
   });
   test("text: overrides win, the URL-as-title reads as the host", () => {
-    expect(W.previewTextOf({ url: "https://www.learnhouse.app", title: "LearnHouse", description: "Open source" })).toEqual({ title: "LearnHouse", description: "Open source", host: "learnhouse.app" });
+    expect(W.previewTextOf({ url: "https://www.learnhouse.app", title: "JAK Consult", description: "Open source" })).toEqual({ title: "JAK Consult", description: "Open source", host: "learnhouse.app" });
     expect(W.previewTextOf({ url: "https://a.dev/x", title: "Page", customTitle: "Mine", description: "d", customDescription: " Ours " })).toEqual({ title: "Mine", description: "Ours", host: "a.dev" });
     expect(W.previewTextOf({ url: "https://developer.mozilla.org/en-US/docs/Web/HTML", title: "https://developer.mozilla.org/en-US/docs/Web/HTML" }).title).toBe("developer.mozilla.org");
     expect(W.previewTextOf({ url: "https://example.com/a", title: null }).title).toBe("example.com");

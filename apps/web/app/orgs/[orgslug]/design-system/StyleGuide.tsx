@@ -174,7 +174,7 @@ export default function StyleGuide() {
       <DashPage className="max-w-6xl mx-auto">
         <DashPageHeader
           breadcrumbs={[{ label: 'Dev', href: '#' }, { label: 'Design system', href: '#' }]}
-          title="LearnHouse V2 design system"
+          title="JAK Consult V2 design system"
           subtitle={
             <>
               Every token and primitive from <Code>@/design</Code>. Rules live in <Code>apps/web/design/DESIGN.md</Code>. Development only.
@@ -613,7 +613,7 @@ export default function StyleGuide() {
           </div>
         </Section>
 
-        <Section id="ai" title="AI branding" intro="Every AI feature wears the LearnHouse AI mark and the violet family; nothing else uses violet or gradients.">
+        <Section id="ai" title="AI branding" intro="Every AI feature wears the JAK Consult AI mark and the violet family; nothing else uses violet or gradients.">
           <div className="grid gap-4 lg:grid-cols-2">
             <Panel padded className="flex flex-col gap-4">
               <div className="flex flex-wrap items-center gap-3">

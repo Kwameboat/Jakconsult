@@ -43,7 +43,7 @@ export default function AuthMobileHeader({ org }: AuthMobileHeaderProps) {
     </Link>
   ) : (
     <span className="flex items-center gap-2.5">
-      <img src="/lrn.svg" alt="LearnHouse" width={28} height={28} className="h-7 w-7" />
+      <img src="/lrn.svg" alt="JAK Consult" width={28} height={28} className="h-7 w-7" />
     </span>
   )
 

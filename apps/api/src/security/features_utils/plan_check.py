@@ -41,7 +41,7 @@ def _check_mode_bypass(feature_name: str, feature: str | None = None) -> bool | 
         if feature_key in EE_ONLY_FEATURES and not is_ee_feature_licensed(feature_key):
             raise HTTPException(
                 status_code=403,
-                detail=f"{feature_name} is not included in your LearnHouse license.",
+                detail=f"{feature_name} is not included in your JAK Consult license.",
             )
         return True
     if mode == 'oss':

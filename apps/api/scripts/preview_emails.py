@@ -3,7 +3,7 @@
     cd apps/api && uv run python scripts/preview_emails.py /tmp/email-previews
 
 Each template is rendered twice where it can be white-labeled: once as a
-LearnHouse platform email and once branded to a sample organization (logo
+JAK Consult platform email and once branded to a sample organization (logo
 wordmark, brand color, "Powered by" line). Open the folder's index.html to
 click through them.
 """

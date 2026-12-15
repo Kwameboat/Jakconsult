@@ -180,7 +180,7 @@ async def _send_email(
         branding = resolve_org_email_branding(org, org_config, request)
         result = send_invitation_email(
             email=inv.email,
-            org_name=sanitize_display_name(org.name, fallback="A LearnHouse organization"),
+            org_name=sanitize_display_name(org.name, fallback="A JAK Consult organization"),
             inviter_username=sanitize_display_name(sender.username),
             signup_url=url,
             role_name=role_label(role, branding.lang),

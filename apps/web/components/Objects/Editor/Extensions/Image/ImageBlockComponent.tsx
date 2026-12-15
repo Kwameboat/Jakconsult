@@ -51,7 +51,7 @@ import {
   type ImageFrame,
 } from '../../Blocks/schema/blockAttrs'
 
-const UNSPLASH_UTM = '?utm_source=LearnHouse&utm_medium=referral'
+const UNSPLASH_UTM = '?utm_source=JAK Consult&utm_medium=referral'
 const withUtm = (url?: string | null) => (url ? `${url}${UNSPLASH_UTM}` : '')
 
 const ALIGN_CLASS = { left: 'items-start', center: 'items-center', right: 'items-end' } as const

@@ -75,7 +75,7 @@ export type RouteDecision =
     }
   | { kind: 'respond'; status: number; body: string; headers: Record<string, string> }
 
-/** LearnHouse Backoffice (the platform console) lives under /backoffice. */
+/** JAK Consult Backoffice (the platform console) lives under /backoffice. */
 export function isBackofficePath(pathname: string): boolean {
   return pathname === '/backoffice' || pathname.startsWith('/backoffice/')
 }
@@ -149,7 +149,7 @@ export async function decideRoute(
 
   // -------------------------------------------------------------------------
   // 1b. Backoffice path: direct /backoffice access works in any tenancy mode.
-  //     In single mode this is the only way to reach LearnHouse Backoffice;
+  //     In single mode this is the only way to reach JAK Consult Backoffice;
   //     in multi mode it's an alternative to the admin.{domain} subdomain.
   //     The old /admin path redirects so bookmarks keep working.
   // -------------------------------------------------------------------------
@@ -272,7 +272,7 @@ export async function decideRoute(
     // picker instead, and silently threw away any ?inviteCode. So only redirect
     // a signed-in visitor when there is genuinely no org to join here: the
     // org-less apex, with no invite code in hand. Signing up on the apex means
-    // "I want my own LearnHouse", so they go to create an organization.
+    // "I want my own JAK Consult", so they go to create an organization.
     if (pathname === '/signup' && hasSession) {
       const onOrgHost =
         instance.tenancy === 'single' || resolved.source === 'subdomain' || resolved.source === 'custom-domain'

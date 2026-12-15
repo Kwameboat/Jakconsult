@@ -302,7 +302,7 @@ def test_new_prompts_render():
         prompt = PROMPTS[name]
         args = {a.name: "x" for a in prompt.args if a.required}
         text = render_prompt(name, args).messages[0].content.text
-        assert "LearnHouse" in text and "{" not in text.replace("{{", "")
+        assert "JAK Consult" in text and "{" not in text.replace("{{", "")
     assert "build_course" in render_prompt("draft_course", {"topic": "plants"}).messages[0].content.text
 
 

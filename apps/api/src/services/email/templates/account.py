@@ -12,7 +12,7 @@ from src.services.email.translations import t, th, tt
 
 
 def _brand_name(brand: Brand) -> str:
-    return brand.name if brand.org_scoped else "LearnHouse"
+    return brand.name if brand.org_scoped else "JAK Consult"
 
 
 @email_template(

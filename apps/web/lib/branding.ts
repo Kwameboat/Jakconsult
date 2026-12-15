@@ -9,7 +9,7 @@ function readGeneral(org: any, key: keyof NonNullable<GeneralConfig>): boolean |
 }
 
 /**
- * Whether LearnHouse branding (logo marks, "made with" badges) should render
+ * Whether JAK Consult branding (logo marks, "made with" badges) should render
  * for the current org.
  *
  *   1. EE / Pro+  → hidden unless the admin turned the badge on.

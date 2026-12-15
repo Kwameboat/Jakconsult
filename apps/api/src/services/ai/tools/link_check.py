@@ -26,7 +26,7 @@ CONCURRENCY = 8
 TIMEOUT_SECONDS = 8.0
 MAX_REDIRECTS = 4
 CACHE_SECONDS = 600
-_HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; LearnHouse link checker)"}
+_HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; JAK Consult link checker)"}
 # The site answered but would not let a checker in: not proof it is broken.
 _UNVERIFIED = {401, 403, 405, 429, 999}
 

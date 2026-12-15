@@ -8,7 +8,7 @@ import { cn } from '@/lib/utils'
 
 /**
  * The org's logo in a white square tile. Without a logo, white-label plans
- * show the org's initial and everyone else the LearnHouse mark, the same
+ * show the org's initial and everyone else the JAK Consult mark, the same
  * fallback chain as the dashboard sidebar.
  */
 export function AuthLogoTile({ org, className = '', initialClassName = '' }: { org: any; className?: string; initialClassName?: string }) {
@@ -22,7 +22,7 @@ export function AuthLogoTile({ org, className = '', initialClassName = '' }: { o
           isWhiteLabel ? (
             <OrgInitial org={org} className={initialClassName} />
           ) : (
-            <img src="/lrn.svg" alt="LearnHouse" className="w-full h-full object-contain p-[22%]" />
+            <img src="/lrn.svg" alt="JAK Consult" className="w-full h-full object-contain p-[22%]" />
           )
         }
       />
@@ -62,4 +62,4 @@ export function readAuthBranding(org: any) {
   }
 }
 
-export const UNSPLASH_UTM = '?utm_source=LearnHouse&utm_medium=referral'
+export const UNSPLASH_UTM = '?utm_source=JAK Consult&utm_medium=referral'
