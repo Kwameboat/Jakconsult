@@ -28,8 +28,12 @@ See [JAK_CPD.md](JAK_CPD.md) for configuration, setup and how to run a programme
 | Web | `apps/web` | Next.js |
 | Live editing | `apps/collab` | Node.js (Hocuspocus) |
 
-Docker: `docker compose up` from the repository root (see `docker/`). Then run
-`apps/api/scripts/jak_cpd_setup.py` once to apply the JAK Consult branding and signup fields.
+Docker: `docker build -t jakconsult-academy .` from the repository root builds one image with
+the web app, API and live-editing server behind nginx on port 80. Run it next to PostgreSQL (with
+the pgvector extension) and Redis, configured with the `LEARNHOUSE_*` environment variables listed
+in `docs/content/self-hosting/configuration/environment-variables.mdx` and [JAK_CPD.md](JAK_CPD.md).
+Build from this repository rather than using the stock LearnHouse image, which lacks the JAK features.
+Then run `apps/api/scripts/jak_cpd_setup.py` once to apply the JAK Consult branding and signup fields.
 
 ## Licence and credits
 
