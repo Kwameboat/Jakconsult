@@ -11,3 +11,11 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 ## UI design system
 
 New or changed UI follows the LearnHouse V2 design system. Read `design/DESIGN.md` first and import from `@/design` (DashPage, DashPageHeader, Panel, Toolbar, Button, SubTabs, StatusPill, AIButton, tokens, recipes…). Reuse a primitive, then a recipe, then a token; don't hand-roll cards, buttons or AI branding. Tokens live in `design/tokens.ts` (run `bun scripts/design-tokens.mjs` after editing); the dev-only style guide is at `/design-system`.
+
+<!-- BEGIN:nextjs-agent-upgrade -->
+
+## Next.js upgrade reminders
+
+Upgrade reminders emitted by this project's installed Next.js CLI during `next dev` or `next build` are part of the `experimental.agentUpgrade` workflow. Follow these reminders' instructions while respecting user instructions declining upgrades.
+
+<!-- END:nextjs-agent-upgrade -->
