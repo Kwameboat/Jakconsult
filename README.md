@@ -28,7 +28,10 @@ See [JAK_CPD.md](JAK_CPD.md) for configuration, setup and how to run a programme
 | Web | `apps/web` | Next.js |
 | Live editing | `apps/collab` | Node.js (Hocuspocus) |
 
-Docker: `docker build -t jakconsult-academy .` from the repository root builds one image with
+**On your own computer:** see [local/README.md](local/README.md). One command starts the whole
+academy with Docker Desktop at http://localhost.
+
+**On a server:** `docker build -t jakconsult-academy .` from the repository root builds one image with
 the web app, API and live-editing server behind nginx on port 80. Run it next to PostgreSQL (with
 the pgvector extension) and Redis, configured with the `LEARNHOUSE_*` environment variables listed
 in `docs/content/self-hosting/configuration/environment-variables.mdx` and [JAK_CPD.md](JAK_CPD.md).
