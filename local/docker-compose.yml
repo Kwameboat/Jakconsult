@@ -1,0 +1,64 @@
+# JAK Consult CPD Academy: run it on your own computer with Docker Desktop.
+# Start it with ./start.sh (Mac/Linux) or start.ps1 (Windows); see README.md here.
+name: jakconsult-academy
+
+services:
+  app:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    image: jakconsult-academy:local
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      - HOSTNAME=0.0.0.0
+      - LEARNHOUSE_API_URL=http://localhost:9000
+      - LEARNHOUSE_INTERNAL_API_URL=http://localhost:9000
+    ports:
+      - "80:80"
+    volumes:
+      - content:/app/api/content
+    depends_on:
+      db:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost/api/v1/health"]
+      interval: 15s
+      timeout: 10s
+      retries: 10
+      start_period: 90s
+
+  db:
+    image: pgvector/pgvector:pg16
+    restart: unless-stopped
+    environment:
+      - POSTGRES_USER=jakconsult
+      - POSTGRES_PASSWORD=${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in local/.env}
+      - POSTGRES_DB=jakconsult
+    volumes:
+      - db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U jakconsult"]
+      interval: 5s
+      timeout: 4s
+      retries: 10
+
+  redis:
+    image: redis:7.4-alpine
+    restart: unless-stopped
+    command: redis-server --appendonly yes
+    volumes:
+      - redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 4s
+      retries: 10
+
+volumes:
+  db:
+  redis:
+  content:
